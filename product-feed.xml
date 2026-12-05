@@ -3,7 +3,7 @@
   <channel>
     <title>PickForMe · You need it. We pick it.</title>
     <link>https://www.pickforme.it/</link>
-    <description>Feed prodotti selezionati del catalogo PickForMe (1829 prodotti · aggiornato 2026-12-04).</description>
+    <description>Feed prodotti selezionati del catalogo PickForMe (1840 prodotti · aggiornato 2026-12-05).</description>
     <item>
       <g:id>B0DCVYS9FQ</g:id>
       <g:title>Dreame L10s Ultra</g:title>
@@ -14,28 +14,10 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/91ZZT6zC-nL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71Vp47YcrtL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>337.00 EUR</g:price>
+      <g:price>349.00 EUR</g:price>
       <g:brand>Dreame</g:brand>
       <g:mpn>B0DCVYS9FQ</g:mpn>
       <g:gtin>6976233677033</g:gtin>
-      <g:condition>new</g:condition>
-      <g:google_product_category>Robot aspirapolvere</g:google_product_category>
-      <g:identifier_exists>yes</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>B0CRV7F37B</g:id>
-      <g:title>Roborock S8 MaxV Ultra</g:title>
-      <g:description>Il più bravo di tutti a capire cosa ha davanti: riconosce calzini, cavi e sorprese degli animali ed evita di passarci sopra. Ha un braccetto laterale che esce per pulire angoli e battiscopa, e la stazione lava i panni con acqua calda. Costa quanto tre robot decenti, e buona parte di quel prezzo la paghi per raffinatezze che noterai solo se la casa è complicata.</g:description>
-      <g:link>https://www.pickforme.it/prodotto/roborock-s8-maxv/</g:link>
-      <g:image_link>https://m.media-amazon.com/images/I/71ZCXAWP1uL._AC_SL1500_.jpg</g:image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/613F64vjBWL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/61Pua8j59qL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/71WsIqOaZhL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>850.43 EUR</g:price>
-      <g:brand>Roborock</g:brand>
-      <g:mpn>B0CRV7F37B</g:mpn>
-      <g:gtin>6970995788440</g:gtin>
       <g:condition>new</g:condition>
       <g:google_product_category>Robot aspirapolvere</g:google_product_category>
       <g:identifier_exists>yes</g:identifier_exists>
@@ -86,7 +68,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61XQxqyGbeL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61+MHfXIrHL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>179.99 EUR</g:price>
+      <g:price>199.99 EUR</g:price>
       <g:brand>Sihoo</g:brand>
       <g:mpn>B07GNDDNMW</g:mpn>
       <g:gtin>0657631745734</g:gtin>
@@ -104,7 +86,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71pdpxPthJL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71IuBW8PHhL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>326.99 EUR</g:price>
+      <g:price>389.99 EUR</g:price>
       <g:brand>Sihoo</g:brand>
       <g:mpn>B0C3T865C2</g:mpn>
       <g:condition>new</g:condition>
@@ -242,7 +224,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/41SOQuPfu0L._AC_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61lXRKo--FL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>152.33 EUR</g:price>
+      <g:price>149.65 EUR</g:price>
       <g:brand>Bosch Professional</g:brand>
       <g:mpn>B0822295DF</g:mpn>
       <g:gtin>4059952509396</g:gtin>
@@ -499,7 +481,7 @@
       <g:image_link>https://m.media-amazon.com/images/I/51WxXBlkyXL._AC_SL1080_.jpg</g:image_link>
 
       <g:availability>in_stock</g:availability>
-      <g:price>292.82 EUR</g:price>
+      <g:price>273.99 EUR</g:price>
       <g:brand>APC</g:brand>
       <g:mpn>B006VWYD40</g:mpn>
       <g:condition>new</g:condition>
@@ -784,7 +766,7 @@
       <g:image_link>https://m.media-amazon.com/images/I/41wR-Q4QYxL._SL500_.jpg</g:image_link>
 
       <g:availability>in_stock</g:availability>
-      <g:price>26.99 EUR</g:price>
+      <g:price>29.00 EUR</g:price>
       <g:brand>Imetec</g:brand>
       <g:mpn>B0987D6J4J</g:mpn>
       <g:condition>new</g:condition>
@@ -1114,7 +1096,7 @@
       <g:image_link>https://m.media-amazon.com/images/I/21ouQcGQd2L._SL500_.jpg</g:image_link>
 
       <g:availability>in_stock</g:availability>
-      <g:price>79.90 EUR</g:price>
+      <g:price>75.17 EUR</g:price>
       <g:brand>Olimpia Splendid</g:brand>
       <g:mpn>B0BC8GTZ95</g:mpn>
       <g:condition>new</g:condition>
@@ -1354,7 +1336,7 @@
       <g:image_link>https://m.media-amazon.com/images/I/418JC-xFITL._SL500_.jpg</g:image_link>
 
       <g:availability>in_stock</g:availability>
-      <g:price>81.36 EUR</g:price>
+      <g:price>59.90 EUR</g:price>
       <g:brand>Babymoov</g:brand>
       <g:mpn>B01M66YXJA</g:mpn>
       <g:condition>new</g:condition>
@@ -1639,7 +1621,7 @@
       <g:image_link>https://m.media-amazon.com/images/I/31oR1ql2J2L._SL500_.jpg</g:image_link>
 
       <g:availability>in_stock</g:availability>
-      <g:price>42.50 EUR</g:price>
+      <g:price>29.99 EUR</g:price>
       <g:brand>medisana</g:brand>
       <g:mpn>B00N5TOVAS</g:mpn>
       <g:condition>new</g:condition>
@@ -2139,10 +2121,28 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61MPTz26h6L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/51aeo4nRA0L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>157.69 EUR</g:price>
+      <g:price>157.56 EUR</g:price>
       <g:brand>Xiaomi</g:brand>
       <g:mpn>B0F4K1H6X5</g:mpn>
       <g:gtin>6941812701867</g:gtin>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Robot aspirapolvere</g:google_product_category>
+      <g:identifier_exists>yes</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>B0F53MJY8T</g:id>
+      <g:title>dreame L40 Ultra AE</g:title>
+      <g:description>Evoluzione del L10s Pro Ultra Heat: aspirazione molto alta, panni rotanti estendibili e stazione che lava con acqua calda e asciuga. Il rilevamento ostacoli con telecamera RGB e laser doppia linea e un vero passo avanti rispetto ai robot senza camera. Sulla scheda Amazon non sono dichiarati altezza, capacita del cestello ne il tipo di navigazione (la stampa e le schede tecniche esterne indicano LiDAR). A 399 euro compete con i Qrevo di fascia superiore.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/dreame-l40-ultra-ae/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/61Oewwp7QtL._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/91cgalT0LYL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/91BinusOkCL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/81zcdFPY4iL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>377.92 EUR</g:price>
+      <g:brand>dreame</g:brand>
+      <g:mpn>B0F53MJY8T</g:mpn>
+      <g:gtin>6977328066374</g:gtin>
       <g:condition>new</g:condition>
       <g:google_product_category>Robot aspirapolvere</g:google_product_category>
       <g:identifier_exists>yes</g:identifier_exists>
@@ -2294,7 +2294,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/7169EKgAN1L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81ziC2XEmKL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>219.99 EUR</g:price>
+      <g:price>259.99 EUR</g:price>
       <g:brand>SIHOO</g:brand>
       <g:mpn>B0GHZ52YXJ</g:mpn>
       <g:condition>new</g:condition>
@@ -2311,7 +2311,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71ncN6M0jjL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71S3n0c4ORL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>315.99 EUR</g:price>
+      <g:price>379.99 EUR</g:price>
       <g:brand>SIHOO</g:brand>
       <g:mpn>B0CTSDG3VD</g:mpn>
       <g:gtin>0199284390652</g:gtin>
@@ -2504,7 +2504,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81-PAWuyVIL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81xZ7yh-leL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>379.05 EUR</g:price>
+      <g:price>391.02 EUR</g:price>
       <g:brand>ECOVACS</g:brand>
       <g:mpn>B0GK1RD2T7</g:mpn>
       <g:condition>new</g:condition>
@@ -2538,7 +2538,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71QClxayoDL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61x8h7VNjKL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>446.88 EUR</g:price>
+      <g:price>499.90 EUR</g:price>
       <g:brand>De&apos;Longhi</g:brand>
       <g:mpn>B0D4ZNSQ6L</g:mpn>
       <g:condition>new</g:condition>
@@ -2691,7 +2691,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71oln--TrvL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71cTGxiQKfL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>200.00 EUR</g:price>
+      <g:price>259.99 EUR</g:price>
       <g:brand>De&apos;Longhi</g:brand>
       <g:mpn>B07NH26T31</g:mpn>
       <g:condition>new</g:condition>
@@ -2827,7 +2827,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61RcT+iiCAL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71UEwj1TwVL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>67.93 EUR</g:price>
+      <g:price>67.65 EUR</g:price>
       <g:brand>Bosch</g:brand>
       <g:mpn>B0CBTZ7F57</g:mpn>
       <g:condition>new</g:condition>
@@ -3208,7 +3208,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71qZ6Z4KORL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61znel4iV7L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>365.46 EUR</g:price>
+      <g:price>362.04 EUR</g:price>
       <g:brand>Melitta</g:brand>
       <g:mpn>B00I3YL5T0</g:mpn>
       <g:condition>new</g:condition>
@@ -3241,7 +3241,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61MNfqPBx0L._AC_SL1428_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61tTDct2MeL._AC_SL1352_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>58.73 EUR</g:price>
+      <g:price>58.92 EUR</g:price>
       <g:brand>Krups</g:brand>
       <g:mpn>B07GJY9KH9</g:mpn>
       <g:condition>new</g:condition>
@@ -3684,7 +3684,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71G96yUiUnL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71Eq0EJVMAL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>100.46 EUR</g:price>
+      <g:price>103.50 EUR</g:price>
       <g:brand>Bosch</g:brand>
       <g:mpn>B09PLLHS2P</g:mpn>
       <g:gtin>4053423232561</g:gtin>
@@ -3720,7 +3720,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61Dnr-ai5XL._AC_SL1000_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/51wKa3S8n0L._AC_SL1000_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>159.79 EUR</g:price>
+      <g:price>159.82 EUR</g:price>
       <g:brand>WORX</g:brand>
       <g:mpn>B08HSGQ7P6</g:mpn>
       <g:condition>new</g:condition>
@@ -3791,7 +3791,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/41EH3vIyOAL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/31-98tBkvQL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>142.99 EUR</g:price>
+      <g:price>149.80 EUR</g:price>
       <g:brand>Canon</g:brand>
       <g:mpn>B00X8MRBCW</g:mpn>
       <g:gtin>0013803256871</g:gtin>
@@ -3827,7 +3827,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/31k1O3c3ThL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/31KeVBGGbSL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>698.77 EUR</g:price>
+      <g:price>689.71 EUR</g:price>
       <g:brand>Nikon</g:brand>
       <g:mpn>B07GPX4HK5</g:mpn>
       <g:gtin>0018208200726</g:gtin>
@@ -3952,7 +3952,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51kWOBY2HqL._AC_SL1000_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/51hesPWTgdL._AC_SL1000_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>506.78 EUR</g:price>
+      <g:price>506.12 EUR</g:price>
       <g:brand>Sigma</g:brand>
       <g:mpn>B09JVBB36L</g:mpn>
       <g:condition>new</g:condition>
@@ -4106,7 +4106,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71qbGYx5YDL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71t6EjXjt5L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>259.99 EUR</g:price>
+      <g:price>255.42 EUR</g:price>
       <g:brand>Philips</g:brand>
       <g:mpn>B07MMSHC4R</g:mpn>
       <g:condition>new</g:condition>
@@ -4175,7 +4175,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71SdqC-HPkL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71u3i3OcUmL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>79.93 EUR</g:price>
+      <g:price>79.00 EUR</g:price>
       <g:brand>De&apos;Longhi</g:brand>
       <g:mpn>B00W506FIY</g:mpn>
       <g:gtin>8004399328723</g:gtin>
@@ -4210,9 +4210,26 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81sHjuii4yL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/8150UOiDfuL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>145.00 EUR</g:price>
+      <g:price>152.90 EUR</g:price>
       <g:brand>Gaggia</g:brand>
       <g:mpn>B0D5BDGGJ9</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Macchine da caffè</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>B086RF6YJQ</g:id>
+      <g:title>De&apos;Longhi Stilosa EC235.BK</g:title>
+      <g:description>Macchina manuale a pompa con pressione a 15 bar e caldaia in acciaio, portafiltro per caffè in polvere o cialde ESE e Cappuccino System a lancia per il latte. Serbatoio estraibile da 1 L. Un&apos;entrata a portafiltro economica per chi vuole provare l&apos;espresso fatto a mano.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/delonghi-stilosa-ec235/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/714SyCliAIL._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71kingcvK9L._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71UtVzOzP2L._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71rgrnMq2uL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>73.24 EUR</g:price>
+      <g:brand>De&apos;Longhi</g:brand>
+      <g:mpn>B086RF6YJQ</g:mpn>
       <g:condition>new</g:condition>
       <g:google_product_category>Macchine da caffè</g:google_product_category>
       <g:identifier_exists>no</g:identifier_exists>
@@ -4397,7 +4414,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61oCaDndPIL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71v0IBLkM3L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>169.99 EUR</g:price>
+      <g:price>189.99 EUR</g:price>
       <g:brand>SIHOO</g:brand>
       <g:mpn>B0CLLRNFB8</g:mpn>
       <g:condition>new</g:condition>
@@ -4448,7 +4465,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71Gymtz8fiL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71gwXKvSqDL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>169.99 EUR</g:price>
+      <g:price>199.99 EUR</g:price>
       <g:brand>SIHOO</g:brand>
       <g:mpn>B0GHZ85MY1</g:mpn>
       <g:condition>new</g:condition>
@@ -4601,7 +4618,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51oywZjHgaL._AC_SL1000_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/517Ha5MLUIL._AC_SL1000_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>774.00 EUR</g:price>
+      <g:price>731.65 EUR</g:price>
       <g:brand>Nikon</g:brand>
       <g:mpn>B084PVXX73</g:mpn>
       <g:condition>new</g:condition>
@@ -4891,7 +4908,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71PBGNYrdzL._AC_SL1400_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71mueZ+v6nL._AC_SL1400_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>149.61 EUR</g:price>
+      <g:price>145.20 EUR</g:price>
       <g:brand>Ninja</g:brand>
       <g:mpn>B0CZXXVKS7</g:mpn>
       <g:condition>new</g:condition>
@@ -4925,7 +4942,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81leTr2dExL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81oAPNuE5vL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>229.38 EUR</g:price>
+      <g:price>234.72 EUR</g:price>
       <g:brand>Bosch</g:brand>
       <g:mpn>B0GTRD1MM6</g:mpn>
       <g:condition>new</g:condition>
@@ -5185,7 +5202,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81UeocPGNUL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81Abk-rHpeL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>724.92 EUR</g:price>
+      <g:price>734.28 EUR</g:price>
       <g:brand>dreame</g:brand>
       <g:mpn>B0GD79DTS7</g:mpn>
       <g:condition>new</g:condition>
@@ -5308,6 +5325,23 @@
       <g:mpn>B0FQ4LCBY5</g:mpn>
       <g:condition>new</g:condition>
       <g:google_product_category>Sedie ergonomiche</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>B01BU0GEXK</g:id>
+      <g:title>DeWalt DCD791D2 (2x2,0 Ah, valigetta)</g:title>
+      <g:description>Trapano avvitatore 18V brushless della serie XR, venduto in kit con due batterie da 2,0 Ah, caricabatterie e valigetta. Dichiara 70 Nm e 1,5 kg: adatto a chi monta strutture, arreda o lavora legno e metallo tutti i giorni. Non ha la percussione, quindi per forare il cemento serve un altro utensile, e le batterie da 2,0 Ah durano poco sotto carico pesante.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/dewalt-dcd791d2-kit/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/719snUksSEL._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/81Ae3EtlyCL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71tb6bjdBfL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/91tYdnA1ZvL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>203.27 EUR</g:price>
+      <g:brand>DeWalt</g:brand>
+      <g:mpn>B01BU0GEXK</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Trapani e avvitatori</g:google_product_category>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -5441,7 +5475,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51wxDqMc2cL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71hQlxPLVSL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>103.46 EUR</g:price>
+      <g:price>105.99 EUR</g:price>
       <g:brand>Zinus</g:brand>
       <g:mpn>B0D4M2SX4L</g:mpn>
       <g:condition>new</g:condition>
@@ -5611,7 +5645,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61Gn6uRDsnL._AC_SL1000_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61+TngAAbZL._AC_SL1000_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>236.98 EUR</g:price>
+      <g:price>234.47 EUR</g:price>
       <g:brand>Philips</g:brand>
       <g:mpn>B0DKKL9152</g:mpn>
       <g:condition>new</g:condition>
@@ -5645,7 +5679,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71+GNS08jDL._AC_SL1000_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/511YDk0tjnL._AC_SL1000_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>135.79 EUR</g:price>
+      <g:price>143.96 EUR</g:price>
       <g:brand>Russell Hobbs</g:brand>
       <g:mpn>B0DWNFDWWS</g:mpn>
       <g:condition>new</g:condition>
@@ -5696,7 +5730,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61ewso6ekLL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61taIS33ukL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>53.18 EUR</g:price>
+      <g:price>47.86 EUR</g:price>
       <g:brand>Ariete</g:brand>
       <g:mpn>B07Q7LJX9X</g:mpn>
       <g:gtin>8003705117495</g:gtin>
@@ -5732,7 +5766,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71neAWDyn9L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/712o7lsuz-L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>256.35 EUR</g:price>
+      <g:price>261.42 EUR</g:price>
       <g:brand>Dell</g:brand>
       <g:mpn>B0FQ5B9BB1</g:mpn>
       <g:condition>new</g:condition>
@@ -6074,7 +6108,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/817idWB2UeL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81Dav4RPJUL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>191.49 EUR</g:price>
+      <g:price>192.14 EUR</g:price>
       <g:brand>Bosch Thermotechnik</g:brand>
       <g:mpn>B0DLL1T51D</g:mpn>
       <g:condition>new</g:condition>
@@ -6312,7 +6346,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61GfFZOQTKL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71Sde-h1SyL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>466.19 EUR</g:price>
+      <g:price>466.63 EUR</g:price>
       <g:brand>Dyson</g:brand>
       <g:mpn>B0GX6QQ68P</g:mpn>
       <g:condition>new</g:condition>
@@ -6363,7 +6397,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71yXJMoqEYL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71UaECRz01L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>109.90 EUR</g:price>
+      <g:price>83.99 EUR</g:price>
       <g:brand>Philips</g:brand>
       <g:mpn>B0CCF2NKCW</g:mpn>
       <g:condition>new</g:condition>
@@ -6656,40 +6690,6 @@
       <g:mpn>B0CQTJ3H8S</g:mpn>
       <g:condition>new</g:condition>
       <g:google_product_category>Aspirapolvere senza filo</g:google_product_category>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>B0D3VCVFCR</g:id>
-      <g:title>Philips Purificatore 3200 (AC3210/12)</g:title>
-      <g:description>Purificatore Philips AC3210/12 con filtrazione HEPA a 3 strati e carboni attivi, CADR 500 m³/h per ambienti fino a 130 m². Si collega all&apos;app Air+ per avvisi e controllo da remoto, consuma 36 W al massimo ed è certificato ECARF. La classe HEPA non è dichiarata e i filtri vanno sostituiti ogni anno circa.</g:description>
-      <g:link>https://www.pickforme.it/prodotto/philips-3200-ac3210/</g:link>
-      <g:image_link>https://m.media-amazon.com/images/I/613TEF2EKNL._AC_SL1080_.jpg</g:image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/51AGkboF5RL._AC_SL1080_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/61VfoXLYKFL._AC_SL1080_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/71gXUbxEFrL._AC_SL1080_.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>207.93 EUR</g:price>
-      <g:brand>Philips</g:brand>
-      <g:mpn>B0D3VCVFCR</g:mpn>
-      <g:condition>new</g:condition>
-      <g:google_product_category>Purificatori d'aria</g:google_product_category>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>B0BRXVMQT6</g:id>
-      <g:title>Levoit Vital 200S</g:title>
-      <g:description>Purificatore Levoit Vital 200S con filtrazione a 3 stadi (prefiltro lavabile, HEPA, carbone attivo) e CADR 416 m³/h. Ha doppio sensore con modalità automatica, modalità sonno a 24 dB e una Modalità Animale per peli e odori, gestibile solo da app VeSync. La classe HEPA non è dichiarata e la scheda dà due superfici diverse.</g:description>
-      <g:link>https://www.pickforme.it/prodotto/levoit-vital-200s/</g:link>
-      <g:image_link>https://m.media-amazon.com/images/I/71ApybGNPmL._AC_SL1500_.jpg</g:image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/81b+D1i2YAL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/91reAnOSGNL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/91HmIqYh1dL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>198.57 EUR</g:price>
-      <g:brand>Levoit</g:brand>
-      <g:mpn>B0BRXVMQT6</g:mpn>
-      <g:condition>new</g:condition>
-      <g:google_product_category>Purificatori d'aria</g:google_product_category>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -7142,7 +7142,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61kJt8DEpNL._AC_SL1081_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61sr2y2hC8L._AC_SL1080_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>153.63 EUR</g:price>
+      <g:price>151.86 EUR</g:price>
       <g:brand>Philips</g:brand>
       <g:mpn>B0CQMPH7BJ</g:mpn>
       <g:condition>new</g:condition>
@@ -7329,7 +7329,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81CwP09O6fL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/610J2H01EIL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>160.96 EUR</g:price>
+      <g:price>166.73 EUR</g:price>
       <g:brand>AOC</g:brand>
       <g:mpn>B0DCZF5X4P</g:mpn>
       <g:condition>new</g:condition>
@@ -7380,7 +7380,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71UvDJpCe5L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71QBoqnumfL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>374.02 EUR</g:price>
+      <g:price>371.99 EUR</g:price>
       <g:brand>iiyama</g:brand>
       <g:mpn>B0D8VPRTRB</g:mpn>
       <g:condition>new</g:condition>
@@ -7448,7 +7448,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71G3-J4h5WL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71T-n6O6s-L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>257.05 EUR</g:price>
+      <g:price>257.17 EUR</g:price>
       <g:brand>Philips</g:brand>
       <g:mpn>B0B722CTNL</g:mpn>
       <g:condition>new</g:condition>
@@ -7618,7 +7618,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71Awv8GMPzL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71o70i69l7L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>166.24 EUR</g:price>
+      <g:price>169.20 EUR</g:price>
       <g:brand>Rowenta</g:brand>
       <g:mpn>B07VCF6YT4</g:mpn>
       <g:condition>new</g:condition>
@@ -7652,7 +7652,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/716CaYwq9OL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81SjuY4i4SL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>199.00 EUR</g:price>
+      <g:price>249.00 EUR</g:price>
       <g:brand>Dreame</g:brand>
       <g:mpn>B0C5MDCNLZ</g:mpn>
       <g:condition>new</g:condition>
@@ -7686,7 +7686,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71hF+rGM5zL._AC_SL1400_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71doGH4rqWL._AC_SL1400_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>199.99 EUR</g:price>
+      <g:price>199.58 EUR</g:price>
       <g:brand>Shark</g:brand>
       <g:mpn>B0CR6RHV7D</g:mpn>
       <g:condition>new</g:condition>
@@ -7720,7 +7720,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/716patRiLzL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81+a5rM8NwL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>152.48 EUR</g:price>
+      <g:price>288.80 EUR</g:price>
       <g:brand>Dreame</g:brand>
       <g:mpn>B0D793B2WV</g:mpn>
       <g:condition>new</g:condition>
@@ -7805,7 +7805,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51rdDz3qIGL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71KuJriMWZL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>84.55 EUR</g:price>
+      <g:price>84.82 EUR</g:price>
       <g:brand>Einhell</g:brand>
       <g:mpn>B01A9GM1SI</g:mpn>
       <g:condition>new</g:condition>
@@ -7958,7 +7958,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/91KNDjKoLwL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81Lh14dOsHL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>73.26 EUR</g:price>
+      <g:price>74.42 EUR</g:price>
       <g:brand>Oral-B</g:brand>
       <g:mpn>B0FPD5G2NX</g:mpn>
       <g:condition>new</g:condition>
@@ -8094,9 +8094,26 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61nyFB-J+pL._AC_SL1000_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61qFRUyO8hL._AC_SL1000_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>148.85 EUR</g:price>
+      <g:price>96.37 EUR</g:price>
       <g:brand>Philips</g:brand>
       <g:mpn>B0DKKH9H5V</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Friggitrici ad aria</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>B0C992CBH1</g:id>
+      <g:title>Cosori forno friggitrice 12 L CAF-R121</g:title>
+      <g:description>La Cosori CAF-R121 è il salto di categoria dalla friggitrice al mini-forno: 12 litri di capienza, girarrosto incluso, resistenza sopra e sotto, vetro per guardare dentro. Cuoci un pollo intero intorno all&apos;ora, una pizza da 30 cm, una lasagna media. Sostituisce il forno elettrico per il 90% delle cotture quotidiane, con il vantaggio della ventola che cuoce più uniforme in meno tempo. 37.000 recensioni, 4,6 stelle.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/cosori-forno-12l-caf-r121/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/91+-qQ0oVJL._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/81g7OyK20HL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/81wrxHcGj3L._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71AdHkvZ1GL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>133.81 EUR</g:price>
+      <g:brand>Cosori</g:brand>
+      <g:mpn>B0C992CBH1</g:mpn>
       <g:condition>new</g:condition>
       <g:google_product_category>Friggitrici ad aria</g:google_product_category>
       <g:identifier_exists>no</g:identifier_exists>
@@ -8162,7 +8179,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71-1SKob-4L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/717B-bCIMML._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>151.69 EUR</g:price>
+      <g:price>142.50 EUR</g:price>
       <g:brand>Levoit</g:brand>
       <g:mpn>B0FDWB9M4C</g:mpn>
       <g:condition>new</g:condition>
@@ -8196,7 +8213,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51urRr8fa9L._AC_SL1080_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/613zlJDMhnL._AC_SL1080_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>410.82 EUR</g:price>
+      <g:price>412.48 EUR</g:price>
       <g:brand>Philips</g:brand>
       <g:mpn>B0D3VCF5P2</g:mpn>
       <g:condition>new</g:condition>
@@ -8213,7 +8230,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51ZJtMTjiNL._AC_SL1080_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/6176v16ByAL._AC_SL1080_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>355.07 EUR</g:price>
+      <g:price>354.93 EUR</g:price>
       <g:brand>Philips</g:brand>
       <g:mpn>B0D3VFJK1B</g:mpn>
       <g:condition>new</g:condition>
@@ -8383,7 +8400,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/91zxpwe1NCL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61BpROTzvmL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>180.45 EUR</g:price>
+      <g:price>182.37 EUR</g:price>
       <g:brand>Rowenta</g:brand>
       <g:mpn>B0GSVJFDRJ</g:mpn>
       <g:condition>new</g:condition>
@@ -8850,6 +8867,23 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>B0DM679R7F</g:id>
+      <g:title>Acer EK241YGbif</g:title>
+      <g:description>Monitor da 23,8 pollici Full HD con pannello IPS a 120 Hz, AdaptiveSync e attacco VESA, venduto da Amazon. È adatto a chi vuole un primo monitor o un secondo schermo economico per ufficio, studio e giochi leggeri. Ha un solo ingresso HDMI 1.4 più VGA e una luminosità di 250 nit, quindi resta un prodotto base.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/acer-ek241ygbif/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/618iMSLKgOL._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71UyoPlJObL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/614mmhYk4eL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/51djQlTtDDL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>70.62 EUR</g:price>
+      <g:brand>Acer</g:brand>
+      <g:mpn>B0DM679R7F</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Monitor da scrivania</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>B0CVQGSRZ9</g:id>
       <g:title>Alienware AW3225QF</g:title>
       <g:description>Monitor gaming da 31,6 pollici 4K con pannello QD-OLED a 240 Hz, Dolby Vision e regolazione in altezza, venduto da Amazon. Serve a chi ha una scheda video potente e vuole neri perfetti e grande fluidità nello stesso schermo, anche per film e fotoritocco. Il limite è l&apos;OLED stesso: con barre e finestre fisse per ore di lavoro d&apos;ufficio il rischio di ritenzione non è zero, e la pagina è contraddittoria sulla curvatura.</g:description>
@@ -9048,7 +9082,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81zMt3H4p6L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/818W9Q94jrL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>262.25 EUR</g:price>
+      <g:price>261.94 EUR</g:price>
       <g:brand>Marshall</g:brand>
       <g:mpn>B0DFDT1TWC</g:mpn>
       <g:condition>new</g:condition>
@@ -9099,7 +9133,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71us+GSDXVL._AC_SL1334_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/51jKeYww+BL._AC_SL1334_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>66.44 EUR</g:price>
+      <g:price>71.22 EUR</g:price>
       <g:brand>JBL</g:brand>
       <g:mpn>B0DK3W2XK3</g:mpn>
       <g:condition>new</g:condition>
@@ -9167,7 +9201,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61XUjD6sNJL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61am9GLMM1L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>145.90 EUR</g:price>
+      <g:price>105.73 EUR</g:price>
       <g:brand>Nothing</g:brand>
       <g:mpn>B0FHWNZLKT</g:mpn>
       <g:condition>new</g:condition>
@@ -9528,7 +9562,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61zDSpA85YL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71WXWOMbInL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>437.42 EUR</g:price>
+      <g:price>437.52 EUR</g:price>
       <g:brand>JBL</g:brand>
       <g:mpn>B0FNS3ZYC5</g:mpn>
       <g:condition>new</g:condition>
@@ -9579,7 +9613,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81tkk0wEltL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61hZNU1nT7L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>132.11 EUR</g:price>
+      <g:price>145.08 EUR</g:price>
       <g:brand>Bose</g:brand>
       <g:mpn>B0GWGGR899</g:mpn>
       <g:gtin>0017817862523</g:gtin>
@@ -9721,7 +9755,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/712Du00vdkL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71NAUftKEdL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>74.85 EUR</g:price>
+      <g:price>71.27 EUR</g:price>
       <g:brand>Soundcore</g:brand>
       <g:mpn>B0DZVDP7Q3</g:mpn>
       <g:gtin>0194644228897</g:gtin>
@@ -9745,24 +9779,6 @@
       <g:gtin>0027242925205</g:gtin>
       <g:condition>new</g:condition>
       <g:google_product_category>Cuffie e auricolari bluetooth</g:google_product_category>
-      <g:identifier_exists>yes</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>B00NLBGD1A</g:id>
-      <g:title>Canon EF-S 24mm f/2.8 STM</g:title>
-      <g:description>Obiettivo fisso da 24mm f/2.8 per le reflex Canon con attacco EF-S, sottilissimo e leggero (125 g dichiarati). Su un corpo APS-C offre un angolo naturale, utile per viaggi, strada e foto di tutti i giorni, e mette a fuoco da vicino. Non monta sulle mirrorless EOS R senza adattatore e la stabilizzazione indicata in scheda non è confermata dal nome del modello.</g:description>
-      <g:link>https://www.pickforme.it/prodotto/canon-ef-s-24-f28-stm/</g:link>
-      <g:image_link>https://m.media-amazon.com/images/I/61AsxV6mIWL._AC_SL1500_.jpg</g:image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/51CjVh0adwL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/81a-XxEvO5L._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/81yhy6ajf5L._AC_SL1500_.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>152.64 EUR</g:price>
-      <g:brand>Canon</g:brand>
-      <g:mpn>B00NLBGD1A</g:mpn>
-      <g:gtin>4549292010220</g:gtin>
-      <g:condition>new</g:condition>
-      <g:google_product_category>Obiettivi fotografici</g:google_product_category>
       <g:identifier_exists>yes</g:identifier_exists>
     </item>
     <item>
@@ -9912,7 +9928,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71tVtKTEiwL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71ir3W8edlL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>399.90 EUR</g:price>
+      <g:price>349.99 EUR</g:price>
       <g:brand>De&apos;Longhi</g:brand>
       <g:mpn>B0BV3B7T33</g:mpn>
       <g:condition>new</g:condition>
@@ -10082,7 +10098,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/410AOStrepL._AC_SL1152_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/41tFdEHPIYL._AC_SL1152_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>66.61 EUR</g:price>
+      <g:price>68.02 EUR</g:price>
       <g:brand>PHILIPS</g:brand>
       <g:mpn>B0CX9CT3ZF</g:mpn>
       <g:gtin>8712581804244</g:gtin>
@@ -10121,6 +10137,23 @@
       <g:price>115.00 EUR</g:price>
       <g:brand>Dell</g:brand>
       <g:mpn>B0GVG3GHS8</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Monitor da scrivania</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>B0BBRKND8T</g:id>
+      <g:title>KOORUI 27 Curvo QHD 180Hz</g:title>
+      <g:description>Monitor KOORUI curvo da 27 pollici QHD con pannello VA, 180 Hz e 1 ms dichiarati. Va bene per il gaming e per chi vuole un 1440p fluido e avvolgente spendendo poco. Il pannello VA rende bene su contrasto ma cede su angoli di visione, e il supporto non si regola in altezza.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/koorui-27-curvo-qhd-180/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/71qQ9CovfAL._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71OTFpn+GdL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/7190xvfdAQL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71rcZm0n0NL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>159.99 EUR</g:price>
+      <g:brand>KOORUI</g:brand>
+      <g:mpn>B0BBRKND8T</g:mpn>
       <g:condition>new</g:condition>
       <g:google_product_category>Monitor da scrivania</g:google_product_category>
       <g:identifier_exists>no</g:identifier_exists>
@@ -10206,7 +10239,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51Qj1Eah1WL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/51S27F027ML._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>164.53 EUR</g:price>
+      <g:price>166.12 EUR</g:price>
       <g:brand>AOC</g:brand>
       <g:mpn>B0CRF5QKG1</g:mpn>
       <g:gtin>4038986181471</g:gtin>
@@ -10276,7 +10309,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51tUFjIUthL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61sgiqv-ozL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>48.36 EUR</g:price>
+      <g:price>34.99 EUR</g:price>
       <g:brand>Severin</g:brand>
       <g:mpn>B0F9TRBWPD</g:mpn>
       <g:condition>new</g:condition>
@@ -10449,7 +10482,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71mxbulb0FL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/717I7xTF8lL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>165.68 EUR</g:price>
+      <g:price>165.98 EUR</g:price>
       <g:brand>Einhell</g:brand>
       <g:mpn>B07GSD9N94</g:mpn>
       <g:gtin>4006825630343</g:gtin>
@@ -10503,7 +10536,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71jGSDfDGEL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71wBo4e2SNL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>70.01 EUR</g:price>
+      <g:price>70.00 EUR</g:price>
       <g:brand>Bosch</g:brand>
       <g:mpn>B0FC6XPQL1</g:mpn>
       <g:gtin>4053423483987</g:gtin>
@@ -10623,7 +10656,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81IUn3-2hwL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71HvHXlFqmL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>164.00 EUR</g:price>
+      <g:price>172.49 EUR</g:price>
       <g:brand>Sony</g:brand>
       <g:mpn>B0DZ76PMVJ</g:mpn>
       <g:condition>new</g:condition>
@@ -10913,7 +10946,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71TUAhm1DYL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71Oc2DerFNL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>246.83 EUR</g:price>
+      <g:price>246.90 EUR</g:price>
       <g:brand>Philips</g:brand>
       <g:mpn>B0F3D9YC75</g:mpn>
       <g:condition>new</g:condition>
@@ -10930,7 +10963,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71M6KHClIwL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71kCQGsmNcL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>120.83 EUR</g:price>
+      <g:price>121.37 EUR</g:price>
       <g:brand>Philips</g:brand>
       <g:mpn>B0FJ2N61YM</g:mpn>
       <g:condition>new</g:condition>
@@ -11396,23 +11429,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>B08QVJRQXD</g:id>
-      <g:title>JBL Tune 660NC</g:title>
-      <g:description>Cuffie sovraurali JBL pieghevoli con cancellazione attiva del rumore, 44 ore di autonomia e 166 g di peso. Vanno bene per chi vuole cuffie compatte da mettere in borsa con un minimo di isolamento. Il limite è il formato sovraurale, che isola meno, e l&apos;assenza di multipoint dichiarato.</g:description>
-      <g:link>https://www.pickforme.it/prodotto/jbl-tune-660nc/</g:link>
-      <g:image_link>https://m.media-amazon.com/images/I/61Adsrt3RNL._AC_SL1500_.jpg</g:image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/81GXW+SYApL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/51yJROiPqdL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/61bY22pJmyL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>33.48 EUR</g:price>
-      <g:brand>JBL</g:brand>
-      <g:mpn>B08QVJRQXD</g:mpn>
-      <g:condition>new</g:condition>
-      <g:google_product_category>Cuffie e auricolari bluetooth</g:google_product_category>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>B0FSSB8R6J</g:id>
       <g:title>JBL Endurance Peak 4</g:title>
       <g:description>Auricolari sportivi JBL con gancio auricolare, certificazione IP68, cancellazione del rumore adattiva e connessione multipoint. Sono pensati per chi si allena sotto la pioggia o in palestra e vuole auricolari che non cadano. Il limite è il prezzo vicino ai 100 euro e l&apos;autonomia per singola carica non dichiarata.</g:description>
@@ -11422,7 +11438,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51Hzqpx8W3L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/613NOpa0MXL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>79.99 EUR</g:price>
+      <g:price>96.89 EUR</g:price>
       <g:brand>JBL</g:brand>
       <g:mpn>B0FSSB8R6J</g:mpn>
       <g:condition>new</g:condition>
@@ -11492,7 +11508,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51pWMa2+vAL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/7105E9GHhKL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>193.90 EUR</g:price>
+      <g:price>260.20 EUR</g:price>
       <g:brand>Comfee</g:brand>
       <g:mpn>B0CQC447VC</g:mpn>
       <g:condition>new</g:condition>
@@ -11765,7 +11781,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71986VmPbKL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71pzfcoVl2L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>545.00 EUR</g:price>
+      <g:price>538.06 EUR</g:price>
       <g:brand>Canon</g:brand>
       <g:mpn>B0B25VFZJ7</g:mpn>
       <g:condition>new</g:condition>
@@ -11868,7 +11884,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71y8rLyCtfL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71yX85JhPfL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>761.74 EUR</g:price>
+      <g:price>779.99 EUR</g:price>
       <g:brand>OM System</g:brand>
       <g:mpn>B07NF4CWDY</g:mpn>
       <g:gtin>4545350052546</g:gtin>
@@ -12082,40 +12098,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>B0FRPGSQVX</g:id>
-      <g:title>Moulinex Easy Fry Silence 7 L EZ846H</g:title>
-      <g:description>Moulinex a cestello singolo da 7 L con finestra, 10 programmi e temperatura da 40 a 220 gradi, costruita per essere più silenziosa delle friggitrici comuni. Utile in open space o case piccole; è un modello recente con poche recensioni e un solo cestello.</g:description>
-      <g:link>https://www.pickforme.it/prodotto/moulinex-easy-fry-silence-ez846h/</g:link>
-      <g:image_link>https://m.media-amazon.com/images/I/71EvYKF+UZL._AC_SL1500_.jpg</g:image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/71ty7whOEkL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/716t1Dyn3+L._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/81xgwHo94gL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>119.99 EUR</g:price>
-      <g:brand>Moulinex</g:brand>
-      <g:mpn>B0FRPGSQVX</g:mpn>
-      <g:condition>new</g:condition>
-      <g:google_product_category>Friggitrici ad aria</g:google_product_category>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>B0F9X8ZPJX</g:id>
-      <g:title>Cosori Turbo Tower 10,8 L CAF-DC111</g:title>
-      <g:description>Friggitrice a due cestelli sovrapposti da 4,3 L e 6,5 L, 2630 W complessivi e sei funzioni da 30 a 230 gradi. Adatta a famiglie che vogliono due piatti insieme con poco ingombro in larghezza; in altezza però supera i 40 cm e pesa oltre 9 kg.</g:description>
-      <g:link>https://www.pickforme.it/prodotto/cosori-turbo-tower-10-8l-caf-dc111/</g:link>
-      <g:image_link>https://m.media-amazon.com/images/I/61-pWb70W0L._AC_SL1500_.jpg</g:image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/81HVklU0c3L._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/71E23xdJaJL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/81TpcXqWH9L._AC_SL1500_.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>169.99 EUR</g:price>
-      <g:brand>Cosori</g:brand>
-      <g:mpn>B0F9X8ZPJX</g:mpn>
-      <g:condition>new</g:condition>
-      <g:google_product_category>Friggitrici ad aria</g:google_product_category>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>B0BYZXHFKF</g:id>
       <g:title>Duronic AF34 BK 10 L</g:title>
       <g:description>Friggitrice da 2400 W con due cestelli da 5 L sincronizzabili e un terzo cestello da 10 L per cuocere pezzi grandi in un solo vano. Adatta a famiglie numerose che vogliono flessibilità; occupa molto spazio e si ferma a 200 gradi.</g:description>
@@ -12218,23 +12200,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>B09CD3G35R</g:id>
-      <g:title>ASUS ROG Strix OLED XG27AQDMES</g:title>
-      <g:description>Monitor gaming ASUS ROG Strix con pannello QD-OLED da 26,5 pollici QHD a 240 Hz, HDMI 2.1 e supporto completo. Per chi gioca su PC o console e vuole neri assoluti e contrasto OLED senza passare ai modelli da 32 pollici. Il limite: schermo lucido e attenzione al burn-in se si lavora a lungo con barre e finestre fisse.</g:description>
-      <g:link>https://www.pickforme.it/prodotto/asus-rog-strix-xg27aqdmes/</g:link>
-      <g:image_link>https://m.media-amazon.com/images/I/71fs0k9gGuL._AC_SL1500_.jpg</g:image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/61HXGRurgBL._AC_SL1000_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/61oCQ62k4jL._AC_SL1000_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/41wvjqpDITL._AC_SL1000_.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>549.48 EUR</g:price>
-      <g:brand>ASUS</g:brand>
-      <g:mpn>B09CD3G35R</g:mpn>
-      <g:condition>new</g:condition>
-      <g:google_product_category>Monitor da scrivania</g:google_product_category>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>B0F8NRZX1H</g:id>
       <g:title>AOC Q27G4ZR</g:title>
       <g:description>Monitor gaming AOC da 27 pollici QHD con pannello Fast IPS a 260 Hz, supporto regolabile in altezza e speaker. Per chi gioca su PC agli sparatutto e vuole un 1440p molto fluido senza salire di prezzo verso gli OLED. Il limite: HDR400 solo nominale e HDMI 2.0, quindi rende al meglio su PC via DisplayPort.</g:description>
@@ -12295,7 +12260,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51McS6FuR2L._AC_SL1152_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/41w6K-8y83L._AC_SL1152_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>190.49 EUR</g:price>
+      <g:price>190.40 EUR</g:price>
       <g:brand>Philips</g:brand>
       <g:mpn>B0DF7K6VDM</g:mpn>
       <g:condition>new</g:condition>
@@ -12380,7 +12345,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61F9Cimw-GL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/7127ivqNtWL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>136.27 EUR</g:price>
+      <g:price>135.99 EUR</g:price>
       <g:brand>Einhell</g:brand>
       <g:mpn>B09VPV3NZD</g:mpn>
       <g:condition>new</g:condition>
@@ -12414,7 +12379,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61HaNqWFXJL._AC_SL1000_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/51167DOW11L._AC_SL1000_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>123.48 EUR</g:price>
+      <g:price>123.65 EUR</g:price>
       <g:brand>Ryobi</g:brand>
       <g:mpn>B00VEU9JZC</g:mpn>
       <g:condition>new</g:condition>
@@ -12567,7 +12532,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81P2-79R9rL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71RcausjI1L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>592.05 EUR</g:price>
+      <g:price>529.90 EUR</g:price>
       <g:brand>Sage</g:brand>
       <g:mpn>B07G1CW1LG</g:mpn>
       <g:gtin>9312432031523</g:gtin>
@@ -12619,7 +12584,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71RKP37hmyL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81K3CFS3zXL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>275.16 EUR</g:price>
+      <g:price>275.20 EUR</g:price>
       <g:brand>JBL</g:brand>
       <g:mpn>B0CTP191Z3</g:mpn>
       <g:condition>new</g:condition>
@@ -12763,6 +12728,23 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>B0DDJZ7ZB8</g:id>
+      <g:title>Shark Detect Clean &amp; Empty IW3612EU</g:title>
+      <g:description>Scopa cordless leggera con clean station da 2 L: svuota il contenitore in automatico e ricarica la scopa a fine passata. Le tecnologie Dirt/Edge/Floor/Light Detect regolano potenza e luce in base al pavimento; l&apos;Anti Hair Wrap tiene la spazzola libera da peli. Il limite reale è l&apos;autonomia dichiarata in ECO: in Max scende parecchio.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/shark-detect-clean-empty-iw3612eu/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/513NvP+yBzL._AC_SL1400_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71ZWX7FsA6L._AC_SL1400_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71pFrBvJVoL._AC_SL1400_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71LepBASt3L._AC_SL1400_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>262.67 EUR</g:price>
+      <g:brand>Shark</g:brand>
+      <g:mpn>B0DDJZ7ZB8</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Aspirapolvere senza filo</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>B0BFBPW1MH</g:id>
       <g:title>Rowenta X-Force 12.60 Animal Care RH98A8</g:title>
       <g:description>Scopa cordless Rowenta con 150 Airwatt, autonomia fino a 45 minuti e tecnologia Flex per raggiungere sotto ai mobili. La spazzola Animal Care è dedicata ai peli di animali domestici e il display Smart Control tiene sotto controllo autonomia e potenza. Non si svuota da sola e in boost dura meno del dichiarato.</g:description>
@@ -12840,7 +12822,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/711XoqMdSvL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71CGjNSg00L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>177.22 EUR</g:price>
+      <g:price>194.89 EUR</g:price>
       <g:brand>Oral-B</g:brand>
       <g:mpn>B088NC5G8K</g:mpn>
       <g:gtin>4210201307464</g:gtin>
@@ -12945,7 +12927,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71YDSM+ey9L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71UP+sU54PL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>119.34 EUR</g:price>
+      <g:price>115.46 EUR</g:price>
       <g:brand>Bosch</g:brand>
       <g:mpn>B09MTPSFZL</g:mpn>
       <g:condition>new</g:condition>
@@ -12962,7 +12944,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71-vSKBztWL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81q03uMf1RL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>118.85 EUR</g:price>
+      <g:price>119.10 EUR</g:price>
       <g:brand>Einhell</g:brand>
       <g:mpn>B07TJ9CBKY</g:mpn>
       <g:condition>new</g:condition>
@@ -13047,7 +13029,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61PJNpk5tvL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71Q-DMLxt-L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>438.94 EUR</g:price>
+      <g:price>395.05 EUR</g:price>
       <g:brand>Samsung</g:brand>
       <g:mpn>B09MZP7Z2C</g:mpn>
       <g:condition>new</g:condition>
@@ -13064,7 +13046,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81-QRg7yYFL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71JcmwUfy6L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>399.00 EUR</g:price>
+      <g:price>408.95 EUR</g:price>
       <g:brand>Dyson</g:brand>
       <g:mpn>B0CN5JW3HQ</g:mpn>
       <g:condition>new</g:condition>
@@ -13140,23 +13122,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>B0DGHWD7CT</g:id>
-      <g:title>Apple AirPods 4</g:title>
-      <g:description>La versione standard degli AirPods di quarta generazione, senza cancellazione del rumore nel titolo. Il formato aperto senza gommini è comodo per molte ore ma non isola, e la tenuta nell&apos;orecchio dipende dalla forma del padiglione. Rendono al meglio con iPhone, grazie ad abbinamento rapido, Siri e audio spaziale.</g:description>
-      <g:link>https://www.pickforme.it/prodotto/apple-airpods-4/</g:link>
-      <g:image_link>https://m.media-amazon.com/images/I/61DvMw16ITL._AC_SL1500_.jpg</g:image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/51MlTIMDdsL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/71DwxJ2ptyL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/61ufCS1HQLL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>99.00 EUR</g:price>
-      <g:brand>Apple</g:brand>
-      <g:mpn>B0DGHWD7CT</g:mpn>
-      <g:condition>new</g:condition>
-      <g:google_product_category>Cuffie e auricolari bluetooth</g:google_product_category>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>B0DK3RXTW4</g:id>
       <g:title>JBL Tune Buds 2</g:title>
       <g:description>Auricolari in-ear con gommini e cancellazione adattiva del rumore, pensati per l&apos;uso quotidiano tra mezzi e ufficio. Hanno IP54, multipoint e sei microfoni. Il suono punta sui bassi JBL; il punto debole segnalato è la vestibilità, che non va bene per tutte le orecchie.</g:description>
@@ -13217,7 +13182,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61ta+treUzL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71J26tHo0NL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>66.90 EUR</g:price>
+      <g:price>53.51 EUR</g:price>
       <g:brand>Xiaomi</g:brand>
       <g:mpn>B0GCLTMTM3</g:mpn>
       <g:condition>new</g:condition>
@@ -13438,7 +13403,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/518TmpKD3kL._AC_SL1000_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71ExlaElPAL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>54.63 EUR</g:price>
+      <g:price>52.49 EUR</g:price>
       <g:brand>Melitta</g:brand>
       <g:mpn>B00JM00PFO</g:mpn>
       <g:condition>new</g:condition>
@@ -13523,7 +13488,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81DpLRgaIsL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71IQJd0fReL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>342.26 EUR</g:price>
+      <g:price>341.05 EUR</g:price>
       <g:brand>Sage</g:brand>
       <g:mpn>B09713NW8H</g:mpn>
       <g:condition>new</g:condition>
@@ -13795,7 +13760,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/9195Vvql2dL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71f79qvzEjL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1301.17 EUR</g:price>
+      <g:price>1287.05 EUR</g:price>
       <g:brand>Sony</g:brand>
       <g:mpn>B01DLMD7DK</g:mpn>
       <g:condition>new</g:condition>
@@ -13897,7 +13862,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/716uODzGYZL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/717JUSBtVqL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>396.00 EUR</g:price>
+      <g:price>389.00 EUR</g:price>
       <g:brand>Canon</g:brand>
       <g:mpn>B0BV6TTT35</g:mpn>
       <g:condition>new</g:condition>
@@ -13999,7 +13964,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71u2E7yrVKL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81gPjviVlpL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>694.42 EUR</g:price>
+      <g:price>1013.13 EUR</g:price>
       <g:brand>Dreame</g:brand>
       <g:mpn>B0CYZWFWRX</g:mpn>
       <g:condition>new</g:condition>
@@ -14033,7 +13998,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81b-emsA3RL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/8156LM45CML._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>731.28 EUR</g:price>
+      <g:price>734.67 EUR</g:price>
       <g:brand>iRobot</g:brand>
       <g:mpn>B0GXWTH75T</g:mpn>
       <g:condition>new</g:condition>
@@ -14398,6 +14363,23 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>B0GVVB5LQ7</g:id>
+      <g:title>Shark PowerDetect Cordless IW1611EU</g:title>
+      <g:description>Scopa senza filo Shark con quattro tecnologie PowerDetect che rilevano sporco, bordi, angoli, tipo di pavimento e direzione di pulizia, regolando la potenza in autonomia. Fino a 60 minuti di autonomia in eco, sistema Anti-Allergen Complete Seal con filtro HEPA e fascio Reveal che rivela la polvere sotto la luce. Tubo Flexology per raggiungere sotto i mobili, batteria agli ioni di litio rimovibile e base di ricarica a parete inclusa.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/shark-powerdetect-cordless/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/61MaNdIkeGL._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/6146DV5l+ML._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/81AxDBUui5L._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/81IZemSk7LL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>236.43 EUR</g:price>
+      <g:brand>Shark</g:brand>
+      <g:mpn>B0GVVB5LQ7</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Aspirapolvere senza filo</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>B0DT7CCWZS</g:id>
       <g:title>Shark PowerPro XL IW3611EU</g:title>
       <g:description>Scopa Shark con testina FloorDetect che rileva il tipo di pavimento e adatta la velocità della spazzola, sistema antigroviglio che libera capelli e peli, e Anti-Allergen Complete Seal per catturare gli allergeni. Design autoportante e batteria rimovibile per la ricarica separata; si trasforma in aspirabriciole con gli accessori inclusi. Fino a 50 minuti di autonomia in eco.</g:description>
@@ -14407,7 +14389,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81unQc5O-GL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81NeqXClV+L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>274.68 EUR</g:price>
+      <g:price>270.25 EUR</g:price>
       <g:brand>Shark</g:brand>
       <g:mpn>B0DT7CCWZS</g:mpn>
       <g:condition>new</g:condition>
@@ -14526,7 +14508,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51chGVeddYL._AC_SL1200_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61Cd5buhPxL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>355.44 EUR</g:price>
+      <g:price>382.99 EUR</g:price>
       <g:brand>Bose</g:brand>
       <g:mpn>B0CCZ1L489</g:mpn>
       <g:condition>new</g:condition>
@@ -14815,7 +14797,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61ji9T5RW6L._AC_SL1000_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61-XPOxvbGL._AC_SL1000_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>281.47 EUR</g:price>
+      <g:price>280.79 EUR</g:price>
       <g:brand>Xiaomi</g:brand>
       <g:mpn>B09KB7T1VL</g:mpn>
       <g:condition>new</g:condition>
@@ -14866,7 +14848,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71xVAlGNWKL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71hGVWF4pzL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>175.09 EUR</g:price>
+      <g:price>229.00 EUR</g:price>
       <g:brand>Blueair</g:brand>
       <g:mpn>B093WYTZHS</g:mpn>
       <g:condition>new</g:condition>
@@ -14925,23 +14907,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>B0GD6Z2YG2</g:id>
-      <g:title>Dreame D20 Air Plus</g:title>
-      <g:description>Il D20 Air Plus è l&apos;occasione della fascia bassa: 20.000 Pa di aspirazione dichiarata, stazione autosvuotante che tiene la polvere in un sacchetto da 4 L per 120 giorni e doppia spazzola antigroviglio. Aspira e lava (con panno trascinato passivo) in un unico passaggio. A 159 euro in offerta è il più equipaggiato della fascia entry-level, se non pretendi il lavaggio panno rotante.</g:description>
-      <g:link>https://www.pickforme.it/prodotto/dreame-d20-air-plus/</g:link>
-      <g:image_link>https://m.media-amazon.com/images/I/61-pWVjG85L._AC_SL1500_.jpg</g:image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/71GvF9vBBdL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/81-OQCPzn8L._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/71RH1YzI4yL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>199.00 EUR</g:price>
-      <g:brand>Dreame</g:brand>
-      <g:mpn>B0GD6Z2YG2</g:mpn>
-      <g:condition>new</g:condition>
-      <g:google_product_category>Robot aspirapolvere</g:google_product_category>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>B01EFV1JTU</g:id>
       <g:title>Panasonic EW-DL83</g:title>
       <g:description>Spazzolino sonico Panasonic con vibrazioni lineari ultraprecise e tre testine intercambiabili per funzioni diverse. Il movimento lineare punta al massaggio delle gengive con setole extra-fini. Non ha sensore di pressione elettronico né app: è un premium classico che punta sulla meccanica di pulizia, non sulla parte smart.</g:description>
@@ -14985,7 +14950,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81fBstitIRL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71cvXXFFDhL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>199.99 EUR</g:price>
+      <g:price>171.99 EUR</g:price>
       <g:brand>Waterpik</g:brand>
       <g:mpn>B0DXW1N3K5</g:mpn>
       <g:condition>new</g:condition>
@@ -15036,7 +15001,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51KkWsmQY3L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/51VV0dlFK0L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>254.76 EUR</g:price>
+      <g:price>303.67 EUR</g:price>
       <g:brand>iRobot</g:brand>
       <g:mpn>B0DV9TBKM1</g:mpn>
       <g:condition>new</g:condition>
@@ -15155,7 +15120,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71SIjp9MIBL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71FWyl-hAXL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>409.99 EUR</g:price>
+      <g:price>299.00 EUR</g:price>
       <g:brand>JBL</g:brand>
       <g:mpn>B0GTMQLV4P</g:mpn>
       <g:condition>new</g:condition>
@@ -15548,7 +15513,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71s7geToS8L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/712MyLbtPyL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>169.99 EUR</g:price>
+      <g:price>199.99 EUR</g:price>
       <g:brand>SIHOO</g:brand>
       <g:mpn>B0G5WQ65P2</g:mpn>
       <g:condition>new</g:condition>
@@ -15650,7 +15615,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71FF10ZOHXL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/51cgGyxkzAL._AC_SL1000_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>131.99 EUR</g:price>
+      <g:price>139.79 EUR</g:price>
       <g:brand>Makita</g:brand>
       <g:mpn>B0DPNP7WFQ</g:mpn>
       <g:condition>new</g:condition>
@@ -15769,7 +15734,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51O6ogFRO9L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/618PkvoIuyL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>109.99 EUR</g:price>
+      <g:price>109.90 EUR</g:price>
       <g:brand>Beko</g:brand>
       <g:mpn>B0DJ8XG1CJ</g:mpn>
       <g:condition>new</g:condition>
@@ -16094,7 +16059,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81dewprk4NL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71paf0ETY4L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>335.74 EUR</g:price>
+      <g:price>335.79 EUR</g:price>
       <g:brand>Winix</g:brand>
       <g:mpn>B0DJG1731C</g:mpn>
       <g:condition>new</g:condition>
@@ -16196,7 +16161,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71WUUGfJBDL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81WJpuqCWCL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>94.57 EUR</g:price>
+      <g:price>44.97 EUR</g:price>
       <g:brand>Oral-B</g:brand>
       <g:mpn>B0G346KJGS</g:mpn>
       <g:gtin>8006530332125</g:gtin>
@@ -16232,7 +16197,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71JIF-vtGAL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81MZMhZGt0L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>245.24 EUR</g:price>
+      <g:price>248.74 EUR</g:price>
       <g:brand>Oral-B</g:brand>
       <g:mpn>B0F2J8W6CB</g:mpn>
       <g:gtin>8006530028202</g:gtin>
@@ -16336,7 +16301,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81K0Qb9NIWL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/812uu26PJQL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>193.07 EUR</g:price>
+      <g:price>193.30 EUR</g:price>
       <g:brand>Metabo</g:brand>
       <g:mpn>B01MQYBFDL</g:mpn>
       <g:condition>new</g:condition>
@@ -16370,7 +16335,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71+yRngMX9L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/712WmOfcDZL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>143.99 EUR</g:price>
+      <g:price>159.00 EUR</g:price>
       <g:brand>DeWalt</g:brand>
       <g:mpn>B09HMSJXT6</g:mpn>
       <g:condition>new</g:condition>
@@ -16421,7 +16386,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81Onpy4AuVL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81--42BVniL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>95.81 EUR</g:price>
+      <g:price>96.06 EUR</g:price>
       <g:brand>Bosch Professional</g:brand>
       <g:mpn>B0BC97Q3C8</g:mpn>
       <g:condition>new</g:condition>
@@ -16523,7 +16488,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71k38CFtLfL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71ho-z9xvxL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>219.99 EUR</g:price>
+      <g:price>245.99 EUR</g:price>
       <g:brand>Sihoo</g:brand>
       <g:mpn>B0C4KJ16DM</g:mpn>
       <g:condition>new</g:condition>
@@ -16540,7 +16505,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71NcuzT8KkL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71OWQ2LTIFL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>219.99 EUR</g:price>
+      <g:price>259.99 EUR</g:price>
       <g:brand>Sihoo</g:brand>
       <g:mpn>B0DDWFV93Z</g:mpn>
       <g:condition>new</g:condition>
@@ -16557,7 +16522,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71iexjU0SOL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71Ir1K9EAoL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>450.51 EUR</g:price>
+      <g:price>455.75 EUR</g:price>
       <g:brand>noblechairs</g:brand>
       <g:mpn>B09BJQQFRJ</g:mpn>
       <g:condition>new</g:condition>
@@ -16625,7 +16590,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61vZTD6hReL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71mhShpHuZL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>90.98 EUR</g:price>
+      <g:price>79.05 EUR</g:price>
       <g:brand>Bialetti</g:brand>
       <g:mpn>B016TLZ0LC</g:mpn>
       <g:condition>new</g:condition>
@@ -16642,7 +16607,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81gNspDIstL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71cDORvvtZL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>89.99 EUR</g:price>
+      <g:price>99.99 EUR</g:price>
       <g:brand>Electrolux</g:brand>
       <g:mpn>B0BX9JCFPY</g:mpn>
       <g:condition>new</g:condition>
@@ -16744,7 +16709,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71RycHqF65L._AC_SL1000_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61+PcJ7SRpL._AC_SL1000_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>115.45 EUR</g:price>
+      <g:price>118.48 EUR</g:price>
       <g:brand>MiaSuite</g:brand>
       <g:mpn>B06XJ81MB9</g:mpn>
       <g:condition>new</g:condition>
@@ -16761,7 +16726,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71s9Viw0yzL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/817IIm63TSL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>253.08 EUR</g:price>
+      <g:price>252.08 EUR</g:price>
       <g:brand>ASUS</g:brand>
       <g:mpn>B0886LBL8R</g:mpn>
       <g:condition>new</g:condition>
@@ -16914,7 +16879,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71Pf2HvohXL._AC_SL1400_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/718AiYhWe8L._AC_SL1400_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>549.99 EUR</g:price>
+      <g:price>377.78 EUR</g:price>
       <g:brand>Shark</g:brand>
       <g:mpn>B0F2217BVS</g:mpn>
       <g:condition>new</g:condition>
@@ -16973,23 +16938,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>B0GKB9R1C4</g:id>
-      <g:title>Hoover HF3 CORE HF3C</g:title>
-      <g:description>Hoover HF3 CORE è la variante base della famiglia HF3: motore brushless con fino a 110 AW di aspirazione dichiarata, tre modalità di potenza e autonomia massima di 60 minuti in Eco. La spazzola principale ha doppia luce LED per intercettare polvere nascosta e la tecnologia Anti-Twist riduce i grovigli di capelli attorno al rullo.</g:description>
-      <g:link>https://www.pickforme.it/prodotto/hoover-hf3-core-brushless/</g:link>
-      <g:image_link>https://m.media-amazon.com/images/I/71tXm0plGCL._AC_SL1500_.jpg</g:image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/81ZN48EP-UL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/713Q3otGaeL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/815+WX1V0ML._AC_SL1500_.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>199.99 EUR</g:price>
-      <g:brand>Hoover</g:brand>
-      <g:mpn>B0GKB9R1C4</g:mpn>
-      <g:condition>new</g:condition>
-      <g:google_product_category>Aspirapolvere senza filo</g:google_product_category>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>B0DR8TGW26</g:id>
       <g:title>Ultimate Ears HYPERBOOM</g:title>
       <g:description>HYPERBOOM è il top di gamma portatile di Ultimate Ears: cassa pensata per feste medie, con bassi profondi, ingresso ottico oltre al Bluetooth e aux, e la possibilità di tenere connessi fino a 4 dispositivi. Batteria dichiarata 24 ore, protezione IPX4 contro gli schizzi (non si immerge), PartyUp per associarla ad altre casse della famiglia UE.</g:description>
@@ -17033,7 +16981,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/816ULGtCfkL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81bs4-GxH-L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>251.05 EUR</g:price>
+      <g:price>251.00 EUR</g:price>
       <g:brand>Ultimate Ears</g:brand>
       <g:mpn>B07W7M189Z</g:mpn>
       <g:condition>new</g:condition>
@@ -17101,7 +17049,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61+xW1QlHxL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61VQwKw9ahL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>59.18 EUR</g:price>
+      <g:price>59.54 EUR</g:price>
       <g:brand>JBL</g:brand>
       <g:mpn>B09TG19K54</g:mpn>
       <g:condition>new</g:condition>
@@ -17152,7 +17100,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/811rauondtL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71GSpKRAmEL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>639.54 EUR</g:price>
+      <g:price>640.85 EUR</g:price>
       <g:brand>MOVA</g:brand>
       <g:mpn>B0GVV2SRGV</g:mpn>
       <g:condition>new</g:condition>
@@ -17357,7 +17305,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/41IBBGxeB7L._AC_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/41IY7D-IdAL._AC_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>91.06 EUR</g:price>
+      <g:price>96.97 EUR</g:price>
       <g:brand>Einhell</g:brand>
       <g:mpn>B08RFY9VFX</g:mpn>
       <g:condition>new</g:condition>
@@ -17459,7 +17407,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61LNUDQaEeL._AC_SL1000_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/616p97ZQAJL._AC_SL1000_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>74.95 EUR</g:price>
+      <g:price>78.47 EUR</g:price>
       <g:brand>Marshall</g:brand>
       <g:mpn>B0D1VN2VB7</g:mpn>
       <g:condition>new</g:condition>
@@ -17565,7 +17513,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71o0liW7P+L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71fH5wOYaiL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>94.82 EUR</g:price>
+      <g:price>94.02 EUR</g:price>
       <g:brand>Instant Pot</g:brand>
       <g:mpn>B08SR2VJG1</g:mpn>
       <g:gtin>0810028583436</g:gtin>
@@ -17583,7 +17531,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/810+3QgyWUL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/51ja8GJdx8L._AC_SL1000_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>103.89 EUR</g:price>
+      <g:price>103.19 EUR</g:price>
       <g:brand>Russell Hobbs</g:brand>
       <g:mpn>B0BHLDZY47</g:mpn>
       <g:condition>new</g:condition>
@@ -17600,7 +17548,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71ZDKhj4B2L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71FBBCbSpPL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>107.93 EUR</g:price>
+      <g:price>96.48 EUR</g:price>
       <g:brand>Lavazza</g:brand>
       <g:mpn>B07H8VRSH2</g:mpn>
       <g:condition>new</g:condition>
@@ -17617,7 +17565,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51aAbB+y2QL._AC_SL1000_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/51DXSyUukYL._AC_SL1176_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>208.95 EUR</g:price>
+      <g:price>199.99 EUR</g:price>
       <g:brand>De&apos;Longhi</g:brand>
       <g:mpn>B0BZTP8ZNP</g:mpn>
       <g:gtin>8004399026940</g:gtin>
@@ -17792,7 +17740,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71COrtplTRL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61qJOYt9W5L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>809.99 EUR</g:price>
+      <g:price>797.99 EUR</g:price>
       <g:brand>Sigma</g:brand>
       <g:mpn>B08XBG9XFF</g:mpn>
       <g:gtin>0085126592653</g:gtin>
@@ -18136,7 +18084,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61-4mnjXcKL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71jkFBz+2CL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>318.64 EUR</g:price>
+      <g:price>318.38 EUR</g:price>
       <g:brand>Bose</g:brand>
       <g:mpn>B07W8QXLCK</g:mpn>
       <g:condition>new</g:condition>
@@ -18170,7 +18118,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/610e7ZUrUDL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71ziYnSHZsL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>149.32 EUR</g:price>
+      <g:price>149.70 EUR</g:price>
       <g:brand>Sennheiser</g:brand>
       <g:mpn>B0CQKDKPS6</g:mpn>
       <g:condition>new</g:condition>
@@ -18319,6 +18267,23 @@
       <g:identifier_exists>yes</g:identifier_exists>
     </item>
     <item>
+      <g:id>B0CZ79LYMS</g:id>
+      <g:title>AOC Gaming 27G4XED</g:title>
+      <g:description>AOC 27G4XED e un 27 pollici Full HD Fast IPS a 180 Hz venduto intorno ai 99 euro, con G-Sync Compatible e HDR10. Fa il salto dai monitor Full HD a 75-100 Hz portando IPS vero e 180 Hz di refresh sotto i 100 euro, cosa che fino a poco tempo fa costava il doppio. Resta uno schermo entry level: base solo inclinabile, nessun USB hub e 27 pollici in Full HD si vedono sulla densita. Per chi gioca competitivo con budget stretto resta uno dei migliori rapporti del mercato.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/aoc-27g4xed/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/71UgALCrgNL._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71+CR4oUUOL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/81AtoqrJk7L._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/516F1buBgDL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>96.73 EUR</g:price>
+      <g:brand>AOC</g:brand>
+      <g:mpn>B0CZ79LYMS</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Monitor da scrivania</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>B0FVX3GZCG</g:id>
       <g:title>BenQ GW2790TE</g:title>
       <g:description>BenQ GW2790TE e un 27 pollici Full HD IPS a 144 Hz con USB-C e Power Delivery 60 W, pensato per lo smart working. Lo stand regola altezza, pivot e rotazione, cosa non scontata sotto i 150 euro, e la certificazione TUV Eye Care copre le ore lunghe davanti allo schermo. Resta un pannello Full HD su 27 pollici: la densita e piu bassa di un QHD e si vede su font piccoli. Per chi vuole la postazione pulita con un cavo solo spendendo poco e un buon compromesso.</g:description>
@@ -18328,7 +18293,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71l5WlcDd-L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71d+MhXcCQL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>158.88 EUR</g:price>
+      <g:price>158.90 EUR</g:price>
       <g:brand>BenQ</g:brand>
       <g:mpn>B0FVX3GZCG</g:mpn>
       <g:condition>new</g:condition>
@@ -18396,7 +18361,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/510klyJfssL._AC_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/515ec1+eYyL._AC_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>215.22 EUR</g:price>
+      <g:price>217.46 EUR</g:price>
       <g:brand>Milwaukee</g:brand>
       <g:mpn>B07KG7CFZY</g:mpn>
       <g:condition>new</g:condition>
@@ -18430,7 +18395,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81vWYELT+rL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81XwCUehk8L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>142.84 EUR</g:price>
+      <g:price>149.78 EUR</g:price>
       <g:brand>DeWalt</g:brand>
       <g:mpn>B09ZB6938S</g:mpn>
       <g:condition>new</g:condition>
@@ -18464,7 +18429,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71gXG7SqgLL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71fezpnPDmL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>324.85 EUR</g:price>
+      <g:price>319.64 EUR</g:price>
       <g:brand>Bosch Professional</g:brand>
       <g:mpn>B0CGX9DS9C</g:mpn>
       <g:condition>new</g:condition>
@@ -18498,7 +18463,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71QOBwaUVhL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81G+IlEHjnL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>448.17 EUR</g:price>
+      <g:price>353.56 EUR</g:price>
       <g:brand>Bosch</g:brand>
       <g:mpn>B01N0S4Y5X</g:mpn>
       <g:condition>new</g:condition>
@@ -18984,6 +18949,21 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>B0H7CH5YPJ</g:id>
+      <g:title>Shark BreatheClear HP062EU</g:title>
+      <g:description>Shark BreatheClear HP062EU è il purificatore compatto Shark con tecnologia NeverChange: il filtro HEPA cattura il 99,98% delle particelle (polvere, peli animali, polline, spore, virus) e dura fino a 6 anni senza sostituzione. Rilevamento autonomo con 3600 letture/ora e regolazione automatica della potenza. Modalità notte con luce attenuata al rilevamento di scarsa illuminazione. Copertura dichiarata 27 mq, 20 W, 2,58 kg.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/shark-breatheclear-hp062eu/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/71KV1brswnL._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/31ioyeHwpZL._AC_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>174.72 EUR</g:price>
+      <g:brand>Shark</g:brand>
+      <g:mpn>B0H7CH5YPJ</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Purificatori d'aria</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>B0H7CWT2NQ</g:id>
       <g:title>Shark BreatheClear HP162EU</g:title>
       <g:description>Shark BreatheClear HP162EU è la versione per stanze di medie dimensioni della gamma BreatheClear: filtro HEPA NeverChange con durata dichiarata fino a 6 anni, cattura 99,98% di polveri, peli, pollini, spore e virus. 3600 rilevamenti/ora con regolazione automatica della potenza e della luce. Copertura dichiarata 30 mq, 25 W, 3,77 kg.</g:description>
@@ -19264,7 +19244,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/91XopUyEjEL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/91-W5spWMtL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>299.99 EUR</g:price>
+      <g:price>294.68 EUR</g:price>
       <g:brand>Sennheiser</g:brand>
       <g:mpn>B0HBG7QTJP</g:mpn>
       <g:condition>new</g:condition>
@@ -19518,7 +19498,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/711AtZ-C3eL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71E3YBzfWLL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>665.53 EUR</g:price>
+      <g:price>666.85 EUR</g:price>
       <g:brand>Gaggia</g:brand>
       <g:mpn>B086H458MP</g:mpn>
       <g:condition>new</g:condition>
@@ -19552,7 +19532,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71lI7FsofcL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81PfxtZO5JL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1249.99 EUR</g:price>
+      <g:price>1250.00 EUR</g:price>
       <g:brand>De&apos;Longhi</g:brand>
       <g:mpn>B01MY9KA4Y</g:mpn>
       <g:condition>new</g:condition>
@@ -19603,7 +19583,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81ncD83AZgL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/712sszup1NL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>479.34 EUR</g:price>
+      <g:price>480.20 EUR</g:price>
       <g:brand>Siemens</g:brand>
       <g:mpn>B0F4RFCH4P</g:mpn>
       <g:condition>new</g:condition>
@@ -19671,7 +19651,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/7127H1CjYML._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71tDqHhwR+L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>283.93 EUR</g:price>
+      <g:price>288.30 EUR</g:price>
       <g:brand>ASUS</g:brand>
       <g:mpn>B0CDMF3W8P</g:mpn>
       <g:condition>new</g:condition>
@@ -19722,7 +19702,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61J1N-G4q3L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71gkQwBSL5L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>326.42 EUR</g:price>
+      <g:price>328.01 EUR</g:price>
       <g:brand>MSI</g:brand>
       <g:mpn>B0DQFC3ZKF</g:mpn>
       <g:condition>new</g:condition>
@@ -19977,7 +19957,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61oi-Tm5JSL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61VUXzbgbXL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>699.00 EUR</g:price>
+      <g:price>700.44 EUR</g:price>
       <g:brand>DJI</g:brand>
       <g:mpn>B0FPRK3FNV</g:mpn>
       <g:condition>new</g:condition>
@@ -20079,7 +20059,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61huyW58UsL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71bHANWNxRL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>70.09 EUR</g:price>
+      <g:price>68.56 EUR</g:price>
       <g:brand>Philips</g:brand>
       <g:mpn>B099NJCW3L</g:mpn>
       <g:condition>new</g:condition>
@@ -20266,7 +20246,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61ZTj2KdCvL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81+-uV0yjcL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>347.00 EUR</g:price>
+      <g:price>346.98 EUR</g:price>
       <g:brand>AEG</g:brand>
       <g:mpn>B0748MM3ZM</g:mpn>
       <g:condition>new</g:condition>
@@ -20383,7 +20363,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71XyfqTNvHL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/719gdYEn-sL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>248.18 EUR</g:price>
+      <g:price>248.00 EUR</g:price>
       <g:brand>Bang &amp; Olufsen</g:brand>
       <g:mpn>B08YRT9T38</g:mpn>
       <g:condition>new</g:condition>
@@ -20484,7 +20464,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81d0Imn8ZEL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71uR8nxaZxL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>171.11 EUR</g:price>
+      <g:price>173.45 EUR</g:price>
       <g:brand>JBL</g:brand>
       <g:mpn>B0GS2RZSHV</g:mpn>
       <g:condition>new</g:condition>
@@ -20676,7 +20656,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61LtWzbNBhL._AC_SL1080_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61PZS3WbIuL._AC_SL1080_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>168.26 EUR</g:price>
+      <g:price>164.80 EUR</g:price>
       <g:brand>Philips</g:brand>
       <g:mpn>B0D9S94PWM</g:mpn>
       <g:condition>new</g:condition>
@@ -20693,7 +20673,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51RSHiAM4EL._AC_SL1000_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/51aEpAaG8FL._AC_SL1000_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>175.18 EUR</g:price>
+      <g:price>175.43 EUR</g:price>
       <g:brand>Philips</g:brand>
       <g:mpn>B0CQMDMSGL</g:mpn>
       <g:condition>new</g:condition>
@@ -20914,7 +20894,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81E0yqywDOL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71JNE64LGhL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>39.37 EUR</g:price>
+      <g:price>39.99 EUR</g:price>
       <g:brand>Oral-B</g:brand>
       <g:mpn>B0CGPJTRPC</g:mpn>
       <g:condition>new</g:condition>
@@ -20931,7 +20911,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81CRWWNUYuL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81W7z97nTqL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>434.61 EUR</g:price>
+      <g:price>430.26 EUR</g:price>
       <g:brand>DeWalt</g:brand>
       <g:mpn>B00T3P46NU</g:mpn>
       <g:gtin>5035048559994</g:gtin>
@@ -21256,7 +21236,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/717wcLy-sZL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61s2BrIughL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>259.99 EUR</g:price>
+      <g:price>309.99 EUR</g:price>
       <g:brand>SIHOO</g:brand>
       <g:mpn>B0H82GP8LL</g:mpn>
       <g:condition>new</g:condition>
@@ -21341,7 +21321,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81XNKZ9HfEL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71sXIHEegmL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>159.00 EUR</g:price>
+      <g:price>99.00 EUR</g:price>
       <g:brand>Nothing</g:brand>
       <g:mpn>B0G6LGJW6D</g:mpn>
       <g:condition>new</g:condition>
@@ -21511,7 +21491,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/617lB-oPHvL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61oC1gk3pjL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>180.09 EUR</g:price>
+      <g:price>179.60 EUR</g:price>
       <g:brand>Makita</g:brand>
       <g:mpn>B07594PQZY</g:mpn>
       <g:condition>new</g:condition>
@@ -21719,7 +21699,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71x1BqMOdgL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/51Ql-eD9kdL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>222.20 EUR</g:price>
+      <g:price>233.32 EUR</g:price>
       <g:brand>MSI</g:brand>
       <g:mpn>B0F3P65X6Q</g:mpn>
       <g:condition>new</g:condition>
@@ -21889,7 +21869,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71JvEDPGR4L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71W1eokmVGL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>439.00 EUR</g:price>
+      <g:price>470.20 EUR</g:price>
       <g:brand>Synology</g:brand>
       <g:mpn>B0BY7LGMNP</g:mpn>
       <g:condition>new</g:condition>
@@ -21991,7 +21971,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/614FPSBpvcL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61iuhvNWVUL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>99.56 EUR</g:price>
+      <g:price>101.86 EUR</g:price>
       <g:brand>MikroTik</g:brand>
       <g:mpn>B0BRSCGFPN</g:mpn>
       <g:condition>new</g:condition>
@@ -22100,24 +22080,6 @@
       <g:gtin>0027242932876</g:gtin>
       <g:condition>new</g:condition>
       <g:google_product_category>Obiettivi fotografici</g:google_product_category>
-      <g:identifier_exists>yes</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>B0GX6TH1XJ</g:id>
-      <g:title>Shark PowerDetect Speed IA1241EU</g:title>
-      <g:description>La Shark PowerDetect Speed IA1241EU è una scopa cordless leggera (3,22 kg) con la novità Reverse Clean, che mantiene l&apos;aspirazione attiva anche durante il movimento all&apos;indietro, cosa che non succede sulla maggior parte delle scope. Spazzola PowerFins Plus con tecnologia Anti Hair Wrap per capelli e peli, filtro HEPA anti-allergeni, batteria rimovibile che garantisce fino a 60 minuti di autonomia. Design flessibile che si piega sotto i mobili bassi, bocchetta per fessure in dotazione. Compatibile con tutti i tipi di pavimento, pensata per case con animali.</g:description>
-      <g:link>https://www.pickforme.it/prodotto/shark-powerdetect-speed-ia1241eu/</g:link>
-      <g:image_link>https://m.media-amazon.com/images/I/61iuGh083SL._AC_SL1500_.jpg</g:image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/61itbTHuSQL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/81pyOzYi5JL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/81xERfTc3ML._AC_SL1500_.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>242.49 EUR</g:price>
-      <g:brand>Shark</g:brand>
-      <g:mpn>B0GX6TH1XJ</g:mpn>
-      <g:gtin>0622356375740</g:gtin>
-      <g:condition>new</g:condition>
-      <g:google_product_category>Aspirapolvere senza filo</g:google_product_category>
       <g:identifier_exists>yes</g:identifier_exists>
     </item>
     <item>
@@ -22270,7 +22232,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/511wwzQWyCL._AC_SL1242_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71ZTpv0vHAL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>329.50 EUR</g:price>
+      <g:price>335.94 EUR</g:price>
       <g:brand>APC</g:brand>
       <g:mpn>B07WJ3DT24</g:mpn>
       <g:condition>new</g:condition>
@@ -22287,7 +22249,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61MGeK0FyJL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61hIcs9JOoL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>356.56 EUR</g:price>
+      <g:price>356.66 EUR</g:price>
       <g:brand>Fujitsu</g:brand>
       <g:mpn>B09H2SS5K9</g:mpn>
       <g:condition>new</g:condition>
@@ -22304,7 +22266,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71uDQ6GWWUL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81KfDdi7NCL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>223.84 EUR</g:price>
+      <g:price>239.99 EUR</g:price>
       <g:brand>Dell</g:brand>
       <g:mpn>B096JVGP6S</g:mpn>
       <g:condition>new</g:condition>
@@ -22528,7 +22490,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/91w0OMDBh+L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71p4IW94QDL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>315.24 EUR</g:price>
+      <g:price>314.81 EUR</g:price>
       <g:brand>DeWalt</g:brand>
       <g:mpn>B07BJ6FSHS</g:mpn>
       <g:condition>new</g:condition>
@@ -22698,7 +22660,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51rCgIauWPL._AC_SL1287_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/41UQGzVCOhL._AC_SL1366_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>125.12 EUR</g:price>
+      <g:price>124.71 EUR</g:price>
       <g:brand>Ubiquiti</g:brand>
       <g:mpn>B0F2GCYRGS</g:mpn>
       <g:condition>new</g:condition>
@@ -23172,6 +23134,24 @@
       <g:identifier_exists>yes</g:identifier_exists>
     </item>
     <item>
+      <g:id>B08F7DCMMX</g:id>
+      <g:title>Oral-B iO 3 nero con custodia da viaggio</g:title>
+      <g:description>L&apos;iO 3 è la porta d&apos;ingresso al mondo iO: mantiene il motore oscillante Oral-B più recente, aggiunge il sensore di pressione a tre colori, offre tre modalità tra pulizia, sensibile e sbiancante. Non ha connettività Bluetooth, ma arrivano custodia da viaggio e una testina di ricambio. A 50 euro resta il miglior ingresso serio in Oral-B senza scendere ai Vitality.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/oralb-io3-nero-custodia/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/412ynR2kwUL._SL500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/51Tlx6NNKRL._SL500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/51NfA38QyrL._SL500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/41vUrdOayiL._SL500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>59.30 EUR</g:price>
+      <g:brand>Oral-B</g:brand>
+      <g:mpn>B08F7DCMMX</g:mpn>
+      <g:gtin>8700216537261</g:gtin>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Spazzolini elettrici</g:google_product_category>
+      <g:identifier_exists>yes</g:identifier_exists>
+    </item>
+    <item>
       <g:id>B09B1VQ121</g:id>
       <g:title>Oclean Flow spazzolino sonico ricaricabile</g:title>
       <g:description>L&apos;Oclean Flow è il sonico d&apos;ingresso del marchio, pensato per il prezzo basso: vibrazione a motore magnetico, resistenza IPX7 e un&apos;autonomia dichiarata di 180 giorni per carica. Rinuncia a sensore di pressione, app e custodia da viaggio: in cambio costa 25 euro e si usa come uno spazzolino tradizionale più efficace, senza riaddestrare la mano all&apos;oscillante Oral-B.</g:description>
@@ -23304,7 +23284,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81brsyJh08L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81nwyLRuvbL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>99.92 EUR</g:price>
+      <g:price>89.16 EUR</g:price>
       <g:brand>TP-Link Tapo</g:brand>
       <g:mpn>B0FH5CVRLL</g:mpn>
       <g:condition>new</g:condition>
@@ -23355,7 +23335,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71jtQFUFwWL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71f7dVJLjRL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>149.00 EUR</g:price>
+      <g:price>149.14 EUR</g:price>
       <g:brand>Reolink</g:brand>
       <g:mpn>B0BZD4P25M</g:mpn>
       <g:condition>new</g:condition>
@@ -23392,23 +23372,6 @@
       <g:price>79.99 EUR</g:price>
       <g:brand>Ring</g:brand>
       <g:mpn>B0FJJM9R3Z</g:mpn>
-      <g:condition>new</g:condition>
-      <g:google_product_category>Sicurezza casa smart</g:google_product_category>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>B0CF8RPX5M</g:id>
-      <g:title>Eufy Video Doorbell E340 Dual-Cam</g:title>
-      <g:description>Videocitofono smart Eufy con due telecamere: una classica che guarda la faccia di chi suona, un&apos;altra inclinata verso il basso che sorveglia il pacco appoggiato a terra. Delivery Guard ti avvisa se qualcuno si avvicina al pacco. Si installa cablata o a batteria. Zero canoni grazie alla memoria 8 GB interna.</g:description>
-      <g:link>https://www.pickforme.it/prodotto/eufy-video-doorbell-e340/</g:link>
-      <g:image_link>https://m.media-amazon.com/images/I/51BlesKiswL._AC_SL1500_.jpg</g:image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/71lVd9h9WoL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/61BgS-0L0uL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/71pvKfJChGL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>179.99 EUR</g:price>
-      <g:brand>Eufy</g:brand>
-      <g:mpn>B0CF8RPX5M</g:mpn>
       <g:condition>new</g:condition>
       <g:google_product_category>Sicurezza casa smart</g:google_product_category>
       <g:identifier_exists>no</g:identifier_exists>
@@ -23559,7 +23522,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61w4BEcGKsL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61rtvTLl+0L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>589.99 EUR</g:price>
+      <g:price>799.99 EUR</g:price>
       <g:brand>SIHOO</g:brand>
       <g:mpn>B0CPDHMLX1</g:mpn>
       <g:condition>new</g:condition>
@@ -23754,6 +23717,23 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>B098TVZ6TS</g:id>
+      <g:title>TP-Link Tapo Tapo C320WS 2K 4MP</g:title>
+      <g:description>La TP-Link Tapo C320WS è la telecamera outdoor che ha riscritto il prezzo d&apos;ingresso: 50 euro per 2K, impermeabile IP66, visione notturna a colori (grazie al faretto incorporato), rilevamento intelligente di persone/veicoli/animali. Audio bidirezionale, storage microSD fino a 256 GB senza abbonamento, allarme luminoso e sonoro. 34.000 recensioni dicono che a questo prezzo è la scelta ovvia per il balcone, il garage o il cancello.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/tp-link-tapo-c320ws/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/41GsF2J3jWL._SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/5190fAnZTIL._SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/51SsMA9yObL._SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/415NiKGu4SL._SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>55.99 EUR</g:price>
+      <g:brand>TP-Link Tapo</g:brand>
+      <g:mpn>B098TVZ6TS</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Sicurezza casa smart</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>B0FNRQYZB8</g:id>
       <g:title>TP-Link Tapo Tapo C610 KIT solare 2K</g:title>
       <g:description>Kit TP-Link con telecamera PTZ 2K e pannello solare incluso. Si installa dove non arriva la presa, segue il movimento su 360 gradi, archivia su microsd. Visione notturna a colori col faretto. Ottimo compromesso tra autonomia e qualità per un recinto o un giardino.</g:description>
@@ -23831,7 +23811,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51YDqzTQeAL._SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/41WrhxhBaNL._SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>198.00 EUR</g:price>
+      <g:price>197.92 EUR</g:price>
       <g:brand>Reolink</g:brand>
       <g:mpn>B0CM34VG3X</g:mpn>
       <g:condition>new</g:condition>
@@ -23899,7 +23879,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/41KlsiiyPFL._SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/41mc9oC7wcL._SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>65.99 EUR</g:price>
+      <g:price>64.16 EUR</g:price>
       <g:brand>Xiaomi</g:brand>
       <g:mpn>B0F633ZP8W</g:mpn>
       <g:condition>new</g:condition>
@@ -24103,7 +24083,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81LFZ5quzLL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81In78yPTTL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>69.84 EUR</g:price>
+      <g:price>69.99 EUR</g:price>
       <g:brand>EZVIZ</g:brand>
       <g:mpn>B0CJTWZTMT</g:mpn>
       <g:condition>new</g:condition>
@@ -24274,7 +24254,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81VpWJ5RBCL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81zWqxZ31wL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>204.17 EUR</g:price>
+      <g:price>209.15 EUR</g:price>
       <g:brand>Ninja</g:brand>
       <g:mpn>B0F4KHWH9M</g:mpn>
       <g:gtin>0622356322676</g:gtin>
@@ -24309,7 +24289,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81FTgC71gXL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71K6Bq4l7GL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>169.99 EUR</g:price>
+      <g:price>159.99 EUR</g:price>
       <g:brand>Emphsism</g:brand>
       <g:mpn>B0GL8SFVCS</g:mpn>
       <g:condition>new</g:condition>
@@ -24530,7 +24510,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71EHnukgD8L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71aCohXqpvL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>33.44 EUR</g:price>
+      <g:price>30.10 EUR</g:price>
       <g:brand>BARBERBOSS</g:brand>
       <g:mpn>B0GJT12LBL</g:mpn>
       <g:condition>new</g:condition>
@@ -24550,6 +24530,23 @@
       <g:price>83.90 EUR</g:price>
       <g:brand>Samsung</g:brand>
       <g:mpn>B0DLC5GSTQ</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Monitor da scrivania</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>B0F5HRV2TN</g:id>
+      <g:title>MSI MAG 242F 24&quot; 200Hz</g:title>
+      <g:description>Monitor MSI da 24 pollici con pannello Rapid IPS a 200Hz: la fluidita che cerchi negli sparatutto, con colori migliori dei vecchi TN economici. Full HD facile da spingere anche con schede video di fascia media. Base senza regolazione in altezza dichiarata.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/msi-mag-242f-24-fhd-200hz/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/715384udzgL._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/717aythi0ZL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71yhCwExxvL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71LveOwx9tL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>127.97 EUR</g:price>
+      <g:brand>MSI</g:brand>
+      <g:mpn>B0F5HRV2TN</g:mpn>
       <g:condition>new</g:condition>
       <g:google_product_category>Monitor da scrivania</g:google_product_category>
       <g:identifier_exists>no</g:identifier_exists>
@@ -24598,7 +24595,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71OOm2RO-WL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71VTXB8NdcL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>317.70 EUR</g:price>
+      <g:price>304.00 EUR</g:price>
       <g:brand>Dell</g:brand>
       <g:mpn>B0F29RH4RY</g:mpn>
       <g:condition>new</g:condition>
@@ -25196,7 +25193,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61Z4pRA2yqL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/617n0nxHJVL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>950.67 EUR</g:price>
+      <g:price>950.55 EUR</g:price>
       <g:brand>Xiaomi</g:brand>
       <g:mpn>B0GYDLFWWT</g:mpn>
       <g:condition>new</g:condition>
@@ -25281,7 +25278,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61bdvILES8L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61Yus3rUMPL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>508.86 EUR</g:price>
+      <g:price>509.23 EUR</g:price>
       <g:brand>FLEXISPOT</g:brand>
       <g:mpn>B071G2NSRP</g:mpn>
       <g:condition>new</g:condition>
@@ -25532,6 +25529,23 @@
       <g:identifier_exists>yes</g:identifier_exists>
     </item>
     <item>
+      <g:id>B0DK8B3W5B</g:id>
+      <g:title>EXCEBET 3043 Direzionale XXL ecopelle verde chiaro</g:title>
+      <g:description>È la variante verde chiaro della direzionale Excebet 3043 Big &amp; Tall: 200 kg di portata, seduta XXL da 57,5 cm con molle insacchettate e poggiapiedi nascosto. Stessa base del modello nero già in catalogo, in un colore che per una volta spezza la monotonia del solito nero da home office. Il prezzo lo paghi tutto sulla portata e sulla seduta extra larga.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/excebet-3043-verde-chiaro-ecopelle/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/61CcBdKAcJL._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71rnooP76BL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/81KK-W4hUoL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71umYLYJCBL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>279.00 EUR</g:price>
+      <g:brand>EXCEBET</g:brand>
+      <g:mpn>B0DK8B3W5B</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Sedie ergonomiche</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>B0DJGTVXB2</g:id>
       <g:title>FLEXISPOT Foldex pieghevole rete</g:title>
       <g:description>Flexispot Foldex ha un&apos;idea semplice ma poco vista in giro: lo schienale si piega a 90 gradi e la sedia scompare sotto la scrivania. Rete respirante, lombare regolabile, poggiatesta 3D, poggiapiedi estraibile e braccioli ribaltabili. È pensata per chi divide la stanza fra lavoro e vita privata e non vuole una sedia da ufficio piantata in soggiorno.</g:description>
@@ -25712,7 +25726,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71Y4ZOymuPL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/713W0jVmZGL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>183.00 EUR</g:price>
+      <g:price>176.00 EUR</g:price>
       <g:brand>Samsung</g:brand>
       <g:mpn>B0CM28TPBY</g:mpn>
       <g:condition>new</g:condition>
@@ -25798,7 +25812,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/718UBgglggL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71OYWvtsCVL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>225.39 EUR</g:price>
+      <g:price>223.37 EUR</g:price>
       <g:brand>Reolink</g:brand>
       <g:mpn>B0DX1T4898</g:mpn>
       <g:condition>new</g:condition>
@@ -26004,7 +26018,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/41ImONwoTZL._SL500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/41oy1E1LOoL._SL500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>249.00 EUR</g:price>
+      <g:price>202.04 EUR</g:price>
       <g:brand>Google</g:brand>
       <g:mpn>B0D8LHH8CX</g:mpn>
       <g:gtin>0840244604646</g:gtin>
@@ -26040,7 +26054,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/41VRgLzuegL._SL500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/41gqdwPmWiL._SL500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>400.21 EUR</g:price>
+      <g:price>401.90 EUR</g:price>
       <g:brand>Bowers &amp; Wilkins</g:brand>
       <g:mpn>B0B349KKSV</g:mpn>
       <g:gtin>0714346337903</g:gtin>
@@ -26233,6 +26247,23 @@
       <g:price>336.99 EUR</g:price>
       <g:brand>Harman Kardon</g:brand>
       <g:mpn>B0FT3PWQPL</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Casse bluetooth</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>B08YS21W3F</g:id>
+      <g:title>Bang &amp; Olufsen Beosound Emerge</g:title>
+      <g:description>Beosound Emerge è lo speaker da scaffale di Bang &amp; Olufsen: formato a libro verticale in alluminio e tessuto, tre vie con driver dedicati per acuti, medi e bassi. Dentro c&apos;è la piattaforma Mozart che unisce AirPlay 2, Chromecast, Spotify Connect e Bluetooth nello stesso corpo, con coppia stereo o multiroom B&amp;O. Non è lo speaker da portare al mare: è quello che i tuoi ospiti ti chiedono subito dove l&apos;hai comprato.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/bang-olufsen-beosound-emerge/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/618-wjCXwlL._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/61256kPQx3L._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71JbEPCuPkL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71mluY1Wl7L._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>1000.00 EUR</g:price>
+      <g:brand>Bang &amp; Olufsen</g:brand>
+      <g:mpn>B08YS21W3F</g:mpn>
       <g:condition>new</g:condition>
       <g:google_product_category>Casse bluetooth</g:google_product_category>
       <g:identifier_exists>no</g:identifier_exists>
@@ -26480,23 +26511,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>B07W4DHLWV</g:id>
-      <g:title>Logitech MX Brio 4K</g:title>
-      <g:description>La MX Brio è la nuova webcam di punta Logitech per il lavoro ibrido: sensore 4K, doppio microfono con cancellazione del rumore, autofocus AI, Show Mode per inquadrare i documenti sulla scrivania, otturatore fisico per la privacy. Si monta sul monitor o su un treppiede, dialoga con Zoom, Teams e Meet senza bisogno di driver. Finitura seria e cavo USB-C intrecciato.</g:description>
-      <g:link>https://www.pickforme.it/prodotto/logitech-mx-brio-4k-webcam/</g:link>
-      <g:image_link>https://m.media-amazon.com/images/I/611pW69e9RL._AC_SL1500_.jpg</g:image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/71xCQfvejqL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/71F8JWb-ClL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/81ptkEH3qOL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>199.99 EUR</g:price>
-      <g:brand>Logitech</g:brand>
-      <g:mpn>B07W4DHLWV</g:mpn>
-      <g:condition>new</g:condition>
-      <g:google_product_category>Ufficio e piccola attività</g:google_product_category>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>B0G2SG3NFT</g:id>
       <g:title>Logitech MX Master 3S for Business</g:title>
       <g:description>L&apos;MX Master 3S è lo standard de facto per chi passa otto ore al giorno al PC. Forma ergonomica che toglie peso dal polso, clic silenziosi al 90 percento rispetto al Master 3, rotella MagSpeed che scorre centinaia di righe in un secondo, sensore 8K DPI che va anche sul vetro. Due dispositivi in parallelo tra Bluetooth e ricevitore Bolt, autonomia di 70 giorni per carica e ricarica USB-C. Logi Options+ permette gesti diversi per applicazione.</g:description>
@@ -26523,7 +26537,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71baEqwpAkL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/619uiaYqU4L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>274.78 EUR</g:price>
+      <g:price>274.66 EUR</g:price>
       <g:brand>Fellowes</g:brand>
       <g:mpn>B07Q8M2GFZ</g:mpn>
       <g:condition>new</g:condition>
@@ -26609,7 +26623,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71sla4s5sRL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71ASvgEDBIL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>210.06 EUR</g:price>
+      <g:price>197.90 EUR</g:price>
       <g:brand>Philips</g:brand>
       <g:mpn>B0DTB7GSNW</g:mpn>
       <g:condition>new</g:condition>
@@ -26626,7 +26640,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71W8Ggb7zAL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71aEQbPJ0GL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>54.87 EUR</g:price>
+      <g:price>55.00 EUR</g:price>
       <g:brand>Philips</g:brand>
       <g:mpn>B0G7KR88LP</g:mpn>
       <g:condition>new</g:condition>
@@ -26660,7 +26674,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/911q8qGcDVL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/91T36epyshL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>21.63 EUR</g:price>
+      <g:price>21.68 EUR</g:price>
       <g:brand>Oral-B</g:brand>
       <g:mpn>B0C6MDD8V6</g:mpn>
       <g:condition>new</g:condition>
@@ -26695,7 +26709,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61kYlyX9oPL._AC_SL1000_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61vK7nMBWrL._AC_SL1000_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>576.19 EUR</g:price>
+      <g:price>576.27 EUR</g:price>
       <g:brand>Philips</g:brand>
       <g:mpn>B0BL898WJZ</g:mpn>
       <g:condition>new</g:condition>
@@ -26918,7 +26932,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61Oy0+be6oS._AC_SL1200_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61b+dLTUeBS._AC_SL1200_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>66.39 EUR</g:price>
+      <g:price>67.65 EUR</g:price>
       <g:brand>Bialetti</g:brand>
       <g:mpn>B096BPJDT7</g:mpn>
       <g:condition>new</g:condition>
@@ -26952,7 +26966,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81dDE79kRjL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71rvlMMhYoL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>294.00 EUR</g:price>
+      <g:price>288.52 EUR</g:price>
       <g:brand>Samsung</g:brand>
       <g:mpn>B09SZGMMGR</g:mpn>
       <g:condition>new</g:condition>
@@ -27057,7 +27071,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71e470Tj8fL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/716dqdDS7kL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>109.00 EUR</g:price>
+      <g:price>123.45 EUR</g:price>
       <g:brand>Moulinex</g:brand>
       <g:mpn>B0B8J4Z5DW</g:mpn>
       <g:condition>new</g:condition>
@@ -27346,7 +27360,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61+jIGWsZwL._AC_SL1000_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61Gko9SGcLL._AC_SL1000_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>147.46 EUR</g:price>
+      <g:price>147.21 EUR</g:price>
       <g:brand>HP</g:brand>
       <g:mpn>B0B5MLM27S</g:mpn>
       <g:condition>new</g:condition>
@@ -27363,7 +27377,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61F1tb7iCyL._AC_SL1000_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61mgr1HwlzL._AC_SL1000_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>261.03 EUR</g:price>
+      <g:price>260.91 EUR</g:price>
       <g:brand>HP</g:brand>
       <g:mpn>B0BFBHM92L</g:mpn>
       <g:condition>new</g:condition>
@@ -27667,6 +27681,23 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>B09GK8LBWS</g:id>
+      <g:title>CalDigit TS4 Thunderbolt 4 Dock</g:title>
+      <g:description>Il TS4 è per chi lavora davvero dal portatile e ogni mattina dovrebbe collegare monitor, rete, audio, dischi e alimentatore. Qui passa tutto da un cavo Thunderbolt: 18 porte, tra cui tre Thunderbolt 4 e cinque USB-A, Ethernet a 2,5 Gigabit e uno slot SD davanti, con 98 W che bastano anche a un portatile grosso sotto carico. Costa quanto un monitor, ma è un accessorio che ti segue attraverso più computer. 4,2 stelle su 1.678 recensioni.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/caldigit-ts4-thunderbolt-4-dock/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/61RBOqHLI0L._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71YqWcZ8ufL._AC_SL1250_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/611QXPpNwZL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71xlYe+uxJL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>455.52 EUR</g:price>
+      <g:brand>CalDigit</g:brand>
+      <g:mpn>B09GK8LBWS</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Ufficio e piccola attività</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>B07KP6S5RD</g:id>
       <g:title>Epson WorkForce ES-60W</g:title>
       <g:description>Uno scanner che pesa come uno smartphone grande e sta nella borsa del portatile. Ha la batteria dentro e il Wi-Fi Direct, quindi scansioni dal telefono subito dopo l&apos;incontro, senza cercare una presa e senza accendere il PC. Un foglio in quattro secondi a 600 dpi, e passano anche i biglietti da visita e la carta lunga fino a 1,8 metri. Un foglio per volta però: il caricatore automatico non c&apos;è.</g:description>
@@ -27923,21 +27954,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>B0C3WJTJDD</g:id>
-      <g:title>adidas Court Spec 2</g:title>
-      <g:description>adidas Court Spec 2: scarpa da tennis unisex entry level, tomaia sintetica rinforzata, ammortizzazione EVA, suola all-court. Al 22/11/2026 su amazon.it 43,99 € con 4,5/5 su 761 recensioni (una delle più vendute della categoria). Posizionamento: chi inizia e vuole una scarpa da tennis riconoscibile senza spendere oltre 50 €.</g:description>
-      <g:link>https://www.pickforme.it/prodotto/adidas-court-spec-2/</g:link>
-      <g:image_link>https://m.media-amazon.com/images/I/51VQTBwfeFL._AC_SL1500_.jpg</g:image_link>
-
-      <g:availability>in_stock</g:availability>
-      <g:price>52.90 EUR</g:price>
-      <g:brand>adidas</g:brand>
-      <g:mpn>B0C3WJTJDD</g:mpn>
-      <g:condition>new</g:condition>
-      <g:google_product_category>Scarpe da tennis</g:google_product_category>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>B0G2MBZ6ZT</g:id>
       <g:title>ASICS Gel Challenger 15 Clay</g:title>
       <g:description>ASICS Gel Challenger 15 Clay: scarpa da tennis specifica per terra rossa, ammortizzazione GEL al tallone, battistrada herringbone pieno, fascia media ASICS. Al 22/11/2026 su amazon.it 79,04 € con 4,6/5 su 89 recensioni. Posizionamento: chi gioca regolarmente su terra senza budget illimitato.</g:description>
@@ -27945,7 +27961,7 @@
       <g:image_link>https://m.media-amazon.com/images/I/61tGXq91sIL._AC_SL1500_.jpg</g:image_link>
 
       <g:availability>in_stock</g:availability>
-      <g:price>71.72 EUR</g:price>
+      <g:price>70.19 EUR</g:price>
       <g:brand>ASICS</g:brand>
       <g:mpn>B0G2MBZ6ZT</g:mpn>
       <g:condition>new</g:condition>
@@ -28307,7 +28323,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/51wV4V+bmUL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/41D8+jPGzxL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>386.84 EUR</g:price>
+      <g:price>386.85 EUR</g:price>
       <g:brand>Numatic</g:brand>
       <g:mpn>B0B5VP2CWL</g:mpn>
       <g:condition>new</g:condition>
@@ -28392,7 +28408,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71429tpbtaL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61-yGpt7wZL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>388.90 EUR</g:price>
+      <g:price>423.90 EUR</g:price>
       <g:brand>Venta</g:brand>
       <g:mpn>B07HHG283V</g:mpn>
       <g:gtin>4011143465010</g:gtin>
@@ -28715,7 +28731,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61XweRfYJpL._AC_SL1400_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/51WHugZbEcL._AC_SL1001_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>25.65 EUR</g:price>
+      <g:price>19.08 EUR</g:price>
       <g:brand>D MODUN</g:brand>
       <g:mpn>B0FR9GZCBQ</g:mpn>
       <g:condition>new</g:condition>
@@ -28800,7 +28816,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/811uzfOeQiL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81C4t33m8uL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>39.50 EUR</g:price>
+      <g:price>53.08 EUR</g:price>
       <g:brand>Midea</g:brand>
       <g:mpn>B0FGJCQFBD</g:mpn>
       <g:condition>new</g:condition>
@@ -28940,6 +28956,23 @@
       <g:price>99.99 EUR</g:price>
       <g:brand>Beurer</g:brand>
       <g:mpn>B00OTVLNX4</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Termocoperte</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>B00P2J6GR0</g:id>
+      <g:title>Innoliving INN-063 scaldaletto singolo</g:title>
+      <g:description>Se ti serve solo scaldare il letto singolo prima di dormire e non vuoi spendere, l&apos;Innoliving INN-063 fa esattamente quello a poco più di venti euro. Ha tre livelli di temperatura con spia luminosa, il tessuto in poliestere è lavabile e il comando si stacca per pulirlo. C&apos;è il controllo delle sovratemperature che interviene se qualcosa scalda troppo. Garanzia Innoliving di 36 mesi.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/innoliving-inn-063-singolo/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/61HrpAdSltL._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/61jV1xGJ8zL._AC_SL1254_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71XVuqgXlCL._AC_SL1254_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71Zsvaio6vL._AC_SL1254_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>27.95 EUR</g:price>
+      <g:brand>Innoliving</g:brand>
+      <g:mpn>B00P2J6GR0</g:mpn>
       <g:condition>new</g:condition>
       <g:google_product_category>Termocoperte</g:google_product_category>
       <g:identifier_exists>no</g:identifier_exists>
@@ -29088,7 +29121,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/713jUosnGGL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/91fVgQzxgcL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>38.99 EUR</g:price>
+      <g:price>49.83 EUR</g:price>
       <g:brand>Rowenta</g:brand>
       <g:mpn>B0FF9SCJHD</g:mpn>
       <g:condition>new</g:condition>
@@ -29331,7 +29364,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/61WFxounGdL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71bFJ5fDOwL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>146.40 EUR</g:price>
+      <g:price>146.50 EUR</g:price>
       <g:brand>Babolat</g:brand>
       <g:mpn>B0CRKWPXJV</g:mpn>
       <g:gtin>3324922081662</g:gtin>
@@ -29435,7 +29468,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/510xFZ-HcGL._AC_SL1200_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61dI6coR8AL._AC_SL1200_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>88.35 EUR</g:price>
+      <g:price>87.21 EUR</g:price>
       <g:brand>Mizuno</g:brand>
       <g:mpn>B095HVWVPH</g:mpn>
       <g:condition>new</g:condition>
@@ -29812,7 +29845,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81MKsKj8u3L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81i71-7KwEL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>101.62 EUR</g:price>
+      <g:price>103.65 EUR</g:price>
       <g:brand>Medisana</g:brand>
       <g:mpn>B07XS6JBTF</g:mpn>
       <g:condition>new</g:condition>
@@ -29948,7 +29981,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/81dhY75BeQL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/81AdpigucxL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>197.99 EUR</g:price>
+      <g:price>219.99 EUR</g:price>
       <g:brand>STRONG</g:brand>
       <g:mpn>B0CRVS95MG</g:mpn>
       <g:condition>new</g:condition>
@@ -30252,7 +30285,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71HNi6AsD3L._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/61xfafS8LWL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>136.40 EUR</g:price>
+      <g:price>112.20 EUR</g:price>
       <g:brand>Head</g:brand>
       <g:mpn>B0DQLLS451</g:mpn>
       <g:condition>new</g:condition>
@@ -30320,7 +30353,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71PEUWlzuUL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71EMhdZYvBL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>62.30 EUR</g:price>
+      <g:price>66.06 EUR</g:price>
       <g:brand>K-Swiss</g:brand>
       <g:mpn>B0FSL85H13</g:mpn>
       <g:condition>new</g:condition>
@@ -30371,7 +30404,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/71bUoEn7VzS._AC_SL1300_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71jCwQlKylL._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>13.77 EUR</g:price>
+      <g:price>13.99 EUR</g:price>
       <g:brand>Head</g:brand>
       <g:mpn>B07XG5YC1J</g:mpn>
       <g:condition>new</g:condition>
@@ -30473,7 +30506,7 @@
       <g:additional_image_link>https://m.media-amazon.com/images/I/91ZVPfeijyL._AC_SL1500_.jpg</g:additional_image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71uDkSMSE7L._AC_SL1500_.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>158.35 EUR</g:price>
+      <g:price>150.11 EUR</g:price>
       <g:brand>Stadler Form</g:brand>
       <g:mpn>B002WGLQS0</g:mpn>
       <g:condition>new</g:condition>
@@ -30973,6 +31006,157 @@
       <g:price>80.38 EUR</g:price>
       <g:brand>Head</g:brand>
       <g:mpn>B0D7LYMRC5</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Borse da tennis</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>B0FN7MSY4L</g:id>
+      <g:title>Anker SOLIX C1000 Gen 2</g:title>
+      <g:description>La C1000 Gen 2 tiene 1024 Wh e spinge 2000 W continui, abbastanza per far andare insieme frigorifero, luci e qualche piccolo elettrodomestico durante un blackout. Il numero che la distingue davvero è la ricarica: dalla presa di casa torna piena in circa 49 minuti, quindi la rimetti in sesto nel tempo di una pausa pranzo. Fa anche da gruppo di continuità, passando alla batteria in pochi millisecondi senza spegnere il computer.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/anker-solix-c1000-gen2/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/71aAx+p6J9L._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71YefnGv+JL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71K0LOnPKxL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71aehluJxAL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>699.99 EUR</g:price>
+      <g:brand>Anker</g:brand>
+      <g:mpn>B0FN7MSY4L</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Power station portatili</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>B0FL7KYX16</g:id>
+      <g:title>Bluetti Elite 30 V2</g:title>
+      <g:description>Con 288 Wh e un&apos;uscita in corrente alternata da 600 W, la Elite 30 V2 sta nel mezzo tra il power bank gonfiato e la stazione da casa. La prendi in mano senza sforzo e la porti in tenda o in camper, ma regge comunque un piccolo frigo da campeggio o un ventilatore, cosa che molte unità da questa taglia non fanno. Si ricarica alla presa in circa 70 minuti e usa celle LiFePO4, quindi dura negli anni.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/bluetti-elite-30-v2/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/71pPzWHeGKL._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71-Jnu8oi0L._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/710FIYcsGBL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71kulk4JJLL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>279.00 EUR</g:price>
+      <g:brand>Bluetti</g:brand>
+      <g:mpn>B0FL7KYX16</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Power station portatili</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>B0GJC2M84T</g:id>
+      <g:title>DJI Power 1000 Mini</g:title>
+      <g:description>La Power 1000 Mini punta tutto sul rapporto tra capacità e ingombro: 1008 Wh di batteria LiFePO4 in un formato pensato per entrare in macchina senza occupare spazio prezioso. Eroga fino a 1000 W, quindi copre frigo da campeggio, luci e ricariche multiple, e torna all&apos;80 per cento in circa 58 minuti dalla presa. Ha il caricatore da auto integrato e l&apos;MPPT per i pannelli solari, utile per chi vive il fuori casa.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/dji-power-1000-mini/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/71ajr+qwq9L._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71fwaT4SnEL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/716i+dq2HVL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71rCMnuecEL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>579.00 EUR</g:price>
+      <g:brand>DJI</g:brand>
+      <g:mpn>B0GJC2M84T</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Power station portatili</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>B0GYRKHBMX</g:id>
+      <g:title>ELECAENTA 192Wh</g:title>
+      <g:description>La ELECAENTA è una stazione di soccorso leggera: 192 Wh di batteria LiFePO4 in poco più di un chilo e mezzo, con sei uscite che caricano più dispositivi insieme senza fare i turni. L&apos;USB-C arriva a 100 W, comodo per un portatile, e c&apos;è anche una presa in alternata per i piccoli apparecchi. Si ricarica da presa, auto o pannello solare, con una luce di emergenza integrata. Non è da casa, ma per il campeggio leggero fa il suo mestiere.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/elecaenta-192wh/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/71BtlSNWgmL._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71VLMkBcHpL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71Ml8U1FKJL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71ToGTxBMPL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>119.98 EUR</g:price>
+      <g:brand>ELECAENTA</g:brand>
+      <g:mpn>B0GYRKHBMX</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Power station portatili</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>B0CSHZZDTP</g:id>
+      <g:title>Babolat Jet Tere 2 Clay</g:title>
+      <g:description>La Jet Tere 2 è la proposta di Babolat per chi si muove tanto sulla terra rossa e cerca una calzata che tenga il piede fermo. Chi la prova la descrive come avvolgente, quasi stretta all&apos;inizio, e proprio quell&apos;aderenza la rende sicura negli scatti e nelle frenate. La tomaia Matryx resiste bene all&apos;abrasione della terra, così la suola non si consuma dopo poche partite. Il compromesso è il rodaggio iniziale, serve qualche uscita per abituarsi.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/babolat-jet-tere-2-clay/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/811fYTGmq0L._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/81mXZWW63EL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/81NX0KoTIqL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71rnXt03OFL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>55.00 EUR</g:price>
+      <g:brand>Babolat</g:brand>
+      <g:mpn>B0CSHZZDTP</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Scarpe da tennis</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>B0GKHSTK3P</g:id>
+      <g:title>Wilson Rush Lite 5 Clay</g:title>
+      <g:description>La Rush Lite 5 Clay è pensata per chi vuole una scarpa da terra agile, senza il peso dei modelli più corazzati. La piastra in TPU dà struttura al passo e aiuta nelle transizioni rapide, mentre l&apos;ammortizzazione R-DST+ smorza l&apos;impatto senza irrigidire. Chi la usa la trova comoda e adatta al gioco dinamico su terra. Resta una scarpa da fascia club, quindi chi gioca ogni giorno a ritmi intensi potrebbe volerne una più robusta.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/wilson-rush-lite-5-clay/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/71xMahqQmeL._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71pYAmiYuKL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71kkXwkowKL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/81G8stDoJwL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>77.50 EUR</g:price>
+      <g:brand>Wilson</g:brand>
+      <g:mpn>B0GKHSTK3P</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Scarpe da tennis</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>B001O4GMW6</g:id>
+      <g:title>Tecnifibre Synthetic Gut Matassa 200m</g:title>
+      <g:description>Questa corda sintetica di Tecnifibre è la scelta pratica per chi incorda spesso e vuole contenere la spesa: una matassa da 200 metri copre molte racchette. Chi la usa la trova morbida e facile da montare, con una resa confortevole sul braccio. Essendo una synthetic gut le corde si spostano un po&apos; di più e la durata è inferiore a un monofilamento o a un multifilamento di gamma alta, ma chi sceglie questo tipo lo sa già: paga il comfort e il prezzo, non la tenuta estrema.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/tecnifibre-synthetic-gut-200m/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/613XF5+G4RS._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/61QefKlJlLL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>51.34 EUR</g:price>
+      <g:brand>Tecnifibre</g:brand>
+      <g:mpn>B001O4GMW6</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Corde da tennis (incordature)</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>B0G4FJS3QK</g:id>
+      <g:title>HEAD Pro Bag XL</g:title>
+      <g:description>La Pro Bag XL di HEAD è il formato grande, da 10 a 12 racchette divise in più scomparti, con uno spazio separato per le scarpe così non sporcano il resto. Chi l&apos;ha comprata la descrive come robusta e ben costruita, il tipo di borsa che dura. Lo scomparto termico aiuta a proteggere telai e corde dagli sbalzi di temperatura in auto o al sole. È pensata per il giocatore serio o per chi condivide l&apos;attrezzatura, non per chi porta una sola racchetta.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/head-pro-bag-xl/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/812WyVHzv5L._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71YJIxXrowL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71J+ItHxEvL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/81Ez3IJdakL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>98.00 EUR</g:price>
+      <g:brand>HEAD</g:brand>
+      <g:mpn>B0G4FJS3QK</g:mpn>
+      <g:condition>new</g:condition>
+      <g:google_product_category>Borse da tennis</g:google_product_category>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>B0DFWT66G5</g:id>
+      <g:title>Amexo Tennis Backpack</g:title>
+      <g:description>L&apos;Amexo è uno zaino da tennis a prezzo contenuto che punta sullo spazio: tiene una o due racchette, ha un vano separato per le scarpe e tante tasche per palline, accessori e borraccia. Va bene anche per padel e badminton. Chi lo compra lo trova comodo e sorprendentemente grande per la cifra, mentre qualcuno segnala che i materiali restano quelli di una fascia economica. È la scelta pratica per chi vuole uno zaino ordinato senza spendere troppo.</g:description>
+      <g:link>https://www.pickforme.it/prodotto/amexo-tennis-backpack/</g:link>
+      <g:image_link>https://m.media-amazon.com/images/I/71LLdhqRflL._AC_SL1500_.jpg</g:image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71O6d3FcjdL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71nyEBdgRaL._AC_SL1500_.jpg</g:additional_image_link>
+      <g:additional_image_link>https://m.media-amazon.com/images/I/71XqesaAC7L._AC_SL1500_.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>30.59 EUR</g:price>
+      <g:brand>Amexo</g:brand>
+      <g:mpn>B0DFWT66G5</g:mpn>
       <g:condition>new</g:condition>
       <g:google_product_category>Borse da tennis</g:google_product_category>
       <g:identifier_exists>no</g:identifier_exists>
