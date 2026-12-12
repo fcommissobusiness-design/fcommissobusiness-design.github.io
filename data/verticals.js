@@ -930,7 +930,7 @@ window.VERTICALS = [
   season: { peak: [1, 5, 6], warm: [2, 3, 4, 7, 8], label: 'Picco a gennaio (Australian Open) e primavera (Roland Garros, stagione)', curve: 'stagione' },
   commission: 0.04,
   claim: 'Peso, bilanciamento, pattern corde, piano di gioco: 4 variabili decidono quale e\' giusta per te. Non quella che usa il tuo giocatore preferito.',
-  why: 'La scelta della racchetta e\' tra le decisioni più\' personali nello sport amatoriale: dipende dal tuo stile (piatto vs top spin), dalla forza del braccio, dal livello (principiante, intermedio, agonista). Perfetta per un motore di raccomandazione.',
+  why: 'La scelta della racchetta e\' tra le decisioni più personali nello sport amatoriale: dipende dal tuo stile (piatto vs top spin), dalla forza del braccio, dal livello (principiante, intermedio, agonista). Perfetta per un motore di raccomandazione.',
   /* Fuori dal motore le racchette junior (05/12/26). Il questionario e' tutto
      tarato su adulti (peso, swingweight, gomito del tennista, livello di gioco):
      una racchetta da bambino non e' un sostituto. Senza questo filtro la Wilson
@@ -960,7 +960,7 @@ window.VERTICALS = [
       options: [
         { id: 'ts', label: 'Top spin: colpi carichi, molta rotazione', slug: 'per-top-spin', seoTitle: 'Migliori racchette da tennis per top spin', reason: 'stile top spin', score: p => (p.attrs.stringPattern === '16x19' ? 3 : p.attrs.stringPattern === '16x20' ? 1 : -1) + (p.attrs.headSize >= 100 ? 1 : 0) },
         { id: 'pi', label: 'Piatto: colpi diretti, poca rotazione', slug: 'per-piatto', seoTitle: 'Migliori racchette da tennis per gioco piatto', reason: 'stile piatto', score: p => (p.attrs.stringPattern === '18x20' ? 3 : p.attrs.stringPattern === '16x20' ? 1 : -1) + (p.attrs.weight >= 305 ? 1 : 0) },
-        { id: 'co', label: 'Controllo e varietà\' (slice, volee, misura)', slug: 'per-controllo', seoTitle: 'Migliori racchette da tennis per il controllo', reason: 'stile controllo', score: p => (p.attrs.stringPattern === '18x20' ? 2 : 0) + (p.attrs.headSize <= 98 ? 2 : -1) + (p.attrs.weight >= 310 ? 1 : 0) } ] },
+        { id: 'co', label: 'Controllo e varietà (slice, volee, misura)', slug: 'per-controllo', seoTitle: 'Migliori racchette da tennis per il controllo', reason: 'stile controllo', score: p => (p.attrs.stringPattern === '18x20' ? 2 : 0) + (p.attrs.headSize <= 98 ? 2 : -1) + (p.attrs.weight >= 310 ? 1 : 0) } ] },
     { id: 'braccio', question: 'Hai avuto problemi al braccio o al gomito?', seoIntent: 'racchetta tennis per gomito del tennista',
       options: [
         { id: 'si', label: 'Si\', soffro (o ho sofferto) di gomito del tennista', slug: 'per-gomito-del-tennista', seoTitle: 'Migliori racchette da tennis per il gomito del tennista', reason: 'problema braccio/gomito', score: p => (p.attrs.armFriendly ? 4 : p.attrs.weight < 290 ? -2 : 0) + (p.attrs.stiffness && p.attrs.stiffness <= 63 ? 2 : p.attrs.stiffness >= 70 ? -3 : 0) },
@@ -988,10 +988,10 @@ window.VERTICALS = [
   dept: 'Sport',
   season: { peak: [3, 4, 5], warm: [1, 2, 6, 7, 8, 9], label: 'Picco a inizio stagione (marzo-maggio) e secondo picco settembre', curve: 'stagione' },
   commission: 0.04,
-  claim: 'La scarpa da tennis giusta non e\' la più\' bella: dipende da dove giochi (terra o cemento), quanto pesi, se hai problemi al tallone o alle caviglie.',
-  why: 'Terra rossa e cemento richiedono suole diverse: battistrada herringbone per slide sulla terra, tasselli bassi per cemento. Chi gioca su una sola superficie può\' prendere scarpa dedicata; chi alterna sceglie un all-court. La scelta sbagliata porta a scivolate inaspettate o consumo precoce.',
+  claim: 'La scarpa da tennis giusta non e\' la più bella: dipende da dove giochi (terra o cemento), quanto pesi, se hai problemi al tallone o alle caviglie.',
+  why: 'Terra rossa e cemento richiedono suole diverse: battistrada herringbone per slide sulla terra, tasselli bassi per cemento. Chi gioca su una sola superficie può prendere scarpa dedicata; chi alterna sceglie un all-court. La scelta sbagliata porta a scivolate inaspettate o consumo precoce.',
   facets: [
-    { id: 'superficie', question: 'Su che superficie giochi di più\'?', seoIntent: 'scarpe tennis per [superficie]',
+    { id: 'superficie', question: 'Su che superficie giochi di più?', seoIntent: 'scarpe tennis per [superficie]',
       options: [
         { id: 'cl', label: 'Terra rossa / terra battuta', slug: 'per-terra-rossa', seoTitle: 'Migliori scarpe da tennis per terra rossa', reason: 'terra rossa', score: p => (p.attrs.surface === 'clay' ? 4 : p.attrs.surface === 'all-court' ? 1 : -3) },
         { id: 'ce', label: 'Cemento o sintetico (hard court)', slug: 'per-cemento', seoTitle: 'Migliori scarpe da tennis per cemento', reason: 'cemento o sintetico', score: p => (p.attrs.surface === 'hard' ? 4 : p.attrs.surface === 'all-court' ? 2 : -2) },
@@ -1010,18 +1010,18 @@ window.VERTICALS = [
 },
 {
   id: 'dampener-tennis', name: 'Antivibranti (dampener) tennis', short: 'Antivibranti tennis', singular: 'antivibrante (dampener)',
-  seasonWhy: 'Gli antivibranti vanno cambiati con regolarita\' (1-2 volte all\'anno) perché\' il silicone si indurisce e perde efficacia. Nessun picco stagionale: la domanda e\' costante.',
+  seasonWhy: 'Gli antivibranti vanno cambiati con regolarita\' (1-2 volte all\'anno) perché il silicone si indurisce e perde efficacia. Nessun picco stagionale: la domanda e\' costante.',
   keywords: 'antivibranti tennis,dampener,ammortizzatore racchetta,anti vibrazioni,head pro damp,wilson pro feel,djokovic dampener,smorzatore corde,silicone,worm dampener',
   dept: 'Sport',
   season: { peak: [], warm: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], label: 'Vendita costante tutto l\'anno', curve: 'stabile' },
   commission: 0.04,
-  claim: 'Un pezzo di silicone da 5 euro che riduce del 60% le vibrazioni che arrivano al tuo braccio. Senza, dopo 20 anni di gioco, il gomito paga il conto.',
-  why: 'Pochi accessori tennis hanno un rapporto costo/beneficio così\' chiaro: un dampener costa 5 euro e previene gomito del tennista. Quasi tutti i pro lo usano (eccezioni famose: Federer, che preferisce feedback puro). Due tipi: button (bottone piccolo tra due corde basse) o worm (lungo che copre 5-7 corde).',
+  claim: 'Cambia il suono della racchetta e smorza il ronzio delle corde, non l\'urto che arriva al braccio. Costa pochissimo, si monta in dieci secondi, e il suo valore sta tutto nel feeling: chi lo prova non torna indietro.',
+  why: 'Costa pochissimo e cambia subito la sensazione del colpo, ma va capito per cosa serve: smorza la vibrazione delle corde, quindi toglie il \'ping\' metallico e il suono diventa più secco. Sull\'urto che arriva al gomito non incide: quello dipende da corda, tensione, dimensione del manico e tecnica, e nessun gommino lo risolve. Quasi tutti i professionisti lo usano, con eccezioni famose come Federer, che preferisce il feedback pulito. Due tipi: a bottone, piccolo, fra le due corde centrali basse; a profilo lungo, intrecciato su cinque o sette corde.',
   facets: [
     { id: 'tipo', question: 'Che tipo di dampener preferisci?', seoIntent: 'dampener tennis [tipo]',
       options: [
         { id: 'bu', label: 'Button (bottone piccolo, standard)', slug: 'button', seoTitle: 'Migliori dampener button per tennis', reason: 'tipo button', score: p => (p.attrs.type === 'button' || p.attrs.type === 'button-flying' ? 3 : -2) },
-        { id: 'wo', label: 'Worm (lungo, copre più\' corde)', slug: 'worm', seoTitle: 'Migliori dampener worm per tennis', reason: 'tipo worm', score: p => (p.attrs.type === 'worm' ? 3 : -2) },
+        { id: 'wo', label: 'Worm (lungo, copre più corde)', slug: 'worm', seoTitle: 'Migliori dampener worm per tennis', reason: 'tipo worm', score: p => (p.attrs.type === 'worm' ? 3 : -2) },
         { id: 'in', label: 'Non so, scegli tu', slug: null, reason: 'nessuna preferenza tipo' } ] },
     { id: 'budget', question: 'Qual e\' il tuo budget?', seoIntent: 'dampener tennis prezzo',
       options: [
@@ -1064,8 +1064,8 @@ window.VERTICALS = [
   dept: 'Sport',
   season: { peak: [3, 4], warm: [1, 2, 5, 6, 7, 8, 9, 10, 11], label: 'Picco a inizio stagione (marzo-aprile)', curve: 'stabile' },
   commission: 0.04,
-  claim: 'La corda giusta vale più\' della racchetta: cambia il feeling più\' del telaio. Chi gioca con RPM Blast una volta non torna più\' al Synthetic Gut.',
-  why: 'Il tipo di corda (poly, multifilamento, budello) determina il feeling in campo più\' del telaio: stessa racchetta con due corde diverse sembra due racchette. Scelta dipende da livello, stile (top spin vs piatto) e salute del braccio. La guida comune: poly per top spin, multifilamento per comfort braccio, synthetic gut per principianti.',
+  claim: 'La corda cambia la risposta della racchetta più del telaio: la stessa racchetta, incordata in due modi diversi, sembra due racchette. Poliestere per la rotazione e il controllo, fibre morbide per il braccio, nylon per chi comincia.',
+  why: 'Il tipo di corda (poly, multifilamento, budello) determina il feeling in campo più del telaio: stessa racchetta con due corde diverse sembra due racchette. Scelta dipende da livello, stile (top spin vs piatto) e salute del braccio. La guida comune: poly per top spin, multifilamento per comfort braccio, synthetic gut per principianti.',
   facets: [
     { id: 'tipo', question: 'Che tipo di corda cerchi?', seoIntent: 'corde tennis [tipo]',
       options: [
