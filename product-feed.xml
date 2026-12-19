@@ -3,7 +3,7 @@
   <channel>
     <title>PickForMe · You need it. We pick it.</title>
     <link>https://www.pickforme.it/</link>
-    <description>Feed prodotti selezionati del catalogo PickForMe (1837 prodotti · aggiornato 2026-12-19).</description>
+    <description>Feed prodotti selezionati del catalogo PickForMe (1835 prodotti · aggiornato 2026-12-19).</description>
     <item>
       <g:id>B0DCVYS9FQ</g:id>
       <g:title>Dreame L10s Ultra</g:title>
@@ -3794,24 +3794,6 @@
       <g:condition>new</g:condition>
       <g:google_product_category>Robot aspirapolvere</g:google_product_category>
       <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>B0FNWFJ8KK</g:id>
-      <g:title>Lefant M210P</g:title>
-      <g:description>Robot alto solo 7,8 cm e largo 28 cm, pensato per infilarsi sotto letti e divani bassi. Navigazione a giroscopio Freemove, design anti-groviglio senza spazzola centrale e serbatoio da 500 ml. Aspirazione di 2.200 Pa: fa il suo su pavimenti duri, meno sui tappeti a pelo lungo.</g:description>
-      <g:link>https://www.pickforme.it/prodotto/lefant-m210p/</g:link>
-      <g:image_link>https://m.media-amazon.com/images/I/61x4w8Rw5cL._AC_SL1500_.jpg</g:image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/71IDIEbVp6L._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/71Yun+CXyHL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/714xjlPayRL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>89.98 EUR</g:price>
-      <g:brand>Lefant</g:brand>
-      <g:mpn>B0FNWFJ8KK</g:mpn>
-      <g:gtin>0850074159377</g:gtin>
-      <g:condition>new</g:condition>
-      <g:google_product_category>Robot aspirapolvere</g:google_product_category>
-      <g:identifier_exists>yes</g:identifier_exists>
     </item>
     <item>
       <g:id>B0GCF4MPD5</g:id>
@@ -15678,23 +15660,6 @@
       <g:mpn>B08TX5V367</g:mpn>
       <g:condition>new</g:condition>
       <g:google_product_category>Monitor da scrivania</g:google_product_category>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
-      <g:id>B0B18VW7VS</g:id>
-      <g:title>Instant Pot VersaZone 9QT 8,5 L</g:title>
-      <g:description>Friggitrice da 8,5 litri (9QT) a cassetto unico con divisorio removibile: la usi come una sola zona grande per una teglia intera o la dividi in due zone indipendenti con tempi e temperature diversi. Pensata per famiglie che alternano cene per due a pranzi per sei. 1700 W e otto funzioni dichiarate, prezzo molto basso per questo formato.</g:description>
-      <g:link>https://www.pickforme.it/prodotto/instant-pot-vortex-versazone-9qt-8-5l/</g:link>
-      <g:image_link>https://m.media-amazon.com/images/I/714N1jT7eoL._AC_SL1500_.jpg</g:image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/81PTQ2TK0WL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/81NVBgbKEqL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:additional_image_link>https://m.media-amazon.com/images/I/81rQgR5dkTL._AC_SL1500_.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>64.99 EUR</g:price>
-      <g:brand>Instant Pot</g:brand>
-      <g:mpn>B0B18VW7VS</g:mpn>
-      <g:condition>new</g:condition>
-      <g:google_product_category>Friggitrici ad aria</g:google_product_category>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
