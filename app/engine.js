@@ -264,11 +264,21 @@ const Engine = (function () {
        smentiamo noi stessi, la pagina perde credibilità e il clic. Se nessuno
        costa meno del vincitore, il riquadro non si mostra: meglio tre proposte
        vere che quattro di cui una mente. */
+    /* 21/12/26: anche qui vale la regola del ruolo qui sopra. Il filtro sul
+       punteggio da solo non basta: in 30 combinazioni su 257 "Se vuoi spendere
+       meno" proponeva un prodotto penalizzato proprio su cio' che era stato
+       chiesto, fra cui un TOPPER offerto a chi cercava un materasso e la
+       stessa sedia da cameretta. Un'alternativa a buon mercato resta
+       un'alternativa: deve rispondere alla domanda, altrimenti e' solo un
+       prezzo basso. */
     let cheap = null;
     ranked.forEach(r => {
       if (used[r.p.id]) return;
       if (r.score < best.score * 0.72) return;
       if (!(r.p.price < best.p.price)) return;
+      const contr = r.contributions || [];
+      if (contr.some(c => c.pts < 0)) return;
+      if (haRichieste && !contr.some(c => c.pts > 0)) return;
       if (!cheap || r.p.price < cheap.p.price) cheap = r;
     });
     /* 19/12/26: "Se vuoi spendere meno" deve costare meno anche del riquadro
