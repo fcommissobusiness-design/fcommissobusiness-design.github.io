@@ -225,10 +225,32 @@ const Engine = (function () {
     out.push({ role: 'best', label: 'Migliore per te', icon: '🥇', r: best });
     used[best.p.id] = true;
 
-    /* qualità/prezzo: miglior punteggio per euro speso, tra chi non è già scelto */
+    /* ====== QUALITA'/PREZZO NON VUOL DIRE "IL PIU' ECONOMICO" (21/12/2026) ====
+       Questo ruolo prendeva il massimo di punteggio diviso radice del prezzo su
+       TUTTA la classifica, senza nessun filtro. A chi chiedeva una sedia da
+       ufficio con braccioli regolabili sotto 250 euro proponeva una SEDIA DA
+       CAMERETTA rosa da 36,99: sessantanovesima su 82, con un contributo
+       NEGATIVO sull'uso in ufficio e zero contributi positivi. Un prezzo basso
+       alza il rapporto anche quando il prodotto non risponde a niente di quello
+       che e' stato chiesto.
+       Misurato su 251 combinazioni di risposte in tutte le categorie: 160, il
+       64%, proponevano un'alternativa senza un solo punto a favore.
+       Il ruolo "economico" qui sotto il suo guardrail ce l'aveva gia' dal
+       19/12 (entro il 28% dal punteggio del primo): questo era rimasto indietro.
+       Ora, per essere "qualita'/prezzo", un prodotto deve:
+       1. non essere penalizzato su NIENTE di quello che la persona ha chiesto;
+       2. avere almeno un punto a favore, quando una richiesta c'e' stata;
+       3. restare entro una distanza onesta dal primo (meta' del suo punteggio).
+       Se nessuno passa, il riquadro non si mostra: meglio una proposta in meno
+       che una che tradisce la domanda. */
     let value = null;
+    const haRichieste = ranked.some(r => (r.contributions || []).length);
     ranked.forEach(r => {
       if (used[r.p.id]) return;
+      const contr = r.contributions || [];
+      if (contr.some(c => c.pts < 0)) return;
+      if (haRichieste && !contr.some(c => c.pts > 0)) return;
+      if (r.score < best.score * 0.5) return;
       const ratio = r.score / Math.sqrt(r.p.price);
       if (!value || ratio > value.ratio) value = { ratio: ratio, r: r };
     });

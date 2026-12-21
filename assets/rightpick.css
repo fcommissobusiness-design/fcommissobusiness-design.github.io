@@ -226,6 +226,13 @@ footer a{font-size:12.5px;color:var(--muted)}footer a:hover{color:var(--orange)}
 .btn-imou{background:var(--navy) !important;background-image:none !important;color:#fff !important;box-shadow:0 6px 18px -8px rgba(38,48,64,.45)}
 .btn-imou:hover{background:var(--navy-2) !important}
 .btn-or{display:inline-block;padding:0 10px;font-size:12px;color:var(--ink-2);align-self:center;text-transform:lowercase;letter-spacing:.04em}
+/* 21/12/26: nella scheda, sotto "Prezzo e disponibilita'", il prezzo era
+   allineato a sinistra mentre il bottone "Metti da parte nella tua lista" e'
+   a tutta larghezza con il testo al centro: i due non si parlavano. Qui il
+   prezzo si centra sulla stessa linea del bottone. Vale solo per la scheda
+   (price-line-pdp): la price-line del questionario e delle card resta a
+   sinistra, dove sta accanto ad altro testo. */
+.price-line-pdp{justify-content:center;text-align:center}
 .sidebar-save{margin-top:16px;display:block;width:100%;text-align:center;padding:14px 18px;border:1.5px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);font-weight:600;font-size:14px;cursor:pointer;transition:border-color .15s,background .15s}
 .sidebar-save:hover{border-color:var(--navy);background:var(--soft)}
 .sidebar-save .ico{display:inline-block;width:18px;height:18px;line-height:18px;text-align:center;border-radius:50%;background:var(--navy);color:#fff;font-size:11px;margin-right:8px;vertical-align:-2px}
