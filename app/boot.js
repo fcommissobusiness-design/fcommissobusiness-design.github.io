@@ -10,6 +10,7 @@
 (function () {
   if (typeof window.applyCatalogMeta === 'function') window.applyCatalogMeta();
   if (typeof window.applySummaries === 'function') window.applySummaries();
+  if (typeof window.applyCopyOverrides === 'function') window.applyCopyOverrides();
   /* stessa normalizzazione delle pagine statiche: vedi data/attr_normalize.js */
   if (typeof window.applyAttrNormalize === 'function') window.applyAttrNormalize();
   /* stessa regola delle pagine statiche: un solo prodotto per oggetto, vedi data/twins.js */
