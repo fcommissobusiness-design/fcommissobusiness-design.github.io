@@ -173,7 +173,26 @@ window.Survey = (function () {
     const vincoli = Object.keys(st.answers).map(fid => Engine.option(v, fid, st.answers[fid])).filter(o => o && o.must && !gia[o.reason]).map(o => o.reason);
     let ragioni = contr.map(c => '<div class="reason"><span class="ico">✓</span><div><b>' + esc(cap(c.reason)) + '</b><span>Fra i modelli rimasti, è quello che risponde meglio a questa esigenza.</span></div></div>').join('');
     vincoli.slice(0, 2).forEach(r => { ragioni += '<div class="reason"><span class="ico">✓</span><div><b>' + esc(cap(r)) + '</b><span>Rispetta il vincolo che hai indicato come necessario.</span></div></div>'; });
-    if (!ragioni) ragioni = '<div class="reason"><span class="ico">✓</span><div><b>Qualità complessiva</b><span>Non hai posto vincoli stringenti: vince il modello più solido della categoria.</span></div></div>';
+    /* ONESTA' SUL VINCITORE (22/12/2026).
+       Fino a oggi questo ramo scriveva "Non hai posto vincoli stringenti"
+       ANCHE a chi i vincoli li aveva posti: bastava che nessuno dei modelli
+       rimasti avesse un punto a favore su quelle risposte. Il controllo
+       audit/audit_ruoli.js conta 162 combinazioni su 1.713 (9,5%) in cui
+       succede, su dieci categorie. A quelle persone il sito diceva una frase
+       falsa sulla loro stessa richiesta.
+       La prima scelta resta quella che e': e' il modello piu' solido fra
+       quelli rimasti. Cambia che adesso lo dice come stanno le cose. */
+    if (!ragioni) {
+      const haRisposto = Object.keys(st.answers || {}).length > 0;
+      ragioni = haRisposto
+        ? '<div class="reason"><span class="ico">✓</span><div><b>Qualità complessiva</b><span>Su quello che hai chiesto nessuno dei modelli rimasti spicca davvero: vince il più solido della categoria.</span></div></div>'
+        : '<div class="reason"><span class="ico">✓</span><div><b>Qualità complessiva</b><span>Non hai posto vincoli stringenti: vince il modello più solido della categoria.</span></div></div>';
+    }
+    /* I punti deboli del vincitore sulle richieste si dicono, come gia' si fa
+       per i modelli dietro di lui: nasconderli solo al primo era l'unica
+       asimmetria rimasta fra chi consigliamo e chi scartiamo. */
+    (win.contributions || []).filter(c => c.pts < 0).sort((a, b) => a.pts - b.pts).slice(0, 2)
+      .forEach(c => { ragioni += '<div class="reason"><span class="ico">!</span><div><b>' + esc(cap('cede su ' + c.reason)) + '</b><span>Te lo diciamo perché è una cosa che ci hai chiesto: su questo punto altri modelli fanno meglio, ma nel complesso resta la scelta migliore fra quelli rimasti.</span></div></div>'; });
     const dietro = ev.ranked.slice(1).filter(r => !rs.some(x => x.r.p.id === r.p.id)).slice(0, 4);
     let whynot = '';
     ev.dropped.slice(0, 5).forEach(d => { whynot += '<div class="excl"><div><b>' + esc(fullName(d.p)) + '</b><span class="r hard">' + esc(d.by.reason) + '</span></div><a href="' + opts.productUrl(d.p) + '">scheda</a></div>'; });
@@ -246,7 +265,12 @@ window.Survey = (function () {
       let r = contrPos.map(c => '<div class="reason"><span class="ico">✓</span><div><b>' + esc(cap(c.reason)) + '</b><span>Su questo risponde bene a quello che hai chiesto.</span></div></div>').join('');
       vincoli.slice(0, 2).forEach(x => { r += '<div class="reason"><span class="ico">✓</span><div><b>' + esc(cap(x)) + '</b><span>Rispetta il vincolo che hai indicato come necessario.</span></div></div>'; });
       if (!isWinner && contrNeg.length) { r += '<div class="reason meh"><span class="ico">–</span><div><b>Dove cede: ' + esc(contrNeg[0].reason) + '</b><span>Qui un\'altra scelta risponde meglio alle tue risposte.</span></div></div>'; }
-      if (!r) r = '<div class="reason"><span class="ico">✓</span><div><b>Scelta valida</b><span>Non hai posto vincoli stringenti: rientra tra i modelli validi della categoria.</span></div></div>';
+      if (!r) {
+        const haRisposto2 = Object.keys(st.answers || {}).length > 0;
+        r = haRisposto2
+          ? '<div class="reason"><span class="ico">✓</span><div><b>Scelta valida</b><span>Su quello che hai chiesto non spicca, ma rientra tra i modelli validi della categoria.</span></div></div>'
+          : '<div class="reason"><span class="ico">✓</span><div><b>Scelta valida</b><span>Non hai posto vincoli stringenti: rientra tra i modelli validi della categoria.</span></div></div>';
+      }
       body += '<div class="fv-reasons">' + r + '</div>';
     }
 
