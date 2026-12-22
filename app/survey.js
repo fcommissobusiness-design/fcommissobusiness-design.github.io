@@ -177,11 +177,15 @@ window.Survey = (function () {
        Fino a oggi questo ramo scriveva "Non hai posto vincoli stringenti"
        ANCHE a chi i vincoli li aveva posti: bastava che nessuno dei modelli
        rimasti avesse un punto a favore su quelle risposte. Il controllo
-       audit/audit_ruoli.js conta 134 combinazioni su 3.611 (3,7%) in cui
-       succede, su dieci categorie. (Il primo conto, 162 su 1.713, girava sui
-       prezzi di catalogo invece che su quelli vivi: fasce di budget sbagliate,
-       quindi combinazioni sbagliate. Corretto il 22/12 chiamando
-       applyCatalogMeta() come fa il browser.) A quelle persone il sito diceva una frase
+       audit/audit_ruoli.js conta 294 combinazioni su 3.611 (8,1%) in cui la
+       pagina non ha nessuna ragione da mostrare - ne' un punto a favore ne'
+       un vincolo obbligatorio - e cadeva qui.
+       (Due conti precedenti erano sbagliati e vanno ricordati: 162 su 1.713
+       girava sui prezzi di catalogo invece che su quelli vivi, cioe' su fasce
+       di budget sbagliate; e contare i soli "senza punti a favore" sovrastima,
+       perche' quando una risposta e' un vincolo obbligatorio - il budget, per
+       dire - la pagina mostra quello e la frase non compare. Verificato a mano
+       nel questionario vivo.) A quelle persone il sito diceva una frase
        falsa sulla loro stessa richiesta.
        La prima scelta resta quella che e': e' il modello piu' solido fra
        quelli rimasti. Cambia che adesso lo dice come stanno le cose. */
