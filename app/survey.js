@@ -152,6 +152,26 @@ window.Survey = (function () {
   function handoff(p) { const u = window.amazonUrl ? window.amazonUrl(p) : null; return u ? '<a class="btn btn-commerce" href="' + u + '" target="_blank" rel="noopener nofollow sponsored">Vedi su Amazon ↗</a>' : ''; }
 
   /* --- righe delle risposte gia' date (la "conversazione") --- */
+  /* UNA SOLA FRASE PER LE ALTERNATIVE (22/12/2026, segnalato da Astra).
+     Il verso giusto esisteva solo in risultato(); verdetto() incollava ancora
+     avoidIf dopo "Costa meno:", cioe' prometteva come vantaggio esattamente
+     cio' a cui si rinuncia. Astra l'ha riprodotto sul Tineco S6: "Costa meno:
+     ti serve un apparecchio leggero o hai tappeti da aspirare", mentre la sua
+     scheda ha la stessa identica riga sotto "Non fa per te se".
+     Ora la frase la genera questa funzione, per tutti e due i percorsi. */
+  function tradeLine(q, rif) {
+    const diff = q.price - rif.price;
+    if (diff < 0) {
+      const a = (q.avoidIf || '').replace(/\.$/, '').toLowerCase();
+      return a ? 'Risparmi circa ' + eur(-diff) + ', ma lascia perdere se ' + a + '.' : 'Risparmi circa ' + eur(-diff) + '.';
+    }
+    if (diff > 0) {
+      const b = (q.buyIf || q.tagline || '').replace(/\.$/, '').toLowerCase();
+      return b ? 'Costa circa ' + eur(diff) + ' in più: ' + b + '.' : 'Costa circa ' + eur(diff) + ' in più.';
+    }
+    return q.tagline;
+  }
+
   function conversazione(v, st, opts) {
     let out = '';
     if (st.text) out += '<div class="crow you"><span>' + esc(st.text) + '</span></div>';
@@ -223,7 +243,7 @@ window.Survey = (function () {
          frase prometteva come vantaggio esattamente cio' a cui si rinuncia. Nel
          ramo opposto buyIf dopo i due punti funziona, perche' li' il motivo e'
          a favore. Qui serve l'avversativa. */
-      const trade = diff < 0 ? 'Risparmi circa ' + eur(-diff) + ', ma lascia perdere se ' + q.avoidIf.replace(/\.$/, '').toLowerCase() + '.' : diff > 0 ? 'Costa circa ' + eur(diff) + ' in più: ' + q.buyIf.replace(/\.$/, '').toLowerCase() + '.' : q.tagline;
+      const trade = tradeLine(q, p);
       return '<a class="alt" href="' + opts.productUrl(q) + '"><span class="m">' + media(q) + '</span><span><span class="role">' + esc(x.label) + '</span><span class="n">' + esc(fullName(q)) + '</span>' + stars(q) + '<span class="t">' + esc(trade) + '</span></span></a>'; }).join('');
     return '<div class="crow me"><b>Ecco cosa comprare.</b><span>La scelta migliore per te' + (nAlt ? ', ' + fraseAlt : '') + '.</span></div>' +
       '<article class="winner"><div class="winner-tag">La scelta migliore per te</div><div class="winner-body"><div class="winner-media">' + media(p) + '</div><div>' +
@@ -281,19 +301,45 @@ window.Survey = (function () {
       body += '<div class="fv-reasons">' + r + '</div>';
     }
 
-    const card = '<article class="fv-prod ' + tone + '"><div class="fv-media">' + media(p) + '</div><div class="fv-b"><h3><a href="' + opts.productUrl(p) + '">' + esc(fullName(p)) + '</a></h3>' + stars(p) + '<div class="fv-fit">' + esc(p.tagline) + '</div><div class="price-line"><b>' + eurc(p.price) + '</b><span class="sub">' + esc(verifica(p)) + '</span></div><div class="handoff">' + handoff(p) + '<a class="btn btn-quiet" href="' + opts.productUrl(p) + '">Tutta la scheda</a></div></div></article>';
+    const card = '<article class="fv-prod ' + tone + '"><div class="fv-media">' + media(p) + '</div><div class="fv-b"><h3><a href="' + opts.productUrl(p) + '">' + esc(fullName(p)) + '</a></h3>' + stars(p) + '<div class="fv-fit">' + esc(p.tagline) + '</div><div class="price-line"><b>' + eurc(p.price) + '</b><span class="sub">' + esc(verifica(p)) + '</span></div><div class="handoff">' + (drop ? '' : handoff(p)) + '<a class="btn btn-quiet" href="' + opts.productUrl(p) + '">Tutta la scheda</a></div></div></article>';
 
     const altsArr = rs.map(x => x.r.p).filter(q => q.id !== p.id).slice(0, 3);
-    const altsHtml = altsArr.map(q => { const diff = q.price - p.price;
-      const trade = diff < 0 ? 'Costa meno: ' + q.avoidIf.replace(/\.$/, '').toLowerCase() + '.' : diff > 0 ? (q.buyIf || q.tagline).replace(/\.$/, '') + '.' : q.tagline;
-      return '<a class="alt" href="' + opts.productUrl(q) + '"><span class="m">' + media(q) + '</span><span><span class="n">' + esc(fullName(q)) + '</span>' + stars(q) + '<span class="t">' + esc(trade) + '</span></span></a>'; }).join('');
+
+    /* L'AZIONE COMMERCIALE SEGUE IL VERDETTO (22/12/2026, trovato da Astra
+       aprendo il sito come un cliente, non leggendo il codice).
+       Prima il pulsante Amazon stava SEMPRE sul prodotto esaminato, anche col
+       verdetto "Non fa per te": il motore scartava il Dyson V12 e la pagina
+       invitava a comprarlo con un pulsante arancione, mentre i due Tineco che
+       rispondevano alla richiesta avevano solo un link interno. L'unico
+       pulsante della finestra apparteneva al prodotto scartato, e la cosa si
+       riproduceva anche al contrario partendo dal Tineco.
+       Il motore decideva bene e l'interfaccia spingeva il contrario.
+       Adesso (tabella di Astra, accolta come sta):
+         Fa per te      -> si compra il prodotto esaminato
+         Puo' andare    -> il prodotto esaminato E la scelta migliore, distinte
+         Non fa per te  -> si compra la prima alternativa compatibile, e la
+                           scheda del prodotto escluso resta raggiungibile
+         nessuna alt.   -> si invita a cambiare una risposta */
+    const altPrim = (!isWinner && altsArr.length) ? altsArr[0] : null;
+    const altResto = altPrim ? altsArr.slice(1) : altsArr;
+
+    const altsHtml = altResto.map(q =>
+      '<a class="alt" href="' + opts.productUrl(q) + '"><span class="m">' + media(q) + '</span><span><span class="n">' + esc(fullName(q)) + '</span>' + stars(q) + '<span class="t">' + esc(tradeLine(q, p)) + '</span></span></a>').join('');
+
+    const primHtml = altPrim
+      ? '<article class="fv-prod yes"><div class="fv-media">' + media(altPrim) + '</div><div class="fv-b"><h3><a href="' + opts.productUrl(altPrim) + '">' + esc(fullName(altPrim)) + '</a></h3>' + stars(altPrim) + '<div class="fv-fit">' + esc(altPrim.tagline) + '</div><div class="price-line"><b>' + eurc(altPrim.price) + '</b><span class="sub">' + esc(verifica(altPrim)) + '</span></div><div class="fv-fit">' + esc(tradeLine(altPrim, p)) + '</div><div class="handoff">' + handoff(altPrim) + '<a class="btn btn-quiet" href="' + opts.productUrl(altPrim) + '">Tutta la scheda</a></div></div></article>'
+      : '';
+
+    const nessuna = (drop && !altPrim)
+      ? '<div class="fv-reasons"><div class="reason meh"><span class="ico">-</span><div><b>Nessun modello di questa categoria rispetta tutte le tue risposte</b><span>Prova a rivedere una risposta: spesso basta allargare il budget o togliere un requisito.</span></div></div></div>'
+      : '';
 
     let whynot = '';
     ev.dropped.filter(d => d.p.id !== p.id).slice(0, 4).forEach(d => { whynot += '<div class="excl"><div><b>' + esc(fullName(d.p)) + '</b><span class="r hard">' + esc(d.by.reason) + '</span></div><a href="' + opts.productUrl(d.p) + '">scheda</a></div>'; });
 
     const altTitle = drop ? 'Cosa fa per te, allora' : (isWinner ? 'Se le priorità cambiano' : 'La scelta migliore per te');
-    return '<div class="fverdict ' + tone + '">' + head + '</div>' + body + '<div class="fv-card">' + card + '</div>' +
-      (altsHtml ? '<div class="alts"><h2>' + altTitle + '</h2><div class="altgrid">' + altsHtml + '</div></div>' : '') +
+    return '<div class="fverdict ' + tone + '">' + head + '</div>' + body + '<div class="fv-card">' + card + '</div>' + nessuna +
+      (primHtml || altsHtml ? '<div class="alts"><h2>' + altTitle + '</h2>' + (primHtml ? '<div class="fv-card">' + primHtml + '</div>' : '') + (altsHtml ? '<div class="altgrid">' + altsHtml + '</div>' : '') + '</div>' : '') +
       (whynot ? '<div class="whynot"><h2>Perché non gli altri</h2>' + whynot + '</div>' : '') +
       '<div class="ffoot"><button data-sv="reset">Rifai le domande</button></div>';
   }
