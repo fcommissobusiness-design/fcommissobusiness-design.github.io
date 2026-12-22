@@ -1,5 +1,5 @@
-/* PickForMe SW v2 2026-12-21 */
-const V='v2-2026-12-21';
+/* PickForMe SW v2 2026-12-22 */
+const V='v2-2026-12-22';
 const SHELL='pfm-shell-'+V, ASSETS='pfm-assets-'+V;
 /* '/' NON e' piu' in precache: la home pubblica prezzi. */
 const PRECACHE=['/offline/','/assets/rightpick.css','/assets/logo-mark-240.png','/assets/favicon-32.png','/manifest.webmanifest'];
