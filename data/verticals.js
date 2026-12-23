@@ -69,11 +69,37 @@ window.VERTICALS = [
         { id: 'molti', label: 'Sì, parecchi', slug: 'per-tappeti', seoTitle: 'Migliori robot aspirapolvere per tappeti', reason: 'molti tappeti', score: p => (p.attrs.carpetLift ? 3 : -1) + (p.attrs.pa >= 5000 ? 2 : 0) },
         { id: 'pochi', label: 'Qualcuno', slug: null, reason: 'qualche tappeto', score: p => (p.attrs.pa >= 4000 ? 1 : 0) },
         { id: 'no', label: 'No, solo pavimento', slug: null, reason: 'nessun tappeto' } ] },
+    /* ============================================================
+       IL TITOLO PROMETTE, IL FILTRO DEVE MANTENERE  (23/12/2026)
+       ------------------------------------------------------------
+       Un'opzione con `slug` genera una pagina pubblica, e il suo
+       `seoTitle` e' una promessa che qualcuno legge nei risultati di
+       ricerca. Lo `score` pero' RIORDINA e non toglie niente: una
+       pagina senza `must` elenca tutta la categoria.
+       Misurato il 23/12/2026 sulle pagine pubblicate: 290 opzioni
+       generano una pagina, 120 non avevano `must`, e 71 di queste
+       promettevano una proprieta' del prodotto verificabile. Le
+       contraddizioni vere, contate sulla ItemList del sito online:
+         /guida/robot-aspirapolvere/solo-aspirapolvere/  67 su 70
+             ("senza lavaggio", e i primi cinque avevano panni rotanti)
+         /guida/scrivanie-regolabili/manuali/            67 su 86
+         /guida/incordature-tennis/synthetic-gut/        27 su 30
+         /guida/dampener-tennis/worm/                    11 su 16
+         /guida/obiettivi-fotografici/grandangolari/     10 su 21
+         /guida/stufe-elettriche/alogene-e-infrarossi/    9 su 18
+       La regola che ne esce: se il titolo nomina una proprieta' che
+       il prodotto o ha o non ha, serve un `must`. Se invece nomina
+       un'esigenza ("per animali", "per il mal di schiena"), lo score
+       basta e il must sarebbe arbitrario: quelle restano come sono.
+       Le scrivanie "manuali" hanno perso lo slug invece del must,
+       perche' in catalogo ce n'e' UNA sola: una pagina da un prodotto
+       non e' una guida. Stessa verifica prima di riaprirla.
+       ============================================================ */
     { id: 'lavaggio', question: 'Ti serve che lavi anche il pavimento?', seoIntent: 'miglior robot lavapavimenti',
       options: [
         { id: 'essenziale', label: 'Sì, è la cosa principale', slug: 'lavapavimenti', seoTitle: 'Migliori robot lavapavimenti', reason: 'lavaggio indispensabile', must: p => ['rotating', 'vibrating', 'roller', 'track'].indexOf(p.attrs.mop) >= 0, score: p => (['rotating', 'roller', 'track'].indexOf(p.attrs.mop) >= 0 ? 4 : 1) },
         { id: 'utile', label: 'Utile, ma viene dopo', slug: null, reason: 'lavaggio secondario', score: p => (['rotating', 'roller', 'track'].indexOf(p.attrs.mop) >= 0 ? 2 : p.attrs.mop === 'vibrating' ? 1 : 0) },
-        { id: 'no', label: 'No, basta che aspiri bene', slug: 'solo-aspirapolvere', seoTitle: 'Migliori robot aspirapolvere senza lavaggio', reason: 'solo aspirazione', score: p => (p.attrs.pa >= 4000 ? 2 : 0) } ] },
+        { id: 'no', label: 'No, basta che aspiri bene', slug: 'solo-aspirapolvere', seoTitle: 'Migliori robot aspirapolvere senza lavaggio', reason: 'solo aspirazione', must: p => p.attrs.mop != null && ['rotating', 'vibrating', 'roller', 'track', 'si'].indexOf(p.attrs.mop) < 0, score: p => (p.attrs.pa >= 4000 ? 2 : 0) } ] },
     { id: 'stazione', question: 'Quanto vuoi occupartene?', seoIntent: 'miglior robot aspirapolvere con stazione autosvuotante',
       options: [
         { id: 'si', label: 'Il meno possibile: voglio la stazione che svuota da sola', slug: 'con-stazione-autosvuotante', seoTitle: 'Migliori robot aspirapolvere con stazione autosvuotante', reason: 'stazione autosvuotante', must: p => p.attrs.dock === 'full' || p.attrs.dock === 'dust', score: p => (p.attrs.dock === 'full' ? 3 : 2) },
@@ -327,7 +353,7 @@ window.VERTICALS = [
     { id: 'motore', question: 'Elettrica o va bene anche a manovella?', seoIntent: 'scrivania regolabile elettrica / manuale',
       options: [
         { id: 'elettrica', label: 'Elettrica, con un tasto', slug: 'elettriche', seoTitle: 'Migliori scrivanie regolabili elettriche', reason: 'regolazione elettrica', must: p => p.attrs.motor !== 'manual', score: p => (p.attrs.motor === 'dual' ? 2 : 0) },
-        { id: 'manuale', label: 'Anche a manovella, se costa meno', slug: 'manuali', seoTitle: 'Migliori scrivanie regolabili manuali', reason: 'manuale accettata', score: p => (p.attrs.motor === 'manual' ? 2 : 0) } ] },
+        { id: 'manuale', label: 'Anche a manovella, se costa meno', slug: null, reason: 'manuale accettata', score: p => (p.attrs.motor === 'manual' ? 2 : 0) } ] },
     { id: 'altezza', question: 'Quanto sei alto?', seoIntent: 'scrivania regolabile per persone alte',
       options: [
         { id: 'basso', label: 'Meno di 1,65 m', slug: null, reason: 'altezza sotto 1,65 m', score: p => (p.attrs.hMin == null ? 0 : p.attrs.hMin <= 70 ? 2 : p.attrs.hMin > 72 ? -2 : 0) },
@@ -416,9 +442,9 @@ window.VERTICALS = [
         { id: 'grande', label: 'In zona giorno, oltre 20 m²', slug: 'per-stanze-grandi', seoTitle: 'Migliori stufe elettriche per stanze grandi', reason: 'oltre 20 m²', must: p => p.attrs.power >= 2000, score: p => (p.attrs.heat === 'convezione' ? 3 : 0) + (p.attrs.power >= 2400 ? 1 : 0) } ] },
     { id: 'calore', question: 'Che tipo di caldo vuoi?', seoIntent: 'termoventilatore / stufa a convezione / alogena',
       options: [
-        { id: 'subito', label: 'Caldo subito, puntato dove sto', slug: 'termoventilatori', seoTitle: 'Migliori termoventilatori', reason: 'caldo immediato e mirato', score: p => (p.attrs.heat === 'ventilato' ? 4 : -1) },
-        { id: 'costante', label: 'Caldo diffuso e costante in tutta la stanza', slug: 'a-convezione', seoTitle: 'Migliori stufe elettriche a convezione', reason: 'calore diffuso e costante', score: p => (p.attrs.heat === 'convezione' ? 4 : -1) },
-        { id: 'radiante', label: 'Caldo istantaneo addosso (tipo sole)', slug: 'alogene-e-infrarossi', seoTitle: 'Migliori stufe alogene e a infrarossi', reason: 'caldo radiante immediato', score: p => (p.attrs.heat === 'radiante' ? 4 : -1) } ] },
+        { id: 'subito', label: 'Caldo subito, puntato dove sto', slug: 'termoventilatori', seoTitle: 'Migliori termoventilatori', reason: 'caldo immediato e mirato', must: p => p.attrs.heat === 'ventilato', score: p => (p.attrs.heat === 'ventilato' ? 4 : -1) },
+        { id: 'costante', label: 'Caldo diffuso e costante in tutta la stanza', slug: 'a-convezione', seoTitle: 'Migliori stufe elettriche a convezione', reason: 'calore diffuso e costante', must: p => p.attrs.heat === 'convezione', score: p => (p.attrs.heat === 'convezione' ? 4 : -1) },
+        { id: 'radiante', label: 'Caldo istantaneo addosso (tipo sole)', slug: 'alogene-e-infrarossi', seoTitle: 'Migliori stufe alogene e a infrarossi', reason: 'caldo radiante immediato', must: p => p.attrs.heat === 'radiante', score: p => (p.attrs.heat === 'radiante' ? 4 : -1) } ] },
     { id: 'notte', question: 'La terrai accesa di notte in camera?', seoIntent: 'stufa elettrica silenziosa per la camera da letto',
       options: [
         { id: 'si', label: 'Sì, deve essere silenziosa', slug: 'silenziose', seoTitle: 'Migliori stufe elettriche silenziose per la camera', reason: 'silenziosa per la notte', score: p => (p.attrs.heat !== 'ventilato' ? 4 : (!Number.isFinite(p.attrs.noise) ? -1 : p.attrs.noise <= 45 ? 1 : -3)) },
@@ -510,7 +536,7 @@ window.VERTICALS = [
       options: [
         { id: 'tuttofare', label: 'Un po\' di tutto, in viaggio', slug: 'tuttofare-da-viaggio', seoTitle: 'Migliori obiettivi tuttofare da viaggio', reason: 'zoom tuttofare da viaggio', score: p => (p.attrs.type === 'zoom-tuttofare' ? 4 : -1) + (p.attrs.weight <= 600 ? 1 : 0) },
         { id: 'tele', label: 'Sport, animali, cose lontane', slug: 'teleobiettivi', seoTitle: 'Migliori teleobiettivi', reason: 'soggetti lontani', must: p => !(p.attrs.focalMax < 200), score: p => (/tele/i.test(String(p.attrs.type)) ? 4 : 0) + (p.attrs.focalMax >= 300 ? 2 : 0) },
-        { id: 'grandangolo', label: 'Paesaggi e interni', slug: 'grandangolari', seoTitle: 'Migliori obiettivi grandangolari', reason: 'paesaggi e interni', score: p => (p.attrs.type === 'grandangolo' ? 4 : p.attrs.focalMin <= 20 ? 1 : -2) + (p.attrs.focalMin <= 16 ? 2 : 0) },
+        { id: 'grandangolo', label: 'Paesaggi e interni', slug: 'grandangolari', seoTitle: 'Migliori obiettivi grandangolari', reason: 'paesaggi e interni', must: p => p.attrs.type === 'grandangolo', score: p => (p.attrs.type === 'grandangolo' ? 4 : p.attrs.focalMin <= 20 ? 1 : -2) + (p.attrs.focalMin <= 16 ? 2 : 0) },
         { id: 'ritratto', label: 'Ritratti, sfondo sfocato', slug: 'per-ritratti', seoTitle: 'Migliori obiettivi per ritratti', reason: 'ritratti con sfocato', score: p => (p.attrs.apertureMax <= 2.0 ? 4 : p.attrs.apertureMax <= 2.8 ? 1 : -2) },
         { id: 'macro', label: 'Primi piani, macro', slug: 'macro', seoTitle: 'Migliori obiettivi macro', reason: 'primi piani macro', must: p => p.attrs.macro === true } ] },
     { id: 'luminosita', question: 'Ti serve che sia luminoso (foto al chiuso, poca luce)?', seoIntent: 'obiettivo luminoso f2.8',
@@ -993,8 +1019,8 @@ window.VERTICALS = [
   facets: [
     { id: 'superficie', question: 'Su che superficie giochi di più?', seoIntent: 'scarpe tennis per [superficie]',
       options: [
-        { id: 'cl', label: 'Terra rossa / terra battuta', slug: 'per-terra-rossa', seoTitle: 'Migliori scarpe da tennis per terra rossa', reason: 'terra rossa', score: p => (p.attrs.surface === 'clay' ? 4 : p.attrs.surface === 'all-court' ? 1 : -3) },
-        { id: 'ce', label: 'Cemento o sintetico (hard court)', slug: 'per-cemento', seoTitle: 'Migliori scarpe da tennis per cemento', reason: 'cemento o sintetico', score: p => (p.attrs.surface === 'hard' ? 4 : p.attrs.surface === 'all-court' ? 2 : -2) },
+        { id: 'cl', label: 'Terra rossa / terra battuta', slug: 'per-terra-rossa', seoTitle: 'Migliori scarpe da tennis per terra rossa', reason: 'terra rossa', must: p => p.attrs.surface === 'clay' || p.attrs.surface === 'all-court', score: p => (p.attrs.surface === 'clay' ? 4 : p.attrs.surface === 'all-court' ? 1 : -3) },
+        { id: 'ce', label: 'Cemento o sintetico (hard court)', slug: 'per-cemento', seoTitle: 'Migliori scarpe da tennis per cemento', reason: 'cemento o sintetico', must: p => p.attrs.surface === 'hard' || p.attrs.surface === 'all-court', score: p => (p.attrs.surface === 'hard' ? 4 : p.attrs.surface === 'all-court' ? 2 : -2) },
         { id: 'ac', label: 'Un po\' di tutto (all court)', slug: 'all-court', seoTitle: 'Migliori scarpe da tennis all court', reason: 'misto superfici', score: p => (p.attrs.surface === 'all-court' ? 3 : -1) } ] },
     { id: 'livello', question: 'Qual e\' il tuo livello?', seoIntent: 'scarpe tennis per [livello]',
       options: [
@@ -1021,7 +1047,7 @@ window.VERTICALS = [
     { id: 'tipo', question: 'Che tipo di dampener preferisci?', seoIntent: 'dampener tennis [tipo]',
       options: [
         { id: 'bu', label: 'Button (bottone piccolo, standard)', slug: 'button', seoTitle: 'Migliori dampener button per tennis', reason: 'tipo button', score: p => (p.attrs.type === 'button' || p.attrs.type === 'button-flying' ? 3 : -2) },
-        { id: 'wo', label: 'Worm (lungo, copre più corde)', slug: 'worm', seoTitle: 'Migliori dampener worm per tennis', reason: 'tipo worm', score: p => (p.attrs.type === 'worm' ? 3 : -2) },
+        { id: 'wo', label: 'Worm (lungo, copre più corde)', slug: 'worm', seoTitle: 'Migliori dampener worm per tennis', reason: 'tipo worm', must: p => p.attrs.type === 'worm', score: p => (p.attrs.type === 'worm' ? 3 : -2) },
         { id: 'in', label: 'Non so, scegli tu', slug: null, reason: 'nessuna preferenza tipo' } ] },
     { id: 'budget', question: 'Qual e\' il tuo budget?', seoIntent: 'dampener tennis prezzo',
       options: [
@@ -1069,9 +1095,9 @@ window.VERTICALS = [
   facets: [
     { id: 'tipo', question: 'Che tipo di corda cerchi?', seoIntent: 'corde tennis [tipo]',
       options: [
-        { id: 'po', label: 'Poliestere / poly (top spin, controllo)', slug: 'poliestere', seoTitle: 'Migliori corde tennis in poliestere', reason: 'tipo poliestere', score: p => (p.attrs.type === 'polyester' || p.attrs.type === 'polyester-shaped' || p.attrs.type === 'polyester-soft' ? 3 : -2) },
-        { id: 'mu', label: 'Multifilamento (comfort, braccio)', slug: 'multifilamento', seoTitle: 'Migliori corde tennis multifilamento', reason: 'tipo multifilamento', score: p => (p.attrs.type === 'multifilament' ? 3 : -2) },
-        { id: 'sg', label: 'Synthetic gut / nylon (entry)', slug: 'synthetic-gut', seoTitle: 'Migliori corde tennis synthetic gut', reason: 'tipo synthetic gut', score: p => (p.attrs.type === 'synthetic-gut' ? 3 : -2) } ] },
+        { id: 'po', label: 'Poliestere / poly (top spin, controllo)', slug: 'poliestere', seoTitle: 'Migliori corde tennis in poliestere', reason: 'tipo poliestere', must: p => p.attrs.type === 'polyester' || p.attrs.type === 'polyester-shaped' || p.attrs.type === 'polyester-soft', score: p => (p.attrs.type === 'polyester' || p.attrs.type === 'polyester-shaped' || p.attrs.type === 'polyester-soft' ? 3 : -2) },
+        { id: 'mu', label: 'Multifilamento (comfort, braccio)', slug: 'multifilamento', seoTitle: 'Migliori corde tennis multifilamento', reason: 'tipo multifilamento', must: p => p.attrs.type === 'multifilament', score: p => (p.attrs.type === 'multifilament' ? 3 : -2) },
+        { id: 'sg', label: 'Synthetic gut / nylon (entry)', slug: 'synthetic-gut', seoTitle: 'Migliori corde tennis synthetic gut', reason: 'tipo synthetic gut', must: p => p.attrs.type === 'synthetic-gut', score: p => (p.attrs.type === 'synthetic-gut' ? 3 : -2) } ] },
     { id: 'braccio', question: 'Hai problemi al braccio o al gomito?', seoIntent: 'corde tennis per gomito del tennista',
       options: [
         { id: 'si', label: 'Si\', soffro di gomito del tennista', slug: 'per-gomito-del-tennista', seoTitle: 'Migliori corde tennis per gomito del tennista', reason: 'problema braccio', score: p => (p.attrs.type === 'multifilament' ? 4 : p.attrs.type === 'polyester-soft' ? 2 : p.attrs.type === 'polyester' ? -3 : 0) },
