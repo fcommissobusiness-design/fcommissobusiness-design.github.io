@@ -99,7 +99,29 @@ window.VERTICALS = [
       options: [
         { id: 'essenziale', label: 'Sì, è la cosa principale', slug: 'lavapavimenti', seoTitle: 'Migliori robot lavapavimenti', reason: 'lavaggio indispensabile', must: p => ['rotating', 'vibrating', 'roller', 'track'].indexOf(p.attrs.mop) >= 0, score: p => (['rotating', 'roller', 'track'].indexOf(p.attrs.mop) >= 0 ? 4 : 1) },
         { id: 'utile', label: 'Utile, ma viene dopo', slug: null, reason: 'lavaggio secondario', score: p => (['rotating', 'roller', 'track'].indexOf(p.attrs.mop) >= 0 ? 2 : p.attrs.mop === 'vibrating' ? 1 : 0) },
-        { id: 'no', label: 'No, basta che aspiri bene', slug: 'solo-aspirapolvere', seoTitle: 'Migliori robot aspirapolvere senza lavaggio', reason: 'solo aspirazione', must: p => p.attrs.mop != null && ['rotating', 'vibrating', 'roller', 'track', 'si'].indexOf(p.attrs.mop) < 0, score: p => (p.attrs.pa >= 4000 ? 2 : 0) } ] },
+        /* PAGINA CHIUSA IL 24/12/2026, e vale la pena sapere perche'.
+           Il 23/12 avevo messo un must a ESCLUSIONE: "mop dichiarato e non fra
+           rotating, vibrating, roller, track, si". Sembrava prudente e invece
+           era il contrario, perche' su una promessa NEGATIVA la lista nera
+           lascia passare tutto cio' che non hai pensato. Qui lasciava passare
+           `passive` (24 prodotti) e `pad` (4), che il sito stesso traduce in
+           "Panno trascinato" e "Panno appoggiato": lavaggio, tutti e due.
+           Risultato: la pagina passava da 67 modelli sbagliati su 70 a 15 su
+           15. In percentuale, peggio di prima.
+           (Per la cronaca: `vibration` con la n finale esiste nei sorgenti ma
+           non c'entra, perche' attr_normalize.js lo riconduce a `vibrating`
+           prima dei filtri. L'ho verificato applicando la normalizzazione,
+           dopo averlo dato per colpevole sui dati grezzi.)
+           La forma giusta e' a INCLUSIONE: mop in {none, no}. Ma in catalogo
+           'none' non esiste e 'no' ce l'ha un prodotto solo, per giunta fuori
+           vendita. Zero prodotti = nessuna guida possibile, quindi l'opzione
+           resta (il questionario continua a chiederlo e a riordinare) ma non
+           genera piu' una pagina, e l'URL reindirizza alla categoria.
+           REGOLA GENERALE: una promessa negativa si dimostra, non si deduce
+           per differenza. Le altre dieci guide corrette il 23/12 sono tutte
+           promesse positive con must a inclusione, quindi non hanno questo
+           difetto: l'ho verificato una per una. */
+        { id: 'no', label: 'No, basta che aspiri bene', slug: null, reason: 'solo aspirazione', score: p => (p.attrs.pa >= 4000 ? 2 : 0) } ] },
     { id: 'stazione', question: 'Quanto vuoi occupartene?', seoIntent: 'miglior robot aspirapolvere con stazione autosvuotante',
       options: [
         { id: 'si', label: 'Il meno possibile: voglio la stazione che svuota da sola', slug: 'con-stazione-autosvuotante', seoTitle: 'Migliori robot aspirapolvere con stazione autosvuotante', reason: 'stazione autosvuotante', must: p => p.attrs.dock === 'full' || p.attrs.dock === 'dust', score: p => (p.attrs.dock === 'full' ? 3 : 2) },
@@ -151,7 +173,12 @@ window.VERTICALS = [
         { id: 'c', label: 'Oltre 110 kg', slug: 'portata-elevata', seoTitle: 'Migliori sedie ergonomiche con portata elevata', reason: 'oltre 110 kg', must: p => p.attrs.maxWeight >= 150, score: p => (p.attrs.maxWeight >= 180 ? 3 : 0) } ] },
     { id: 'caldo', question: 'Sudi facilmente o la stanza d\'estate è calda?', seoIntent: 'sedia ufficio traspirante in rete',
       options: [
-        { id: 'si', label: 'Sì, voglio una seduta che respiri', slug: 'in-rete-traspirante', seoTitle: 'Migliori sedie ergonomiche in rete traspirante', reason: 'seduta traspirante', score: p => (p.attrs.material === 'mesh' ? 3 : p.attrs.material === 'pu' ? -3 : 0) },
+        /* 24/12/2026: il criterio c'era gia' qui sotto, ma faceva solo da
+           punteggio, e un punteggio riordina, non esclude. In pagina c'erano
+           64 sedie di cui 12 in TESSUTO e 3 senza materiale dichiarato: una su
+           quattro smentiva il titolo. Promossa a must: restano 49 sedie, tutte
+           davvero in rete. */
+        { id: 'si', label: 'Sì, voglio una seduta che respiri', slug: 'in-rete-traspirante', seoTitle: 'Migliori sedie ergonomiche in rete traspirante', reason: 'seduta traspirante', must: p => p.attrs.material === 'mesh', score: p => (p.attrs.material === 'mesh' ? 3 : p.attrs.material === 'pu' ? -3 : 0) },
         { id: 'no', label: 'No, non è un problema', slug: null, reason: 'traspirazione non prioritaria' } ] },
     { id: 'extra', question: 'Cosa ti interessa di più, oltre alla seduta?', seoIntent: 'sedia ergonomica con poggiatesta / poggiapiedi',
       options: [
@@ -199,9 +226,20 @@ window.VERTICALS = [
         { id: 'varia', label: 'Cambio spesso posizione', slug: null, reason: 'posizione variabile', score: p => (p.attrs.type === 'ibrido' || p.attrs.type === 'lattice' ? 2 : 0) } ] },
     { id: 'rigidita', question: 'Come lo preferisci?', seoIntent: 'materasso morbido / rigido',
       options: [
-        { id: 'morbido', label: 'Morbido e accogliente', slug: 'morbido', seoTitle: 'Migliori materassi morbidi', reason: 'preferenza morbido', score: p => ((p.attrs.firmness ?? NaN) <= 5 ? 3 : (p.attrs.firmness ?? NaN) >= 7 ? -3 : 0) },
+        /* 24/12/2026 - DUE PAGINE CHE SI CONTRADDICEVANO A VICENDA.
+           Le soglie erano gia' scritte qui (morbido <= 5, rigido >= 7, medio in
+           mezzo), ma come punteggio: riordinavano e non escludevano. Risultato
+           in pagina: "morbidi" conteneva 46 materassi su 59 che morbidi non
+           sono, "rigidi" 46 su 88, e TRENTASETTE materassi con rigidita' 6
+           comparivano in tutte e due le guide. Lo stesso prodotto, dichiarato
+           morbido di qua e rigido di la'.
+           Promosse a must. Il `?? NaN` non e' un vezzo: senza rigidita'
+           dichiarata il confronto da' false e il materasso resta fuori da
+           entrambe, che e' il comportamento giusto (vedi la nota sugli
+           attributi vuoti). Restano 13 morbidi e 42 rigidi. */
+        { id: 'morbido', label: 'Morbido e accogliente', slug: 'morbido', seoTitle: 'Migliori materassi morbidi', reason: 'preferenza morbido', must: p => (p.attrs.firmness ?? NaN) <= 5, score: p => ((p.attrs.firmness ?? NaN) <= 5 ? 3 : (p.attrs.firmness ?? NaN) >= 7 ? -3 : 0) },
         { id: 'medio', label: 'Una via di mezzo', slug: null, reason: 'preferenza media', score: p => ((p.attrs.firmness ?? NaN) >= 5 && (p.attrs.firmness ?? NaN) <= 7 ? 2 : -1) },
-        { id: 'rigido', label: 'Rigido e sostenuto', slug: 'rigido', seoTitle: 'Migliori materassi rigidi', reason: 'preferenza rigido', score: p => ((p.attrs.firmness ?? NaN) >= 7 ? 3 : (p.attrs.firmness ?? NaN) <= 5 ? -3 : 0) },
+        { id: 'rigido', label: 'Rigido e sostenuto', slug: 'rigido', seoTitle: 'Migliori materassi rigidi', reason: 'preferenza rigido', must: p => (p.attrs.firmness ?? NaN) >= 7, score: p => ((p.attrs.firmness ?? NaN) >= 7 ? 3 : (p.attrs.firmness ?? NaN) <= 5 ? -3 : 0) },
         { id: 'boh', label: 'Non saprei', slug: null, reason: 'nessuna preferenza di rigidità' } ] },
     { id: 'peso', question: 'Quanto pesa chi ci dorme di più?', seoIntent: 'miglior materasso per corporatura robusta',
       options: [

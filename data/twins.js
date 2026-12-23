@@ -105,13 +105,41 @@ window.applyTwins = function applyTwins() {
    mai, e la scelta sarebbe fatta su numeri di sei mesi fa. Al primo tentativo
    mi e' successo: coi prezzi di catalogo le coppie girate sembravano TRE
    (Flexispot, Diablo, Dreo) e nessuna delle tre lo era davvero.
+
+   DUE PREZZI SI CONFRONTANO SOLO SE LETTI LO STESSO GIORNO (24/12/2026).
+   Il refresh parte da una copia del file di ieri (`out = {...prev}`), quindi
+   un ASIN che la Creators API non restituisce TIENE il record vecchio, con il
+   suo checkedAt vecchio. Il giorno dopo il file contiene prezzi di oggi e
+   prezzi di nove giorni fa, mescolati e indistinguibili se non si guarda la
+   data. Il 23/12 ho girato 72 guide sulla Cosori bianca a 84,98 perche'
+   costava meno della gemella a 89,99: ma gli 84,98 erano del 15 dicembre e i
+   89,99 di quella mattina. Peggio, la Creators API quell'ASIN non lo prezza
+   piu' da nove giorni, che e' il modo in cui di solito si annuncia un prodotto
+   che sta uscendo di vendita.
+   Quindi il prezzo decide solo se le due letture stanno nello stesso giro
+   (MAX_DIVARIO_H). Altrimenti la coppia resta come l'ha scritta la mano, e
+   finisce in `window.TWINS_NON_CONFRONTABILI` perche' qualcuno possa vederlo.
+   La disponibilita' invece continua a decidere sempre: se uno dei due non si
+   compra, mostrare l'altro e' giusto qualunque sia l'eta' del suo prezzo.
    ============================================================ */
-window.orientaGemelli = function orientaGemelli(prezzoDi, comprabile) {
+window.orientaGemelli = function orientaGemelli(prezzoDi, comprabile, lettoIl) {
   const T = window.TWINS || {};
+  const MAX_DIVARIO_H = 36;   /* due run mattutini di fila stanno dentro 36 h */
   const byId = {};
   (window.PRODUCTS || []).forEach(p => { byId[p.id] = p; });
   const prezzo = prezzoDi || (p => Number(p.price) || 0);
   const ok = comprabile || (p => !p.unavailable && !p.liveOut);
+  const letto = lettoIl || (() => null);
+  const nonConfrontabili = [];
+  /* true = i due prezzi vengono dallo stesso giro di lettura. Se non sappiamo
+     quando sono stati letti non blocchiamo: chi non ha il dato non e' punito. */
+  const confrontabili = (x, y) => {
+    const tx = letto(x), ty = letto(y);
+    if (!tx || !ty) return true;
+    const dx = Date.parse(tx), dy = Date.parse(ty);
+    if (!dx || !dy) return true;
+    return Math.abs(dx - dy) <= MAX_DIVARIO_H * 3600 * 1000;
+  };
   const girate = [];
   Object.keys(T).forEach(scrittoLoser => {
     const scrittoKeeper = T[scrittoLoser];
@@ -122,8 +150,12 @@ window.orientaGemelli = function orientaGemelli(prezzoDi, comprabile) {
     if (oa !== ob) { vince = oa ? a : b; }
     else if (oa && ob) {
       const pa = prezzo(a), pb = prezzo(b);
-      if (pa > 0 && pb > 0 && Math.abs(pa - pb) > 0.5) vince = pa < pb ? a : b;
-      else if ((b.reviews || 0) > (a.reviews || 0) * 1.2) vince = b;
+      const pariEta = confrontabili(a, b);
+      if (!pariEta && pa > 0 && pb > 0 && Math.abs(pa - pb) > 0.5) {
+        nonConfrontabili.push({ coppia: [a.id, b.id], prezzi: [pa, pb], letti: [letto(a), letto(b)], nota: 'prezzi di giorni diversi: decide la mappa scritta a mano' });
+      } else if (pariEta && pa > 0 && pb > 0 && Math.abs(pa - pb) > 0.5) {
+        vince = pa < pb ? a : b;
+      } else if ((b.reviews || 0) > (a.reviews || 0) * 1.2) vince = b;
     }
     const perde = vince === a ? b : a;
     delete a.twinOf; delete b.twinOf;
@@ -131,5 +163,6 @@ window.orientaGemelli = function orientaGemelli(prezzoDi, comprabile) {
     if (vince !== a) girate.push({ mostrato: vince.id, nascosto: perde.id, prezzoMostrato: prezzo(vince), prezzoNascosto: prezzo(perde), perche: ok(perde) ? 'costa meno' : 'l\'altro non si compra' });
   });
   window.TWINS_GIRATE = girate;
+  window.TWINS_NON_CONFRONTABILI = nonConfrontabili;
   return girate;
 };
