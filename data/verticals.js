@@ -25,6 +25,12 @@
    come 200 finiva nella pagina dei materassi per coppie. */
 function mattressWidthCm(p) {
   if (!p) return null;
+  /* 24/12/2026: prima l'attributo, poi il nome. Dieci materassi comprabili non
+     dichiaravano la misura nel nostro nome e finivano in "per coppie" senza che
+     nessuno sapesse quanto erano larghi; chiesti alla Creators API, OTTO sono
+     160x190, cioe' matrimoniali veri: mancava il dato, non la larghezza.
+     Ora quegli otto hanno attrs.widthCm e il filtro li conosce. */
+  if (p.attrs && Number(p.attrs.widthCm) > 0) return Number(p.attrs.widthCm);
   var re = /(\d{2,3})\s*[x×]\s*(\d{2,3})/i;
   var m = re.exec(String(p.name || ''));
   if (!m) m = re.exec(String(p.id || ''));
@@ -217,7 +223,11 @@ window.VERTICALS = [
         { id: 'a', label: 'Fino a 200 €', slug: 'sotto-200-euro', seoTitle: 'Migliori materassi matrimoniali sotto 200 euro', reason: 'budget fino a 200 €', must: p => p.price <= 200 && (mattressWidthCm(p) === null || mattressWidthCm(p) >= 140) },
         { id: 'b', label: 'Fino a 350 €', slug: 'sotto-350-euro', seoTitle: 'Migliori materassi matrimoniali sotto 350 euro', reason: 'budget fino a 350 €', must: p => p.price <= 350 && (mattressWidthCm(p) === null || mattressWidthCm(p) >= 140) },
         { id: 'c', label: 'Fino a 600 €', slug: 'sotto-600-euro', seoTitle: 'Migliori materassi matrimoniali sotto 600 euro', reason: 'budget fino a 600 €', must: p => p.price <= 600 && (mattressWidthCm(p) === null || mattressWidthCm(p) >= 140) },
-        { id: 'd', label: 'Nessun limite', slug: 'fascia-alta', seoTitle: 'Migliori materassi di fascia alta', reason: 'nessun limite di budget', must: p => mattressWidthCm(p) === null || mattressWidthCm(p) >= 140 } ] },
+        { id: 'd', label: 'Nessun limite', slug: 'fascia-alta', seoTitle: 'Migliori materassi di fascia alta', reason: 'nessun limite di budget', must: /* 24/12/26: era `=== null ||`, cioe' "se non so quanto e' largo, lo ammetto".
+             Su una pagina che promette una misura, "non lo so" non e' un si': dentro
+             c'erano un futon giapponese e un materasso in scatola senza misura
+             dichiarata. Dopo aver recuperato otto larghezze dalla Creators API il
+             costo di stringere e' di DUE prodotti, non piu' di dieci. */ p => mattressWidthCm(p) >= 140 } ] },
     { id: 'posizione', question: 'Come dormi di solito?', seoIntent: 'miglior materasso per chi dorme di fianco',
       options: [
         { id: 'fianco', label: 'Di fianco', slug: 'per-chi-dorme-di-fianco', seoTitle: 'Migliori materassi per chi dorme di fianco', reason: 'dormi di fianco', score: p => ((p.attrs.firmness ?? NaN) <= 6 ? 3 : (p.attrs.firmness ?? NaN) >= 8 ? -3 : 0) },
@@ -256,7 +266,11 @@ window.VERTICALS = [
            Prima /guida/materassi/per-coppie/ aveva come prima scelta un 120x190
            il cui stesso buyIf diceva "dormi da solo in un letto a una piazza e
            mezza": la pagina contraddiceva la nostra scheda prodotto. */
-        { id: 'si', label: 'Sì', slug: 'per-coppie', seoTitle: 'Migliori materassi per coppie', reason: 'letto condiviso', must: p => mattressWidthCm(p) === null || mattressWidthCm(p) >= 140, score: p => (p.attrs.motion >= 8 ? 3 : p.attrs.motion < 7 ? -2 : 0) + (p.attrs.edge >= 7 ? 1 : 0) },
+        { id: 'si', label: 'Sì', slug: 'per-coppie', seoTitle: 'Migliori materassi per coppie', reason: 'letto condiviso', must: /* 24/12/26: era `=== null ||`, cioe' "se non so quanto e' largo, lo ammetto".
+             Su una pagina che promette una misura, "non lo so" non e' un si': dentro
+             c'erano un futon giapponese e un materasso in scatola senza misura
+             dichiarata. Dopo aver recuperato otto larghezze dalla Creators API il
+             costo di stringere e' di DUE prodotti, non piu' di dieci. */ p => mattressWidthCm(p) >= 140, score: p => (p.attrs.motion >= 8 ? 3 : p.attrs.motion < 7 ? -2 : 0) + (p.attrs.edge >= 7 ? 1 : 0) },
         { id: 'no', label: 'No, da solo', slug: null, reason: 'dormi da solo' } ] },
     { id: 'schiena', question: 'Hai problemi di schiena?', seoIntent: 'miglior materasso per mal di schiena',
       options: [
@@ -390,7 +404,7 @@ window.VERTICALS = [
         { id: 'pesante', label: 'Due monitor o attrezzatura pesante', slug: 'per-due-monitor', seoTitle: 'Migliori scrivanie regolabili per due monitor', reason: 'carico pesante', must: p => p.attrs.maxLoad >= 80, score: p => (p.attrs.motor === 'dual' ? 3 : 0) + (p.attrs.maxLoad >= 100 ? 2 : 0) } ] },
     { id: 'motore', question: 'Elettrica o va bene anche a manovella?', seoIntent: 'scrivania regolabile elettrica / manuale',
       options: [
-        { id: 'elettrica', label: 'Elettrica, con un tasto', slug: 'elettriche', seoTitle: 'Migliori scrivanie regolabili elettriche', reason: 'regolazione elettrica', must: p => p.attrs.motor !== 'manual', score: p => (p.attrs.motor === 'dual' ? 2 : 0) },
+        { id: 'elettrica', label: 'Elettrica, con un tasto', slug: 'elettriche', seoTitle: 'Migliori scrivanie regolabili elettriche', reason: 'regolazione elettrica', must: /* in positivo, non per esclusione (24/12/26, prova del vuoto): un campo assente non deve superare il filtro */ p => p.attrs.motor === 'single' || p.attrs.motor === 'dual' || p.attrs.motor === 'electric', score: p => (p.attrs.motor === 'dual' ? 2 : 0) },
         { id: 'manuale', label: 'Anche a manovella, se costa meno', slug: null, reason: 'manuale accettata', score: p => (p.attrs.motor === 'manual' ? 2 : 0) } ] },
     { id: 'altezza', question: 'Quanto sei alto?', seoIntent: 'scrivania regolabile per persone alte',
       options: [
@@ -573,7 +587,7 @@ window.VERTICALS = [
     { id: 'uso', question: 'Cosa fotografi di più?', seoIntent: 'obiettivo per [uso]',
       options: [
         { id: 'tuttofare', label: 'Un po\' di tutto, in viaggio', slug: 'tuttofare-da-viaggio', seoTitle: 'Migliori obiettivi tuttofare da viaggio', reason: 'zoom tuttofare da viaggio', score: p => (p.attrs.type === 'zoom-tuttofare' ? 4 : -1) + (p.attrs.weight <= 600 ? 1 : 0) },
-        { id: 'tele', label: 'Sport, animali, cose lontane', slug: 'teleobiettivi', seoTitle: 'Migliori teleobiettivi', reason: 'soggetti lontani', must: p => !(p.attrs.focalMax < 200), score: p => (/tele/i.test(String(p.attrs.type)) ? 4 : 0) + (p.attrs.focalMax >= 300 ? 2 : 0) },
+        { id: 'tele', label: 'Sport, animali, cose lontane', slug: 'teleobiettivi', seoTitle: 'Migliori teleobiettivi', reason: 'soggetti lontani', must: /* in positivo, non per esclusione (24/12/26, prova del vuoto): un campo assente non deve superare il filtro */ p => p.attrs.focalMax >= 200, score: p => (/tele/i.test(String(p.attrs.type)) ? 4 : 0) + (p.attrs.focalMax >= 300 ? 2 : 0) },
         { id: 'grandangolo', label: 'Paesaggi e interni', slug: 'grandangolari', seoTitle: 'Migliori obiettivi grandangolari', reason: 'paesaggi e interni', must: p => p.attrs.type === 'grandangolo', score: p => (p.attrs.type === 'grandangolo' ? 4 : p.attrs.focalMin <= 20 ? 1 : -2) + (p.attrs.focalMin <= 16 ? 2 : 0) },
         { id: 'ritratto', label: 'Ritratti, sfondo sfocato', slug: 'per-ritratti', seoTitle: 'Migliori obiettivi per ritratti', reason: 'ritratti con sfocato', score: p => (p.attrs.apertureMax <= 2.0 ? 4 : p.attrs.apertureMax <= 2.8 ? 1 : -2) },
         { id: 'macro', label: 'Primi piani, macro', slug: 'macro', seoTitle: 'Migliori obiettivi macro', reason: 'primi piani macro', must: p => p.attrs.macro === true } ] },
@@ -657,7 +671,7 @@ window.VERTICALS = [
     { id: 'uso', question: 'A cosa ti serve soprattutto?', seoIntent: 'monitor per ufficio / gaming / grafica',
       options: [
         { id: 'ufficio', label: 'Lavoro, testo, fogli di calcolo', slug: 'per-ufficio', seoTitle: 'Migliori monitor per ufficio e lavoro', reason: 'lavoro e testo', score: p => (p.attrs.panel === 'IPS' ? 2 : 0) + (p.attrs.heightAdjust ? 2 : 0) + (p.attrs.size >= 27 ? 1 : 0) },
-        { id: 'gaming', label: 'Videogiochi', slug: 'da-gaming', seoTitle: 'Migliori monitor da gaming', reason: 'videogiochi', must: p => !(p.attrs.refresh < 100), score: p => (p.attrs.refresh >= 165 ? 3 : p.attrs.refresh >= 144 ? 2 : 0) + (p.attrs.responseTime <= 1 ? 2 : 0) },
+        { id: 'gaming', label: 'Videogiochi', slug: 'da-gaming', seoTitle: 'Migliori monitor da gaming', reason: 'videogiochi', must: /* in positivo, non per esclusione (24/12/26, prova del vuoto): un campo assente non deve superare il filtro */ p => p.attrs.refresh >= 100, score: p => (p.attrs.refresh >= 165 ? 3 : p.attrs.refresh >= 144 ? 2 : 0) + (p.attrs.responseTime <= 1 ? 2 : 0) },
         { id: 'creativo', label: 'Foto, video, grafica', slug: 'per-foto-e-video', seoTitle: 'Migliori monitor per foto e video', reason: 'foto e video', score: p => (p.attrs.panel === 'IPS' || p.attrs.panel === 'OLED' ? 3 : -2) + (p.attrs.resolution === '3840x2160' ? 3 : p.attrs.resolution === '2560x1440' ? 1 : -1) },
         { id: 'tutto', label: 'Un po\' di tutto', slug: null, reason: 'uso misto', score: p => (p.attrs.panel === 'IPS' ? 1 : 0) + (p.attrs.refresh >= 100 ? 1 : 0) } ] },
     { id: 'dimensione', question: 'Quanto grande lo vuoi?', seoIntent: 'monitor [pollici]',
@@ -669,7 +683,20 @@ window.VERTICALS = [
     { id: 'risoluzione', question: 'Che nitidezza ti serve?', seoIntent: 'monitor 4k / qhd / full hd',
       options: [
         { id: 'fhd', label: 'Full HD basta', slug: 'full-hd', seoTitle: 'Migliori monitor Full HD', reason: 'Full HD sufficiente', must: p => p.attrs.resolution === '1920x1080' || p.attrs.resolution === '2560x1080' },
-        { id: 'qhd', label: 'Almeno QHD (2K)', slug: 'qhd-2k', seoTitle: 'Migliori monitor QHD 2K', reason: 'almeno QHD', must: p => p.attrs.resolution !== '1920x1080' && p.attrs.resolution !== '2560x1080' && !!p.attrs.resolution },
+        { id: 'qhd', label: 'QHD, 1440p', slug: 'qhd-2k', seoTitle: 'Migliori monitor QHD 2K', reason: 'risoluzione QHD', must: /* 24/12/26 - LA PAGINA "QHD 2K" CONTENEVA 27 MONITOR 4K E 16 ULTRAWIDE.
+   Il filtro era scritto in negativo (tutto tranne 1920x1080 e 2560x1080),
+   quindi ammetteva ogni risoluzione a cui nessuno aveva pensato: 78 monitor
+   in pagina, 43 dei quali non erano QHD 2K. Chi cerca "monitor QHD" cerca
+   una risoluzione precisa, non "qualcosa di meglio del Full HD": un 4K da
+   700 euro non e' la risposta a quella domanda.
+   Trovato dalla prova del vuoto di audit/audit_promesse.js (famiglia 3, idea
+   di Astra): il must accettava un prodotto con `resolution: 'ignoto'`.
+   Gli ultrawide 3440x1440 RESTANO: la domanda e' "che nitidezza ti serve?", e
+   3440x1440 e' 1440p esattamente come 2560x1440 - cambia il formato, non la
+   nitidezza. Toglierli sarebbe stato l'errore opposto, e li avrebbe lasciati
+   fuori da tutte e tre le opzioni della domanda.
+   Esce solo il 4K, che ha gia' la sua pagina. */
+p => p.attrs.resolution === '2560x1440' || p.attrs.resolution === '3440x1440' },
         { id: 'uhd', label: 'Voglio il 4K', slug: '4k', seoTitle: 'Migliori monitor 4K', reason: '4K', must: p => p.attrs.resolution === '3840x2160' } ] },
     { id: 'portatile', question: 'Lo colleghi a un portatile con un cavo solo (USB-C)?', seoIntent: 'monitor usb-c per portatile',
       options: [
@@ -902,6 +929,42 @@ window.VERTICALS = [
 /* ============================ SICUREZZA CASA SMART ============================ */
 {
   id: 'sicurezza-casa-smart', name: 'Sicurezza casa smart', short: 'Sicurezza casa', singular: 'telecamera di sorveglianza',
+  /* ============================================================================
+     UNA PAGINA CHE DICE "TELECAMERE" DEVE CONTENERE TELECAMERE   (24/12/2026)
+     ----------------------------------------------------------------------------
+     La categoria si chiama "Sicurezza casa smart" e dentro ci sono serrature,
+     allarmi, hub, sensori porta, rilevatori di fumo, gas e acqua, e due
+     localizzatori GPS per veicoli. Il suo `singular` pero' e' "telecamera di
+     sorveglianza" e ogni domanda del questionario parla di telecamere ("Dove la
+     metti?", "Com'e' la copertura Wi-Fi dove la metti?").
+     Contato sulle pagine pubblicate il 24/12: 28 pagine su 30 avevano
+     "telecamere" nel titolo e contenevano prodotti che telecamere non sono. La
+     peggiore era interno-a-batteria, 12 non-telecamere su 27. Un localizzatore
+     GPS per veicoli compariva fra le "migliori telecamere di sicurezza Wi-Fi".
+
+     SCRITTO IN POSITIVO, non per esclusione. E' la lezione del 23/12 sui robot
+     "senza lavaggio": elencare cosa NON va bene lascia passare tutto quello a
+     cui non hai pensato, e il catalogo di domani aggiungera' un tipo nuovo.
+     Qui si ammette solo cio' che e' dichiaratamente una telecamera: un `tipo`
+     mancante o sconosciuto NON entra in classifica.
+     Perche' si puo' fare oggi e non ieri: l'attributo mancava su 37 prodotti su
+     98 (uno, aqara-g5-pro-camera-outdoor, aveva attrs completamente vuoto, e
+     per questo una camera da esterno finiva nella guida "interno casa"). Ora
+     tutti e 98 lo dichiarano. Prima il dato, poi il filtro.
+
+     CHI RESTA FUORI NON SPARISCE: poolFilter toglie dal motore, non dal sito.
+     Le schede restano, e la pagina di categoria le elenca nel blocco "Fuori dal
+     nostro motore di scelta" (build.js, fuoriMotore). Stesso meccanismo gia' in
+     uso per i materassini da culla e per le racchette junior.
+     Nessuna categoria nuova per ora: la si fara' quando una famiglia avra'
+     abbastanza prodotti, domanda misurata e criteri decisionali propri
+     (concordato con Astra il 24/12).
+     ============================================================================ */
+  poolFilter: p => {
+    const t = p && p.attrs ? p.attrs.tipo : null;
+    return t === 'camera_interno' || t === 'camera_esterno' || t === 'camera_universale'
+      || t === 'telecamera' || t === 'videocitofono' || t === 'campanello';
+  },
   keywords: 'telecamera sorveglianza,videosorveglianza,camera ip,imou,campanello video,serratura smart,sicurezza casa,antifurto,allarme',
   dept: 'Casa',
   season: { peak: [11, 12], warm: [1, 10], label: 'Picco su Black Friday e Natale', curve: 'regali' },
@@ -911,7 +974,15 @@ window.VERTICALS = [
   facets: [
     { id: 'posizione', question: 'Dove la metti?', seoIntent: 'migliore telecamera sorveglianza [posizione]',
       options: [
-        { id: 'interno', label: 'Dentro casa', slug: 'interno', seoTitle: 'Migliori telecamere interno casa', reason: 'uso interno', must: p => p.attrs && p.attrs.posizione !== 'esterno' },
+        /* 24/12/2026: era `posizione !== 'esterno'`, cioe' una lista nera. Astra
+           ha provato il filtro sostituendo il valore: undefined, null, NaN,
+           stringa vuota e "ignoto" passavano TUTTI. E' la stessa famiglia del
+           difetto `passive`/`pad` sui robot del 23/12. Ora ammette solo i due
+           valori che significano davvero "sta dentro casa". Oggi non cambia il
+           risultato - dopo il poolFilter tutte e 71 le telecamere dichiarano la
+           posizione - ma il catalogo di domani aggiungera' valori nuovi, e un
+           filtro in negativo li accoglie tutti senza dire niente. */
+        { id: 'interno', label: 'Dentro casa', slug: 'interno', seoTitle: 'Migliori telecamere interno casa', reason: 'uso interno', must: p => p.attrs && (p.attrs.posizione === 'interno' || p.attrs.posizione === 'universale') },
         { id: 'esterno', label: 'In giardino, cortile, ingresso', slug: 'esterno', seoTitle: 'Migliori telecamere esterno casa', reason: 'uso esterno', must: p => p.attrs && (p.attrs.posizione === 'esterno' || p.attrs.posizione === 'universale') }
       ] },
     { id: 'rete', question: "Com'è la copertura Wi-Fi dove la metti?",
@@ -925,6 +996,23 @@ window.VERTICALS = [
    cavo, e su una pagina che promette Wi-Fi stabile sono fuori posto).
    E' il difetto gia' visto altrove: una promessa scritta solo in negativo
    non seleziona niente, elenca solo una lista nera. */
+/* 24/12/26 - IL PUNTEGGIO RIORDINA, NON ESCLUDE: ora c'e' anche il filtro.
+   La riapertura di stamattina ha messo solo uno score, e la pagina si e'
+   riaperta perche' qualcuno "soddisfa" la promessa. Ma in pagina restavano 83
+   prodotti di cui 29 col Wi-Fi dichiarato, e dentro c'era un Reolink Duo 3
+   PoE, che va via cavo per definizione.
+   Il filtro non si poteva mettere senza il dato: 43 telecamere su 71 non
+   dichiaravano la rete in nessun modo, e un must le avrebbe buttate fuori
+   tutte (lo stesso errore del 23/12 sui robot). Quindi prima il dato: ho
+   chiesto alla Creators API titolo e caratteristiche dei 38 senza
+   dichiarazione, e 28 nominano il Wi-Fi. Il Duo 3 PoE dichiara PoE e nessun
+   Wi-Fi: e' l'unico `wifi: false` fra le telecamere, ed e' esattamente quello
+   che la pagina non doveva contenere.
+   Il must accetta tutte e due le grafie: la stessa cosa sta scritta come
+   `wifi: true` su 47 prodotti e come `rete: 'wifi'` su 9 (il difetto "stesso
+   dato, due nomi"). Chi non dichiara niente resta fuori: su una pagina che
+   promette Wi-Fi stabile, "non lo sappiamo" non e' un si'. */
+must: p => p.attrs && (p.attrs.wifi === true || p.attrs.rete === 'wifi'),
 score: p => (p.attrs.quattroG === true ? -2 : 0)
   + (p.attrs.wifi6 === true ? 3 : p.attrs.wifi === true ? 2 : p.attrs.wifi === false ? -2 : 0) },
         { id: '4g', label: 'Debole o assente, mi serve 4G', slug: 'con-sim-4g', seoTitle: 'Migliori telecamere sorveglianza con SIM 4G', reason: 'serve 4G integrato', must: p => p.attrs && p.attrs.quattroG === true }
@@ -1246,7 +1334,7 @@ window.VERTICALS.push({
       ] },
     { id: 'solare', question: 'Vuoi poterla ricaricare con un pannello solare?', seoIntent: 'power station con pannello solare',
       options: [
-        { id: 'si', label: 'Sì, mi interessa il solare', slug: 'con-pannello-solare', seoTitle: 'Migliori power station con pannello solare', reason: 'ricarica solare', must: p => !!p.attrs.solar },
+        { id: 'si', label: 'Sì, mi interessa il solare', slug: 'con-pannello-solare', seoTitle: 'Migliori power station con pannello solare', reason: 'ricarica solare', must: /* in positivo, non per esclusione (24/12/26, prova del vuoto): un campo assente non deve superare il filtro */ p => p.attrs.solar === true },
         { id: 'no', label: 'No, mi basta la presa', slug: null, reason: 'solo presa' }
       ] }
   ]
