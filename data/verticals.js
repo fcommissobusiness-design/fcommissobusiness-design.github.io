@@ -987,7 +987,14 @@ p => p.attrs.resolution === '2560x1440' || p.attrs.resolution === '3440x1440' },
       ] },
     { id: 'rete', question: "Com'è la copertura Wi-Fi dove la metti?",
       options: [
-        { id: 'wifi', label: 'Ottima, Wi-Fi arriva stabile', slug: 'wifi', seoTitle: 'Migliori telecamere di sicurezza Wi-Fi per casa', reason: 'Wi-Fi stabile', /* 19/12/26: non faceva niente, mentre l'opzione sorella (serve 4G) ha un filtro duro. Chi ha il Wi-Fi stabile non deve ritrovarsi in cima una telecamera con SIM: costa di piu' e si porta dietro un abbonamento dati che non gli serve. Sono 4 prodotti su 94, quindi cambia poco in classifica, ma cambia il senso della pagina. */ /* 24/12/26: MANCAVA IL LATO POSITIVO, E COSI' LA PAGINA SI CHIUDEVA DA SOLA.
+        { id: 'wifi', label: 'Ottima, Wi-Fi arriva stabile', slug: 'wifi', seoTitle: 'Migliori telecamere di sicurezza Wi-Fi per casa', reason: 'si collega in Wi-Fi', /* 24/12/26 - LA RAGIONE PROMETTEVA UNA COSA CHE NON MISURIAMO.
+   Diceva "Wi-Fi stabile" sotto ogni prodotto della pagina. Il dato che
+   abbiamo e' che l'apparecchio dichiara il Wi-Fi (o il Wi-Fi 6): e' una
+   compatibilita' con uno standard, non una promessa di stabilita', che
+   dipende da router, distanza e muri di casa di chi legge. La domanda
+   ("Com'e' la copertura Wi-Fi dove la metti?") e la risposta dell'utente
+   ("Ottima, Wi-Fi arriva stabile") restano come sono: parlano di casa sua,
+   non del prodotto. Rilievo di Astra. */ /* 19/12/26: non faceva niente, mentre l'opzione sorella (serve 4G) ha un filtro duro. Chi ha il Wi-Fi stabile non deve ritrovarsi in cima una telecamera con SIM: costa di piu' e si porta dietro un abbonamento dati che non gli serve. Sono 4 prodotti su 94, quindi cambia poco in classifica, ma cambia il senso della pagina. */ /* 24/12/26: MANCAVA IL LATO POSITIVO, E COSI' LA PAGINA SI CHIUDEVA DA SOLA.
    Il criterio diceva solo chi NON va bene: i 4 prodotti con SIM. Tutti gli
    altri 90 restavano a zero, quindi NESSUN prodotto soddisfaceva la promessa
    del titolo e il controllo di fine build chiudeva /guida/sicurezza-casa-smart/wifi/
