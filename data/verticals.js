@@ -916,7 +916,17 @@ window.VERTICALS = [
       ] },
     { id: 'rete', question: "Com'è la copertura Wi-Fi dove la metti?",
       options: [
-        { id: 'wifi', label: 'Ottima, Wi-Fi arriva stabile', slug: 'wifi', reason: 'Wi-Fi stabile', /* 19/12/26: non faceva niente, mentre l'opzione sorella (serve 4G) ha un filtro duro. Chi ha il Wi-Fi stabile non deve ritrovarsi in cima una telecamera con SIM: costa di piu' e si porta dietro un abbonamento dati che non gli serve. Sono 4 prodotti su 94, quindi cambia poco in classifica, ma cambia il senso della pagina. */ score: p => (p.attrs.quattroG === true ? -2 : 0) },
+        { id: 'wifi', label: 'Ottima, Wi-Fi arriva stabile', slug: 'wifi', seoTitle: 'Migliori telecamere di sicurezza Wi-Fi per casa', reason: 'Wi-Fi stabile', /* 19/12/26: non faceva niente, mentre l'opzione sorella (serve 4G) ha un filtro duro. Chi ha il Wi-Fi stabile non deve ritrovarsi in cima una telecamera con SIM: costa di piu' e si porta dietro un abbonamento dati che non gli serve. Sono 4 prodotti su 94, quindi cambia poco in classifica, ma cambia il senso della pagina. */ /* 24/12/26: MANCAVA IL LATO POSITIVO, E COSI' LA PAGINA SI CHIUDEVA DA SOLA.
+   Il criterio diceva solo chi NON va bene: i 4 prodotti con SIM. Tutti gli
+   altri 90 restavano a zero, quindi NESSUN prodotto soddisfaceva la promessa
+   del titolo e il controllo di fine build chiudeva /guida/sicurezza-casa-smart/wifi/
+   a tutti i motori. Il dato per premiare c'era gia': 29 prodotti dichiarano
+   il Wi-Fi, 5 il Wi-Fi 6, 8 dichiarano di non averlo (vanno per hub o per
+   cavo, e su una pagina che promette Wi-Fi stabile sono fuori posto).
+   E' il difetto gia' visto altrove: una promessa scritta solo in negativo
+   non seleziona niente, elenca solo una lista nera. */
+score: p => (p.attrs.quattroG === true ? -2 : 0)
+  + (p.attrs.wifi6 === true ? 3 : p.attrs.wifi === true ? 2 : p.attrs.wifi === false ? -2 : 0) },
         { id: '4g', label: 'Debole o assente, mi serve 4G', slug: 'con-sim-4g', seoTitle: 'Migliori telecamere sorveglianza con SIM 4G', reason: 'serve 4G integrato', must: p => p.attrs && p.attrs.quattroG === true }
       ] },
     { id: 'alim', question: "Come l'alimenti?",
