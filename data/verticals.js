@@ -1127,7 +1127,22 @@ score: p => (p.attrs.quattroG === true ? -2 : 0)
         { id: 'd', label: 'Nessun limite, voglio la migliore', slug: 'migliori-in-assoluto', seoTitle: 'Migliori racchette da tennis in assoluto', reason: 'nessun limite di budget' } ] },
     { id: 'stile', question: 'Che tipo di gioco fai?', seoIntent: 'racchetta tennis per top spin / piatto / controllo',
       options: [
-        { id: 'ts', label: 'Top spin: colpi carichi, molta rotazione', slug: 'per-top-spin', seoTitle: 'Migliori racchette da tennis per top spin', reason: 'stile top spin', score: p => (p.attrs.stringPattern === '16x19' ? 3 : p.attrs.stringPattern === '16x20' ? 1 : -1) + (p.attrs.headSize >= 100 ? 1 : 0) },
+        { id: 'ts', label: 'Top spin: colpi carichi, molta rotazione', slug: 'per-top-spin', seoTitle: 'Migliori racchette da tennis per top spin', reason: 'stile top spin', /* IL PIATTO GRANDE NON FA TOP SPIN (25/12/2026). La formula era
+           schema corde + (piatto >= 100 ? 1 : 0), senza tetto: una racchetta
+           ricreativa da 112 pollici prendeva lo stesso bonus di una da 100 e
+           arrivava a 4, il massimo, come una Pure Aero. Non si vedeva perche'
+           le ricreative avevano headSize e stringPattern a null nel catalogo,
+           quindi prendevano -1 e restavano in fondo: appena ho messo i dati
+           veri dei costruttori, la Wilson Fusion XL da 38 euro e 112 pollici
+           e' passata da settima a PRIMA fra le "migliori per top spin".
+           Il top spin si genera accelerando la testa su un piatto medio: oltre
+           i 108 pollici il telaio e' fatto per potenza e tolleranza, non per
+           rotazione, e sotto i 285 grammi non si carica il colpo. Un attributo
+           mancante non prende ne' bonus ne' penalita', cosi' il dato che non
+           c'e' non decide niente. */
+        score: p => (p.attrs.stringPattern === '16x19' ? 3 : p.attrs.stringPattern === '16x20' ? 1 : -1)
+          + (p.attrs.headSize >= 98 && p.attrs.headSize <= 105 ? 1 : p.attrs.headSize > 108 ? -2 : 0)
+          + (p.attrs.weight >= 285 ? 1 : 0) },
         { id: 'pi', label: 'Piatto: colpi diretti, poca rotazione', slug: 'per-piatto', seoTitle: 'Migliori racchette da tennis per gioco piatto', reason: 'stile piatto', score: p => (p.attrs.stringPattern === '18x20' ? 3 : p.attrs.stringPattern === '16x20' ? 1 : -1) + (p.attrs.weight >= 305 ? 1 : 0) },
         { id: 'co', label: 'Controllo e varietà (slice, volee, misura)', slug: 'per-controllo', seoTitle: 'Migliori racchette da tennis per il controllo', reason: 'stile controllo', score: p => (p.attrs.stringPattern === '18x20' ? 2 : 0) + (p.attrs.headSize <= 98 ? 2 : -1) + (p.attrs.weight >= 310 ? 1 : 0) } ] },
     { id: 'braccio', question: 'Hai avuto problemi al braccio o al gomito?', seoIntent: 'racchetta tennis per gomito del tennista',
