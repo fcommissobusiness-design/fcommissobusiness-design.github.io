@@ -479,7 +479,7 @@ window.PRODUCTS = [
     img: '/assets/imou/pet-pf1.jpg',
     price: 99.99, quality: 7.7, checked: '2026-10-11',
     tagline: 'Dispenser cibo per gatti con telecamera 360°',
-    attrs: { wifi: true, tipo: 'camera_interno', posizione: 'interno', quattroG: false, batteria: false, solare: false, lenti: 1, mp: '4', zoom: 'no', notte: 'colore', storage: 'cloud', width: 20, serbatoio: '4L' },
+    attrs: { wifi: true, tipo: 'dispenser_animali', posizione: 'interno', quattroG: false, batteria: false, solare: false, lenti: 1, mp: '4', zoom: 'no', notte: 'colore', storage: 'cloud', width: 20, serbatoio: '4L' },
     pros: ['Due funzioni in uno: distribuisce il cibo e ti fa guardare il gatto quando sei fuori', 'Serbatoio da 4 litri: 2-3 settimane di autonomia per un gatto medio', 'Vista 360° della stanza, non solo la ciotola'],
     cons: ["Solo per crocchette (non cibo umido)", "Funziona solo con corrente a filo"],
     buyIf: "Lavori fuori casa e vuoi controllare che il gatto mangi e stia bene.",
