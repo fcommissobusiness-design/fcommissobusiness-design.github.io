@@ -78,6 +78,14 @@ nav.main a:hover{color:var(--orange)}
 
 /* ---------- layout shop ---------- */
 .shop{display:grid;grid-template-columns:216px 1fr;gap:26px;margin-top:34px;align-items:start}
+/* 25/12/2026 - .shop e' la griglia 'filtri a sinistra, prodotti a destra'. Tre
+   pagine su quattro la usano con la sidebar; Black Friday, Natale e le
+   alternative-a-<marca> no, e senza <aside> il loro unico figlio finiva nella
+   corsia da 216px: card larghe 60px, foto invisibili, nomi troncati e due
+   terzi di pagina bianchi. 47 pagine cosi' dal commit d9a75e1 del 19/12,
+   viste solo aprendole davvero (nell'HTML il markup e' identico a una pagina
+   sana: a cambiare e' solo la presenza dell'aside). */
+.shop.shop-sola{grid-template-columns:1fr}
 @media(max-width:900px){.shop{grid-template-columns:1fr}}
 aside.side{position:sticky;top:80px}@media(max-width:900px){aside.side{position:static}}
 .sblock{margin-bottom:22px}.sblock h3{font-size:13px;font-weight:700;margin:0 0 10px}
