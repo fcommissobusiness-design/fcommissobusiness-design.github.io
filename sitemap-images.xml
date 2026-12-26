@@ -1099,13 +1099,6 @@
     <image:image><image:loc>https://m.media-amazon.com/images/I/71l-1MG1JwL._AC_SL1500_.jpg</image:loc><image:title>Demita Spazzolino Sonico con 8 testine</image:title><image:caption>Il sonico più economico con 8 testine di scorta in scatola.</image:caption></image:image>
   </url>
   <url>
-    <loc>https://www.pickforme.it/prodotto/tineco-floor-one-s5/</loc>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/71WjyC+l5GL._AC_SL1500_.jpg</image:loc><image:title>Tineco Floor ONE S5</image:title><image:caption>Lavapavimenti senza filo che aspira e lava in un passaggio, con sensore di sporco.</image:caption></image:image>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/81tyw3k2M-L._AC_SL1500_.jpg</image:loc><image:title>Tineco Floor ONE S5</image:title><image:caption>Lavapavimenti senza filo che aspira e lava in un passaggio, con sensore di sporco.</image:caption></image:image>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/81h1aUk2u7L._AC_SL1500_.jpg</image:loc><image:title>Tineco Floor ONE S5</image:title><image:caption>Lavapavimenti senza filo che aspira e lava in un passaggio, con sensore di sporco.</image:caption></image:image>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/71pyNV3MtqL._AC_SL1500_.jpg</image:loc><image:title>Tineco Floor ONE S5</image:title><image:caption>Lavapavimenti senza filo che aspira e lava in un passaggio, con sensore di sporco.</image:caption></image:image>
-  </url>
-  <url>
     <loc>https://www.pickforme.it/prodotto/samsung-jet-75-turbo/</loc>
     <image:image><image:loc>https://m.media-amazon.com/images/I/61RwfaKAZIL._AC_SL1500_.jpg</image:loc><image:title>Samsung Jet 75 Turbo</image:title><image:caption>Scopa con batteria sostituibile: la scelta per chi ha molte stanze da fare.</image:caption></image:image>
     <image:image><image:loc>https://m.media-amazon.com/images/I/61jqMYFmVFL._AC_SL1500_.jpg</image:loc><image:title>Samsung Jet 75 Turbo</image:title><image:caption>Scopa con batteria sostituibile: la scelta per chi ha molte stanze da fare.</image:caption></image:image>
@@ -1449,13 +1442,6 @@
     <image:image><image:loc>https://m.media-amazon.com/images/I/818W9Q94jrL._AC_SL1500_.jpg</image:loc><image:title>Marshall Monitor III ANC</image:title><image:caption>Cento ore dichiarate e il marchio Marshall, al prezzo della fascia alta</image:caption></image:image>
   </url>
   <url>
-    <loc>https://www.pickforme.it/prodotto/earfun-air-2/</loc>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/61t24-F8TCL._AC_SL1500_.jpg</image:loc><image:title>EarFun Air 2</image:title><image:caption>Il modo più economico per avere LDAC e multipoint insieme</image:caption></image:image>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/71MjlZS7Z8L._AC_SL1200_.jpg</image:loc><image:title>EarFun Air 2</image:title><image:caption>Il modo più economico per avere LDAC e multipoint insieme</image:caption></image:image>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/71jlbM57V1L._AC_SL1200_.jpg</image:loc><image:title>EarFun Air 2</image:title><image:caption>Il modo più economico per avere LDAC e multipoint insieme</image:caption></image:image>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/71C9dyB4y3L._AC_SL1200_.jpg</image:loc><image:title>EarFun Air 2</image:title><image:caption>Il modo più economico per avere LDAC e multipoint insieme</image:caption></image:image>
-  </url>
-  <url>
     <loc>https://www.pickforme.it/prodotto/soundcore-liberty-5/</loc>
     <image:image><image:loc>https://m.media-amazon.com/images/I/61Fm6NSphVL._AC_SL1500_.jpg</image:loc><image:title>Soundcore Liberty 5</image:title><image:caption>Tanta scheda tecnica per poco più di 65 euro</image:caption></image:image>
     <image:image><image:loc>https://m.media-amazon.com/images/I/71+Unwzb2DL._AC_SL1500_.jpg</image:loc><image:title>Soundcore Liberty 5</image:title><image:caption>Tanta scheda tecnica per poco più di 65 euro</image:caption></image:image>
@@ -1559,6 +1545,13 @@
     <image:image><image:loc>https://m.media-amazon.com/images/I/61dps8YHNlL._AC_SL1500_.jpg</image:loc><image:title>Bose SoundLink Flex SE (2ª gen)</image:title><image:caption>Cassa Bose compatta e robusta, abbinabile ad altre casse Bose</image:caption></image:image>
     <image:image><image:loc>https://m.media-amazon.com/images/I/81tkk0wEltL._AC_SL1500_.jpg</image:loc><image:title>Bose SoundLink Flex SE (2ª gen)</image:title><image:caption>Cassa Bose compatta e robusta, abbinabile ad altre casse Bose</image:caption></image:image>
     <image:image><image:loc>https://m.media-amazon.com/images/I/61hZNU1nT7L._AC_SL1500_.jpg</image:loc><image:title>Bose SoundLink Flex SE (2ª gen)</image:title><image:caption>Cassa Bose compatta e robusta, abbinabile ad altre casse Bose</image:caption></image:image>
+  </url>
+  <url>
+    <loc>https://www.pickforme.it/prodotto/marshall-emberton-iii/</loc>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/81qhD0HhUHL._AC_SL1500_.jpg</image:loc><image:title>Marshall Emberton III</image:title><image:caption>Cassa Marshall tascabile con oltre 32 ore di batteria e vivavoce</image:caption></image:image>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/81WljYbdJWL._AC_SL1500_.jpg</image:loc><image:title>Marshall Emberton III</image:title><image:caption>Cassa Marshall tascabile con oltre 32 ore di batteria e vivavoce</image:caption></image:image>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/81L7TtJ2O6L._AC_SL1500_.jpg</image:loc><image:title>Marshall Emberton III</image:title><image:caption>Cassa Marshall tascabile con oltre 32 ore di batteria e vivavoce</image:caption></image:image>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/81u2Gx2Ap-L._AC_SL1500_.jpg</image:loc><image:title>Marshall Emberton III</image:title><image:caption>Cassa Marshall tascabile con oltre 32 ore di batteria e vivavoce</image:caption></image:image>
   </url>
   <url>
     <loc>https://www.pickforme.it/prodotto/shokz-openrun-pro-2/</loc>
@@ -1678,6 +1671,13 @@
     <image:image><image:loc>https://m.media-amazon.com/images/I/71m9lfTSGtL._AC_SL1500_.jpg</image:loc><image:title>Dell SE2426HS</image:title><image:caption>Monitor Dell 24 pollici Full HD IPS 144 Hz con supporto regolabile in altezza</image:caption></image:image>
     <image:image><image:loc>https://m.media-amazon.com/images/I/811SM84RlwL._AC_SL1500_.jpg</image:loc><image:title>Dell SE2426HS</image:title><image:caption>Monitor Dell 24 pollici Full HD IPS 144 Hz con supporto regolabile in altezza</image:caption></image:image>
     <image:image><image:loc>https://m.media-amazon.com/images/I/719ehfxG0IL._AC_SL1500_.jpg</image:loc><image:title>Dell SE2426HS</image:title><image:caption>Monitor Dell 24 pollici Full HD IPS 144 Hz con supporto regolabile in altezza</image:caption></image:image>
+  </url>
+  <url>
+    <loc>https://www.pickforme.it/prodotto/koorui-27-curvo-qhd-180/</loc>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/71qQ9CovfAL._AC_SL1500_.jpg</image:loc><image:title>KOORUI 27 Curvo QHD 180Hz</image:title><image:caption>Monitor gaming curvo 27 pollici QHD 180 Hz con pannello VA</image:caption></image:image>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/71OTFpn+GdL._AC_SL1500_.jpg</image:loc><image:title>KOORUI 27 Curvo QHD 180Hz</image:title><image:caption>Monitor gaming curvo 27 pollici QHD 180 Hz con pannello VA</image:caption></image:image>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/7190xvfdAQL._AC_SL1500_.jpg</image:loc><image:title>KOORUI 27 Curvo QHD 180Hz</image:title><image:caption>Monitor gaming curvo 27 pollici QHD 180 Hz con pannello VA</image:caption></image:image>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/71rcZm0n0NL._AC_SL1500_.jpg</image:loc><image:title>KOORUI 27 Curvo QHD 180Hz</image:title><image:caption>Monitor gaming curvo 27 pollici QHD 180 Hz con pannello VA</image:caption></image:image>
   </url>
   <url>
     <loc>https://www.pickforme.it/prodotto/asus-tuf-vg27aql5a/</loc>
@@ -1828,10 +1828,10 @@
   </url>
   <url>
     <loc>https://www.pickforme.it/prodotto/philips-sonicare-advancedclean-hx3792/</loc>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/710Osj1pukL._AC_SL1500_.jpg</image:loc><image:title>Philips Sonicare AdvancedClean Limited Edition (HX3792/11)</image:title><image:caption>Sonico Philips con schermo e sensore di pressione sotto gli 80 euro</image:caption></image:image>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/712idumDOqL._AC_SL1500_.jpg</image:loc><image:title>Philips Sonicare AdvancedClean Limited Edition (HX3792/11)</image:title><image:caption>Sonico Philips con schermo e sensore di pressione sotto gli 80 euro</image:caption></image:image>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/71M6KHClIwL._AC_SL1500_.jpg</image:loc><image:title>Philips Sonicare AdvancedClean Limited Edition (HX3792/11)</image:title><image:caption>Sonico Philips con schermo e sensore di pressione sotto gli 80 euro</image:caption></image:image>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/71kCQGsmNcL._AC_SL1500_.jpg</image:loc><image:title>Philips Sonicare AdvancedClean Limited Edition (HX3792/11)</image:title><image:caption>Sonico Philips con schermo e sensore di pressione sotto gli 80 euro</image:caption></image:image>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/710Osj1pukL._AC_SL1500_.jpg</image:loc><image:title>Philips Sonicare AdvancedClean Limited Edition (HX3792/11)</image:title><image:caption>Sonico Philips con schermo a display e sensore di pressione sulle gengive</image:caption></image:image>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/712idumDOqL._AC_SL1500_.jpg</image:loc><image:title>Philips Sonicare AdvancedClean Limited Edition (HX3792/11)</image:title><image:caption>Sonico Philips con schermo a display e sensore di pressione sulle gengive</image:caption></image:image>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/71M6KHClIwL._AC_SL1500_.jpg</image:loc><image:title>Philips Sonicare AdvancedClean Limited Edition (HX3792/11)</image:title><image:caption>Sonico Philips con schermo a display e sensore di pressione sulle gengive</image:caption></image:image>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/71kCQGsmNcL._AC_SL1500_.jpg</image:loc><image:title>Philips Sonicare AdvancedClean Limited Edition (HX3792/11)</image:title><image:caption>Sonico Philips con schermo a display e sensore di pressione sulle gengive</image:caption></image:image>
   </url>
   <url>
     <loc>https://www.pickforme.it/prodotto/flexispot-200x80-memoria/</loc>
@@ -2105,13 +2105,6 @@
     <image:image><image:loc>https://m.media-amazon.com/images/I/713TFvcAacL._AC_SL1500_.jpg</image:loc><image:title>JBL Xtreme 4</image:title><image:caption>L'Xtreme di JBL, versione 4 con Auracast e 24h.</image:caption></image:image>
     <image:image><image:loc>https://m.media-amazon.com/images/I/71RKP37hmyL._AC_SL1500_.jpg</image:loc><image:title>JBL Xtreme 4</image:title><image:caption>L'Xtreme di JBL, versione 4 con Auracast e 24h.</image:caption></image:image>
     <image:image><image:loc>https://m.media-amazon.com/images/I/81K3CFS3zXL._AC_SL1500_.jpg</image:loc><image:title>JBL Xtreme 4</image:title><image:caption>L'Xtreme di JBL, versione 4 con Auracast e 24h.</image:caption></image:image>
-  </url>
-  <url>
-    <loc>https://www.pickforme.it/prodotto/oclean-flow-gift-set/</loc>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/81XvpkjQpDL._AC_SL1500_.jpg</image:loc><image:title>Oclean Flow Gift Set (TravelGo)</image:title><image:caption>Oclean Flow con 6 testine e custodia, pronto per viaggiare.</image:caption></image:image>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/71wSuSlXPZL._AC_SL1500_.jpg</image:loc><image:title>Oclean Flow Gift Set (TravelGo)</image:title><image:caption>Oclean Flow con 6 testine e custodia, pronto per viaggiare.</image:caption></image:image>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/71Rh1VGIopL._AC_SL1500_.jpg</image:loc><image:title>Oclean Flow Gift Set (TravelGo)</image:title><image:caption>Oclean Flow con 6 testine e custodia, pronto per viaggiare.</image:caption></image:image>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/81op8IcBqVL._AC_SL1500_.jpg</image:loc><image:title>Oclean Flow Gift Set (TravelGo)</image:title><image:caption>Oclean Flow con 6 testine e custodia, pronto per viaggiare.</image:caption></image:image>
   </url>
   <url>
     <loc>https://www.pickforme.it/prodotto/usmile-y20-pro/</loc>

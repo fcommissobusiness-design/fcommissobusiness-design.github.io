@@ -31,7 +31,7 @@ window.SUMMARIES = {
     "L'ingresso più intelligente al mondo delle stazioni automatiche: costa poco più di un robot base ma ha il sacchetto da 2,5 litri, quindi lo tocchi una volta ogni due mesi. Naviga col laser e fa le mappe multipiano. Il modulo di lavaggio invece è quello essenziale, buono per rinfrescare il pavimento ma non per pulirlo davvero.",
 
   'roborock-qrevo-s':
-    "Prende quasi tutto quello che serve del top di gamma e lascia indietro solo il riconoscimento ostacoli più raffinato. Panni rotanti che si alzano di un centimetro sui tappeti, stazione che li lava ad acqua calda, spazzola antigroviglio efficace sui capelli lunghi. Se puoi restare sotto i 400 euro la differenza reale con la fascia sotto è più sottile di quanto suggerisca il prezzo.",
+    "Prende quasi tutto quello che serve del top di gamma e lascia indietro solo il riconoscimento ostacoli più raffinato. Panni rotanti che si alzano di un centimetro sui tappeti, stazione che li lava ad acqua calda, spazzola antigroviglio efficace sui capelli lunghi. La differenza reale con la fascia sotto è più sottile di quanto suggerisca il prezzo.",
 
   /* --- SEDIE ERGONOMICHE --- */
   'sihoo-m18':
@@ -131,7 +131,7 @@ window.SUMMARIES = {
     "Fa quello che fa la Dual (doppia lente, campo visivo largo) ma senza il 4G, quindi a parità di qualità costa decisamente meno. Il tracking automatico c'è: segue le persone che si muovono nell'inquadratura e tiene il soggetto sempre al centro. Si alimenta a pannello solare opzionale, quindi la monti e la dimentichi. Buon rapporto qualità-prezzo se il Wi-Fi di casa arriva dove la installi; se hai dubbi sulla copertura wireless valuta la Dual con SIM.",
 
   'imou-cell-3c':
-    "La telecamera senza compromessi sulla portabilità: niente cavi, niente presa, niente nulla. Ricarichi la batteria tipo smartphone ogni due-quattro mesi (dipende da quante volte si attiva) e la metti dove ti serve. Prezzo entry-level sotto i 40 euro, 5MP di risoluzione: basta per usi casalinghi come dissuasore o per guardare chi suona il campanello. Il limite è ovvio: niente registrazione continua 24/7 o la batteria dura una settimana. Due o tre di queste in giro per casa costano come una sola top di gamma e coprono molto di più.",
+    "La telecamera senza compromessi sulla portabilità: niente cavi, niente presa, niente nulla. Ricarichi la batteria tipo smartphone ogni due-quattro mesi (dipende da quante volte si attiva) e la metti dove ti serve. Risoluzione 5MP in fascia entry: basta per usi casalinghi come dissuasore o per guardare chi suona il campanello. Il limite è ovvio: niente registrazione continua 24/7 o la batteria dura una settimana. Due o tre di queste in giro per casa costano come una sola top di gamma e coprono molto di più.",
 
   'imou-cruiser-se-kit':
     "Due telecamere in una confezione: 50 euro l'una, il modo più economico in casa Imou per coprire due punti diversi della casa. La Cruiser SE+ è una telecamera fissa esterna cablata, con visione notturna a colori grazie al faretto incorporato. Richiede corrente a filo per ciascuna delle due postazioni, quindi assicurati di avere una presa a portata. Rispetto alla Cruiser Dual (doppia lente) qui c'è una lente sola per telecamera, quindi angolo di visione minore: funziona meglio per sorvegliare un punto specifico piuttosto che un'area ampia.",
@@ -352,7 +352,7 @@ Object.assign(window.SUMMARIES, {
   'tlgreen-scaldaletto-matrimoniale-100w':
     'Scaldaletto matrimoniale TLGREEN lavabile in lavatrice a meno di 50 €: copre entrambi i lati, con spegnimento automatico e 6 temperature (4,3 stelle, oltre 1.400 recensioni). Comando unico, non a doppia zona; marchio meno noto.',
   'redkey-scaldaletto-matrimoniale-7-temp':
-    'Scaldaletto matrimoniale REDKEY con 7 livelli di temperatura (la regolazione più fine tra gli economici), spegnimento automatico e lavabile. 4,2 stelle su quasi 1.200 recensioni a meno di 50 €. Comando singolo, marchio di import.',
+    'Scaldaletto matrimoniale REDKEY con 7 livelli di temperatura (la regolazione più fine tra gli economici), spegnimento automatico e lavabile. 4,2 stelle su quasi 1.200 recensioni. Comando singolo, marchio di import.',
   'cecotec-thermalunder-doppio':
     'Scaldaletto matrimoniale Cecotec con spegnimento automatico e 6 livelli: marchio strutturato con assistenza, raro sotto i 50 €. Ottima valutazione (4,4 stelle) ma recensioni ancora poche. Comando unico, non a doppia zona.',
   'imetec-caldoplaid-velvet-square':

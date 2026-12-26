@@ -428,7 +428,7 @@ window.PRODUCTS = [
     id: 'imou-cell-3c', v: 'sicurezza-casa-smart', brand: 'Imou', name: 'Cell 3C',
     img: '/assets/imou/cell-3c.jpg',
     price: 39.99, quality: 7.5, checked: '2026-10-11',
-    tagline: 'Wireless al 100%, meno di 40 euro',
+    tagline: 'Wireless al 100%: niente cavi, niente presa, niente foro nel muro',
     attrs: { tipo: 'camera_universale', posizione: 'universale', quattroG: false, batteria: true, solare: false, lenti: 1, mp: '5', zoom: 'no', notte: 'colore', storage: 'cloud+local', width: 7 },
     pros: ["Davvero senza cavi: funziona solo a batteria, la ricarichi quando serve", 'Piccola e leggera, si piazza praticamente ovunque', 'Prezzo entry level: ne compri due senza spendere 100 euro'],
     cons: ['Batteria va ricaricata ogni 2-4 mesi a seconda di quanto viene attivata', 'Niente pannello solare in questo modello'],
@@ -1343,7 +1343,7 @@ window.PRODUCTS.push(
     price: 48.44, quality: 7.4, checked: '2026-11-26',
     tagline: 'Matrimoniale con 7 livelli e spegnimento automatico',
     attrs: { tipo: 'scaldaletto', formato: 'matrimoniale', dim: '170x150', zones: 1, levels: 7, autoStop: true, overheat: null, washable: true, power: null, material: 'flanella' },
-    pros: ['7 livelli di temperatura: la regolazione più fine tra i matrimoniali economici della selezione', 'Spegnimento automatico e lavabile: le comodità che cerchi nell\'uso quotidiano', '4,2 stelle su quasi 1.200 recensioni a meno di 50 €'],
+    pros: ['7 livelli di temperatura: la regolazione più fine tra i matrimoniali economici della selezione', 'Spegnimento automatico e lavabile: le comodità che cerchi nell\'uso quotidiano', '4,2 stelle su quasi 1.200 recensioni'],
     cons: ['Comando singolo, non due zone', 'Marchio di import, finitura più semplice dei modelli di marca'],
     buyIf: 'Vuoi un matrimoniale economico con tanta scelta di temperatura, lavabile e con autospegnimento.',
     avoidIf: 'Cercate due zone separate o un marchio consolidato.'

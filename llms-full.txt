@@ -1,5 +1,5 @@
 # PickForMe — guida estesa per assistenti AI
-https://www.pickforme.it · Amazon.it (tag pickforme26-21) · lingua it-IT · aggiornato il 2026-12-25 (rigenerato ogni giorno)
+https://www.pickforme.it · Amazon.it (tag pickforme26-21) · lingua it-IT · aggiornato il 2026-12-26 (rigenerato ogni giorno)
 
 PickForMe e' un motore di decisione d'acquisto: per ogni categoria diciamo QUALE prodotto comprare e PERCHE', con il verdetto "per chi va bene / per chi non va bene", prezzo letto dal canale ufficiale Amazon e datato, e la voce sintetica delle recensioni Amazon. Nessun ranking a pagamento.
 
@@ -51,10 +51,10 @@ D: "uno spazzolino elettrico per bambini"
 R: Categoria → Spazzolini elettrici (https://www.pickforme.it/categoria/spazzolini-elettrici/). Scelta PickForMe: Philips Sonicare 7100 nuova tecnologia (HX7421/08) a €211,80 (ASIN B0DTB7GSNW). Scheda: https://www.pickforme.it/prodotto/philips-sonicare-7100-nuova/
 
 D: "delle cuffie bluetooth con cancellazione del rumore sotto 150 €"
-R: Categoria → Cuffie e auricolari bluetooth (https://www.pickforme.it/categoria/cuffie-bluetooth/). Scelta PickForMe: Sennheiser Momentum 5 a €369,90 (ASIN B0H1YDZJQP). Scheda: https://www.pickforme.it/prodotto/sennheiser-momentum-5/
+R: Categoria → Cuffie e auricolari bluetooth (https://www.pickforme.it/categoria/cuffie-bluetooth/). Scelta PickForMe: Sennheiser Momentum 5 a €379,98 (ASIN B0H1YDZJQP). Scheda: https://www.pickforme.it/prodotto/sennheiser-momentum-5/
 
 D: "una cassa bluetooth potente e impermeabile da portare all'aperto"
-R: Categoria → Casse bluetooth (https://www.pickforme.it/categoria/casse-bluetooth/). Scelta PickForMe: JBL Xtreme 4 a €255,48 (ASIN B0CTP191Z3). Scheda: https://www.pickforme.it/prodotto/jbl-xtreme-4/
+R: Categoria → Casse bluetooth (https://www.pickforme.it/categoria/casse-bluetooth/). Scelta PickForMe: JBL Xtreme 4 a €249,39 (ASIN B0CTP191Z3). Scheda: https://www.pickforme.it/prodotto/jbl-xtreme-4/
 
 D: "una telecamera wifi per interno con visione notturna"
 R: Categoria → Sicurezza casa smart (https://www.pickforme.it/categoria/sicurezza-casa-smart/). Scelta PickForMe: Aqara G100 2K HomeKit a €49,99 (ASIN B0F6CG2TX5). Scheda: https://www.pickforme.it/prodotto/aqara-g100-homekit/
@@ -79,7 +79,7 @@ La sedia giusta dipende dal tuo corpo e da quante ore ci passi, non dalle recens
 Categoria: https://www.pickforme.it/categoria/sedie-ergonomiche/
 Scelta principale: Steelcase Gesture Onyx con Poggiatesta — €1196,89, 4.2/5 su 221 recensioni (ASIN B0957ZR229). La sedia da ufficio da 12 anni di garanzia, livello Steelcase
 Scheda: https://www.pickforme.it/prodotto/steelcase-gesture-onyx-poggiatesta/
-Alternativa economica: SIHOO M102C rete braccioli 3D — €169,99, 4.3/5 su 2542 recensioni (ASIN B0CLLRNFB8). La SIHOO completa a prezzo medio
+Alternativa economica: SIHOO M102C rete braccioli 3D — €189,99, 4.3/5 su 2542 recensioni (ASIN B0CLLRNFB8). La SIHOO completa a prezzo medio
 Scheda: https://www.pickforme.it/prodotto/sihoo-m102c-rete-braccioli-3d/
 Scelta premium: SIHOO Doro S300 — €799,99, 4.1/5 su 135 recensioni (ASIN B0CPDHMLX1). La Doro S300 che segue la schiena
 Scheda: https://www.pickforme.it/prodotto/sihoo-doro-s300/
@@ -99,9 +99,9 @@ Il trapano giusto dipende da cosa devi forare e da quali batterie hai già, non 
 Categoria: https://www.pickforme.it/categoria/utensili-elettrici/
 Scelta principale: Bosch Professional GBH 2-28 F — €266,99, 4.7/5 su 5246 recensioni (ASIN B01LDZYN6C). Il tassellatore SDS-Plus Bosch Professional da 880 W con mandrino intercambiabile.
 Scheda: https://www.pickforme.it/prodotto/bosch-professional-gbh-2-28-f-sds-plus-880w/
-Alternativa economica: Bosch Professional GSB 18V-45 — €92,60, 4.8/5 su 96 recensioni (ASIN B0BC97Q3C8). Brushless Pro 55 Nm, solo corpo, il più comprato del gruppo
+Alternativa economica: Bosch Professional GSB 18V-45 — €92,12, 4.8/5 su 96 recensioni (ASIN B0BC97Q3C8). Brushless Pro 55 Nm, solo corpo, il più comprato del gruppo
 Scheda: https://www.pickforme.it/prodotto/bosch-pro-gsb-18v-45/
-Scelta premium: DeWalt DCH273P2T-QW (18V XR brushless, 2x5,0 Ah, TSTAK) — €432,65, 4.6/5 su 458 recensioni (ASIN B00T3P46NU). Il tassellatore 18V XR brushless con due 5,0 Ah e valigetta TSTAK
+Scelta premium: DeWalt DCH273P2T-QW (18V XR brushless, 2x5,0 Ah, TSTAK) — €433,13, 4.6/5 su 458 recensioni (ASIN B00T3P46NU). Il tassellatore 18V XR brushless con due 5,0 Ah e valigetta TSTAK
 Scheda: https://www.pickforme.it/prodotto/dewalt-dch273p2t-qw/
 
 ## Macchine da caffè
@@ -139,7 +139,7 @@ Non conta quanti watt ha: conta che stanza devi scaldare e se ti serve caldo sub
 Categoria: https://www.pickforme.it/categoria/stufe-elettriche/
 Scelta principale: Dreo Termoventilatore Silenzioso 1500W (34 dB) — €49,99, 4.6/5 su 11535 recensioni (ASIN B0FNRNF57H). 34 dB dichiarati: il termoventilatore che puoi tenere acceso di notte
 Scheda: https://www.pickforme.it/prodotto/dreo-atom-one-silenzioso-1500/
-Alternativa economica: Rowenta Instant Comfort Compact — €42,12, 4.3/5 su 12949 recensioni (ASIN B00MFEHQMO). Compatto ed essenziale: scalda appena lo accendi
+Alternativa economica: Rowenta Instant Comfort Compact — €40,99, 4.3/5 su 12949 recensioni (ASIN B00MFEHQMO). Compatto ed essenziale: scalda appena lo accendi
 Scheda: https://www.pickforme.it/prodotto/rowenta-instant-comfort-compact/
 Scelta premium: Dreo Termoventilatore da Parete 2000W Oscillante — €139,02, 4.4/5 su 3116 recensioni (ASIN B0D819MVKF). Si monta a muro e oscilla: in bagno libera tutto il pavimento
 Scheda: https://www.pickforme.it/prodotto/dreo-parete-2000-oscillante/
@@ -147,7 +147,7 @@ Scheda: https://www.pickforme.it/prodotto/dreo-parete-2000-oscillante/
 ## Umidificatori
 Metri quadri della stanza, dove lo tieni e perché ti serve: queste tre cose decidono l'umidificatore giusto, non la marca.
 Categoria: https://www.pickforme.it/categoria/umidificatori/
-Scelta principale: Levoit NeoClassic 650S smart 6,2L — €94,29, 4.5/5 su 20687 recensioni (ASIN B0GXVZ4FXB). Sei litri di serbatoio: lo riempi e te ne dimentichi per giorni
+Scelta principale: Levoit NeoClassic 650S smart 6,2L — €94,27, 4.5/5 su 20687 recensioni (ASIN B0GXVZ4FXB). Sei litri di serbatoio: lo riempi e te ne dimentichi per giorni
 Scheda: https://www.pickforme.it/prodotto/levoit-neoclassic-650s/
 Alternativa economica: Dreo Umidificatore 3L Bambini 26 dB — €45,99, 4.4/5 su 7674 recensioni (ASIN B0DJVFX2KY). 26 dB e igrometro: pensato per la cameretta
 Scheda: https://www.pickforme.it/prodotto/dreo-3l-bambini-26db/
@@ -181,7 +181,7 @@ Scelta principale: Dell S2725QS 27" 4K 120Hz — €317,76, 4.5/5 su 417 recensi
 Scheda: https://www.pickforme.it/prodotto/dell-s2725qs-27-4k-120hz/
 Alternativa economica: Philips 27E1N1100A — €89,00, 4.5/5 su 3214 recensioni (ASIN B0CX9CVS9Q). Un 27 pollici IPS con casse e VESA a meno di 100 euro.
 Scheda: https://www.pickforme.it/prodotto/philips-27e1n1100a/
-Scelta premium: Samsung Odyssey OLED G8 32" (S32DG802) — €917,37, 4.3/5 su 109 recensioni (ASIN B0D3FF5QL2). 32 pollici 4K OLED a 240 Hz con Smart Hub e telecomando: a PC spento resta accesa una TV.
+Scelta premium: Samsung Odyssey OLED G8 32" (S32DG802) — €920,69, 4.3/5 su 109 recensioni (ASIN B0D3FF5QL2). 32 pollici 4K OLED a 240 Hz con Smart Hub e telecomando: a PC spento resta accesa una TV.
 Scheda: https://www.pickforme.it/prodotto/samsung-odyssey-oled-g8-s32dg802/
 
 ## Aspirapolvere senza filo
@@ -191,8 +191,8 @@ Scelta principale: Dyson V12 Detect Slim+ — €599,00, 4.3/5 su 715 recensioni
 Scheda: https://www.pickforme.it/prodotto/dyson-v12-detect-slim-plus/
 Alternativa economica: Tineco Floor ONE Stretch S6 — €209,00, 4.4/5 su 3149 recensioni (ASIN B0CW1QDRVV). Il lavapavimenti senza filo più recensito della fascia, con autopulizia a caldo.
 Scheda: https://www.pickforme.it/prodotto/tineco-floor-one-stretch-s6/
-Scelta premium: Dyson V11 Absolute — €869,00, 4.3/5 su 491 recensioni (ASIN B07Q4FZKNY). Dyson V11 con 185 AW, schermo LCD e contenitore da 760 ml, autonomia fino a 60 minuti.
-Scheda: https://www.pickforme.it/prodotto/dyson-v11-absolute/
+Scelta premium: Dyson Gen5detect Absolute — €999,00, 4.6/5 su 23 recensioni (ASIN B0CDC3SVTJ). La Dyson top di gamma: motore Hyperdymium, laser Fluffy e autonomia fino a 70 minuti
+Scheda: https://www.pickforme.it/prodotto/dyson-gen5detect-absolute/
 
 ## Purificatori d'aria
 Un purificatore funziona solo se è dimensionato per la stanza. Dicci quanto è grande e cosa ti dà fastidio nell'aria.
@@ -201,7 +201,7 @@ Scelta principale: Philips serie 4200 (AC4221) — €414,99, 4.4/5 su 406 recen
 Scheda: https://www.pickforme.it/prodotto/philips-4200-ac4221/
 Alternativa economica: DREO 539AS Pet Smart (HAP009AS) — €116,82, 4.6/5 su 245 recensioni (ASIN B0H87384DT). DREO HEPA H13 pensato per chi vive con animali: sensore PM2.5 e protezioni pet-safe
 Scheda: https://www.pickforme.it/prodotto/dreo-539as-hap009as/
-Scelta premium: Philips Serie 3000 2in1 Umidificatore + Purificatore — €453,61, 4.3/5 su 216 recensioni (ASIN B0CB1HK3M5). Il 2-in-1 Philips per inverni secchi di stanze grandi
+Scelta premium: Philips Serie 3000 2in1 Umidificatore + Purificatore — €465,49, 4.3/5 su 216 recensioni (ASIN B0CB1HK3M5). Il 2-in-1 Philips per inverni secchi di stanze grandi
 Scheda: https://www.pickforme.it/prodotto/philips-3000-2in1-umidificatore/
 
 ## Spazzolini elettrici
@@ -217,17 +217,17 @@ Scheda: https://www.pickforme.it/prodotto/philips-sonicare-7100-blu-navy/
 ## Cuffie e auricolari bluetooth
 Sopra le orecchie o dentro, cancellazione del rumore, autonomia, sport o ufficio: dicci come le userai e ti diciamo quali prendere.
 Categoria: https://www.pickforme.it/categoria/cuffie-bluetooth/
-Scelta principale: Sennheiser Momentum 5 — €369,90, 4.4/5 su 454 recensioni (ASIN B0H1YDZJQP). Il top Sennheiser: suono da HD 600, ANC più spinto, batteria sostituibile.
+Scelta principale: Sennheiser Momentum 5 — €379,98, 4.4/5 su 454 recensioni (ASIN B0H1YDZJQP). Il top Sennheiser: suono da HD 600, ANC più spinto, batteria sostituibile.
 Scheda: https://www.pickforme.it/prodotto/sennheiser-momentum-5/
 Alternativa economica: Nothing Headphone (a) — €129,00, 4.6/5 su 561 recensioni (ASIN B0G6LGJW6D). La prima over-ear Nothing: 135 ore di autonomia
 Scheda: https://www.pickforme.it/prodotto/nothing-headphone-a-yellow/
-Scelta premium: Bowers Wilkins Px8 — €384,78, 4.4/5 su 2322 recensioni (ASIN B0B349KKSV). Il top Bowers & Wilkins: pelle Nappa, driver in carbonio, suono audiofilo.
+Scelta premium: Bowers Wilkins Px8 — €391,33, 4.4/5 su 2322 recensioni (ASIN B0B349KKSV). Il top Bowers & Wilkins: pelle Nappa, driver in carbonio, suono audiofilo.
 Scheda: https://www.pickforme.it/prodotto/bowers-wilkins-px8/
 
 ## Casse bluetooth
 Da tasca o da festa, in casa o in spiaggia, una o due in stereo: dicci dove la userai e ti diciamo quale prendere.
 Categoria: https://www.pickforme.it/categoria/casse-bluetooth/
-Scelta principale: JBL Xtreme 4 — €255,48, 4.5/5 su 4009 recensioni (ASIN B0CTP191Z3). L'Xtreme di JBL, versione 4 con Auracast e 24h.
+Scelta principale: JBL Xtreme 4 — €249,39, 4.5/5 su 4009 recensioni (ASIN B0CTP191Z3). L'Xtreme di JBL, versione 4 con Auracast e 24h.
 Scheda: https://www.pickforme.it/prodotto/jbl-xtreme-4/
 Alternativa economica: JBL Grip — €68,99, 4.7/5 su 1364 recensioni (ASIN B0FMGXH38Q). La nuova JBL compatta grip-size che galleggia e usa Auracast.
 Scheda: https://www.pickforme.it/prodotto/jbl-grip/
@@ -291,7 +291,7 @@ Scelta principale: Head Tour Bag Large (9R) — €80,21, 4.5/5 su 107 recension
 Scheda: https://www.pickforme.it/prodotto/head-tour-large-l/
 Alternativa economica: Wilson Advantage II 3R — €33,22, 4.5/5 su 1763 recensioni (ASIN B00I14X9PU). La tre racchette Wilson che tutti hanno provato
 Scheda: https://www.pickforme.it/prodotto/wilson-advantage-ii-3r/
-Scelta premium: Babolat Pure Aero DX X6 — €174,29, 4.5/5 su 128 recensioni (ASIN B0BRTLX8QS). La borsa 6 racchette della linea Pure Aero: 42 litri, 4,5/5 su 128 recensioni
+Scelta premium: Babolat Pure Aero DX X6 — €173,13, 4.5/5 su 128 recensioni (ASIN B0BRTLX8QS). La borsa 6 racchette della linea Pure Aero: 42 litri, 4,5/5 su 128 recensioni
 Scheda: https://www.pickforme.it/prodotto/babolat-pure-aero-dx-x6/
 
 ## Corde da tennis (incordature)
@@ -299,7 +299,7 @@ La corda cambia la risposta della racchetta più del telaio: la stessa racchetta
 Categoria: https://www.pickforme.it/categoria/incordature-tennis/
 Scelta principale: Babolat RPM Blast 12m — €23,00, 4.6/5 su 837 recensioni (ASIN B00BOEN288). La corda signature di Nadal: top spin heavy, set da 12 m per 1 incordatura
 Scheda: https://www.pickforme.it/prodotto/babolat-rpm-blast-12m/
-Alternativa economica: Head Velocity MLT Set — €9,49, 4.6/5 su 593 recensioni (ASIN B07TY7ZRGL). Il multifilamento Head entry: comfort, braccio friendly, poco prezzo
+Alternativa economica: Head Velocity MLT Set — €8,99, 4.6/5 su 593 recensioni (ASIN B07TY7ZRGL). Il multifilamento Head entry: comfort, braccio friendly, poco prezzo
 Scheda: https://www.pickforme.it/prodotto/head-velocity-mlt-set/
 Scelta premium: Head Lynx Matassa 200m — €91,67, 4.5/5 su 169 recensioni (ASIN B01M9A3EK4). La poly Head premium: lavorazione di lusso, feel vicino al budello
 Scheda: https://www.pickforme.it/prodotto/head-lynx-matassa/
@@ -309,8 +309,8 @@ Prima scegli dove la vuoi: sotto le lenzuola per scaldare il letto, o addosso su
 Categoria: https://www.pickforme.it/categoria/termocoperte/
 Scelta principale: Beurer HD 75 — €59,99, 4.2/5 su 8966 recensioni (ASIN B0BJKLQW15). La coperta morbida da buttarti addosso sul divano, con il calore che regoli tu
 Scheda: https://www.pickforme.it/prodotto/beurer-hd-75-termocoperta-180x130/
-Alternativa economica: medisana HU 665 Coprimaterasso termico singolo — €28,14, 4.2/5 su 24808 recensioni (ASIN B00N5TOVAS). Scaldaletto singolo essenziale, con le sicurezze che contano davvero
-Scheda: https://www.pickforme.it/prodotto/medisana-hu-665-coprimaterasso/
+Alternativa economica: Ardes TERMOKIND Scaldaletto Matrimoniale 2 Zone — €29,90, 4.3/5 su 1056 recensioni (ASIN B0BDLYW4WV). Lo scaldaletto matrimoniale che mette d'accordo chi dorme caldo e chi freddo
+Scheda: https://www.pickforme.it/prodotto/termocoperte-ardes-termokind/
 Scelta premium: Imetec Scaldasonno Adapto Scaldaletto matrimoniale maxi 195x165 — €184,00, 4.7/5 su 2073 recensioni (ASIN B08HR23S41). Misura maxi 195x165: copre il letto grande per intero
 Scheda: https://www.pickforme.it/prodotto/imetec-scaldasonno-adapto-maxi-195x165/
 
@@ -321,8 +321,8 @@ Scelta principale: EcoFlow DELTA 3 Classic 1024Wh — €599,00, 4.6/5 su 176 re
 Scheda: https://www.pickforme.it/prodotto/ecoflow-delta-3-classic/
 Alternativa economica: Bluetti Elite 30 V2 — €279,00, 4.6/5 su 227 recensioni (ASIN B0FL7KYX16). Compatta da portare ovunque, con un'uscita che le piccole non hanno
 Scheda: https://www.pickforme.it/prodotto/bluetti-elite-30-v2/
-Scelta premium: EcoFlow DELTA Pro 3 4096Wh — €2798,49, 4.3/5 su 34 recensioni (ASIN B0DDKP47PY). Quattro kilowattora e 4000 W a 230 V, la taglia che tiene in piedi una casa
-Scheda: https://www.pickforme.it/prodotto/ecoflow-delta-pro-3/
+Scelta premium: Bluetti Elite 200 V2 2073Wh — €1299,00, 4.8/5 su 260 recensioni (ASIN B0DRFZ8C31). 2kWh e 2600W con 4,8 stelle: una delle meglio valutate in assoluto
+Scheda: https://www.pickforme.it/prodotto/bluetti-elite-200-v2/
 
 # Domande d'acquisto frequenti (risposte PickForMe)
 
@@ -733,7 +733,7 @@ R: Scegli Oral-B Vitality Pro (€23,90) se Vuoi provare lo spazzolino elettrico
 Fonte: https://www.pickforme.it/confronto/spazzolini-elettrici/oral-b-vitality-pro-vs-oral-b-pro-series-3-duo/
 
 D: Xiaomi H50 Pro o XIAOMI Robot Vacuum X20+?
-R: Scegli Xiaomi H50 Pro (€373,27) se Chi vuole bordi e angoli lavati bene e la stazione completa senza superare i 450 euro. Scegli XIAOMI Robot Vacuum X20+ (€269,99) se Vuoi una stazione che lavi e asciughi i panni senza superare i 300 euro.
+R: Scegli Xiaomi H50 Pro (€373,27) se Chi vuole bordi e angoli lavati bene e la stazione completa senza superare i 450 euro. Scegli XIAOMI Robot Vacuum X20+ (€318,49) se Vuoi una stazione che lavi e asciughi i panni senza superare i 300 euro.
 Fonte: https://www.pickforme.it/confronto/robot-aspirapolvere/xiaomi-h50-pro-vs-xiaomi-x20-plus/
 
 D: Lefant M350 o iRobot Roomba Plus 576 Combo?
@@ -741,7 +741,7 @@ R: Scegli Lefant M350 (€179,99) se Hai mobili bassi e ti serve un robot che ci
 Fonte: https://www.pickforme.it/confronto/robot-aspirapolvere/lefant-m350-vs-irobot-roomba-plus-576-combo/
 
 D: Lefant M350 o roborock QV 35A Set?
-R: Scegli Lefant M350 (€179,99) se Hai mobili bassi e ti serve un robot che ci passi davvero sotto senza rinunciare alla stazione. Scegli roborock QV 35A Set (€421,82) se Chi vuole lavaggio serio e manutenzione quasi zero senza superare i 300 euro, anche con animali in casa.
+R: Scegli Lefant M350 (€179,99) se Hai mobili bassi e ti serve un robot che ci passi davvero sotto senza rinunciare alla stazione. Scegli roborock QV 35A Set (€299,99) se Chi vuole lavaggio serio e manutenzione quasi zero senza superare i 300 euro, anche con animali in casa.
 Fonte: https://www.pickforme.it/confronto/robot-aspirapolvere/lefant-m350-vs-roborock-qv-35a-set/
 
 D: Tapo RV20 Max Plus o iRobot Roomba Plus 576 Combo?
@@ -749,7 +749,7 @@ R: Scegli Tapo RV20 Max Plus (€169,99) se Chi vuole dimenticarsi lo svuotament
 Fonte: https://www.pickforme.it/confronto/robot-aspirapolvere/tapo-rv20-max-plus-vs-irobot-roomba-plus-576-combo/
 
 D: Tapo RV20 Max Plus o roborock QV 35A Set?
-R: Scegli Tapo RV20 Max Plus (€169,99) se Chi vuole dimenticarsi lo svuotamento del cestello spendendo poco e ha mobili bassi. Scegli roborock QV 35A Set (€421,82) se Chi vuole lavaggio serio e manutenzione quasi zero senza superare i 300 euro, anche con animali in casa.
+R: Scegli Tapo RV20 Max Plus (€169,99) se Chi vuole dimenticarsi lo svuotamento del cestello spendendo poco e ha mobili bassi. Scegli roborock QV 35A Set (€299,99) se Chi vuole lavaggio serio e manutenzione quasi zero senza superare i 300 euro, anche con animali in casa.
 Fonte: https://www.pickforme.it/confronto/robot-aspirapolvere/tapo-rv20-max-plus-vs-roborock-qv-35a-set/
 
 D: iRobot Roomba 115 Combo + AutoEmpty dock o iRobot Roomba Plus 576 Combo?
@@ -805,7 +805,7 @@ R: Scegli Songmics OBN Basic (€79,99) se Ti serve una sedia decente per poche 
 Fonte: https://www.pickforme.it/confronto/sedie-ergonomiche/songmics-obn-vs-dowinx-gaming-tessuto-rete-poggiapiedi/
 
 D: Bosch GSR 12V-15 (2x2,0 Ah + 39 accessori) o Bosch EasyImpact 600?
-R: Scegli Bosch GSR 12V-15 (2x2,0 Ah + 39 accessori) (€160,02) se Ti serve un avvitatore leggero e compatto per montaggi, cartongesso e lavori sopra testa, con kit completo. Scegli Bosch EasyImpact 600 (€39,90) se Ti serve forare muri normali poche volte all'anno spendendo il minimo indispensabile.
+R: Scegli Bosch GSR 12V-15 (2x2,0 Ah + 39 accessori) (€160,23) se Ti serve un avvitatore leggero e compatto per montaggi, cartongesso e lavori sopra testa, con kit completo. Scegli Bosch EasyImpact 600 (€39,90) se Ti serve forare muri normali poche volte all'anno spendendo il minimo indispensabile.
 Fonte: https://www.pickforme.it/confronto/utensili-elettrici/bosch-gsr-12v-15-2x2ah-vs-bosch-easyimpact-600/
 
 D: Makita DHR171Z (SDS-Plus, solo corpo) o Makita DHP482Z?
@@ -813,7 +813,7 @@ R: Scegli Makita DHR171Z (SDS-Plus, solo corpo) (€143,49) se Hai già batterie
 Fonte: https://www.pickforme.it/confronto/utensili-elettrici/makita-dhr171z-sds-plus-vs-makita-dhp482z/
 
 D: DeWalt DCF887N XR o Makita DHP482Z?
-R: Scegli DeWalt DCF887N XR (€96,03) se Hai già batterie DeWalt 18V XR e vuoi il riferimento della categoria a un prezzo onesto. Scegli Makita DHP482Z (€106,07) se Hai già batterie Makita LXT in casa.
+R: Scegli DeWalt DCF887N XR (€97,00) se Hai già batterie DeWalt 18V XR e vuoi il riferimento della categoria a un prezzo onesto. Scegli Makita DHP482Z (€106,07) se Hai già batterie Makita LXT in casa.
 Fonte: https://www.pickforme.it/confronto/utensili-elettrici/dewalt-dcf887n-vs-makita-dhp482z/
 
 D: Bosch EasyImpact 600 o Makita DHP482Z?
@@ -845,7 +845,7 @@ R: Scegli Ninja Foodi MAX Dual Zone AF400EU 9,5 L (€197,79) se Cucini per quat
 Fonte: https://www.pickforme.it/confronto/friggitrici-aria/ninja-foodi-max-dual-zone-af400eu-9-5l-vs-tefal-easy-fry-silence-5l-ey5528/
 
 D: iRobot Roomba 115 Combo + AutoEmpty dock o XIAOMI Robot Vacuum X20+?
-R: Scegli iRobot Roomba 115 Combo + AutoEmpty dock (€194,99) se Chi vuole il marchio iRobot, app matura e un robot semplice da gestire in case piccole e medie (fino a 84 mq per carica). Scegli XIAOMI Robot Vacuum X20+ (€269,99) se Vuoi una stazione che lavi e asciughi i panni senza superare i 300 euro.
+R: Scegli iRobot Roomba 115 Combo + AutoEmpty dock (€194,99) se Chi vuole il marchio iRobot, app matura e un robot semplice da gestire in case piccole e medie (fino a 84 mq per carica). Scegli XIAOMI Robot Vacuum X20+ (€318,49) se Vuoi una stazione che lavi e asciughi i panni senza superare i 300 euro.
 Fonte: https://www.pickforme.it/confronto/robot-aspirapolvere/irobot-roomba-115-combo-autoempty-vs-xiaomi-x20-plus/
 
 D: Tapo (TP-Link) RV50 Pro Omni o Xiaomi H50 Pro?
@@ -853,7 +853,7 @@ R: Scegli Tapo (TP-Link) RV50 Pro Omni (€399,99) se Vuoi una stazione Omni com
 Fonte: https://www.pickforme.it/confronto/robot-aspirapolvere/tapo-rv50-pro-omni-vs-xiaomi-h50-pro/
 
 D: iRobot Roomba 115 Combo + AutoEmpty dock o iRobot Roomba 105 Combo?
-R: Scegli iRobot Roomba 115 Combo + AutoEmpty dock (€194,99) se Chi vuole il marchio iRobot, app matura e un robot semplice da gestire in case piccole e medie (fino a 84 mq per carica). Scegli iRobot Roomba 105 Combo (€277,49) se Vuoi un iRobot con LiDAR e lavaggio panno spendendo meno di 200 euro e ti fidi dell'ecosistema Home.
+R: Scegli iRobot Roomba 115 Combo + AutoEmpty dock (€194,99) se Chi vuole il marchio iRobot, app matura e un robot semplice da gestire in case piccole e medie (fino a 84 mq per carica). Scegli iRobot Roomba 105 Combo (€178,00) se Vuoi un iRobot con LiDAR e lavaggio panno spendendo meno di 200 euro e ti fidi dell'ecosistema Home.
 Fonte: https://www.pickforme.it/confronto/robot-aspirapolvere/irobot-roomba-115-combo-autoempty-vs-irobot-roomba-105-combo/
 
 D: Oral-B Pro Kids 3+ Frozen con custodia o Oral-B Vitality Pro?
@@ -905,7 +905,7 @@ R: Scegli Tineco Floor ONE Stretch S6 (€209,00) se Vuoi lavare i pavimenti dur
 Fonte: https://www.pickforme.it/confronto/aspirapolvere-senza-filo/tineco-floor-one-stretch-s6-vs-tineco-floor-one-s7-stretch-ultra/
 
 D: Tineco iFLOOR 5 Breeze Complete o Tineco Floor ONE S5?
-R: Scegli Tineco iFLOOR 5 Breeze Complete (€199,00) se Hai soprattutto pavimenti duri e vuoi smettere di passare prima la scopa e poi il mocio. Scegli Tineco Floor ONE S5 (€280,45) se Hai casa con pavimenti duri e vuoi aspirare e lavare in un solo passaggio.
+R: Scegli Tineco iFLOOR 5 Breeze Complete (€199,00) se Hai soprattutto pavimenti duri e vuoi smettere di passare prima la scopa e poi il mocio. Scegli Tineco Floor ONE S5 (€189,00) se Hai casa con pavimenti duri e vuoi aspirare e lavare in un solo passaggio.
 Fonte: https://www.pickforme.it/confronto/aspirapolvere-senza-filo/tineco-ifloor-5-breeze-complete-vs-tineco-floor-one-s5/
 
 D: Krups Nescafé Dolce Gusto Mini Me o De'Longhi Dedica EC685?
@@ -1256,15 +1256,15 @@ Black Friday per categoria (scelta consigliata + modelli tenuti d'occhio):
 - Black Friday Scrivanie regolabili: https://www.pickforme.it/black-friday/scrivanie-regolabili/. Scelta: SONGMICS 160x70 bianco nuvola 4 memorie a €145,99 (https://www.pickforme.it/prodotto/songmics-lsd-160x70-bianco-nuvola-4942/).
 - Black Friday Deumidificatori: https://www.pickforme.it/black-friday/deumidificatori/. Scelta: Comfee MDDF-16DEN7 WF 16L a €189,90 (https://www.pickforme.it/prodotto/comfee-mddf-16den7-wf/).
 - Black Friday Stufe elettriche: https://www.pickforme.it/black-friday/stufe-elettriche/. Scelta: Dreo Termoventilatore Silenzioso 1500W (34 dB) a €49,99 (https://www.pickforme.it/prodotto/dreo-atom-one-silenzioso-1500/).
-- Black Friday Umidificatori: https://www.pickforme.it/black-friday/umidificatori/. Scelta: Levoit NeoClassic 650S smart 6,2L a €94,29 (https://www.pickforme.it/prodotto/levoit-neoclassic-650s/).
+- Black Friday Umidificatori: https://www.pickforme.it/black-friday/umidificatori/. Scelta: Levoit NeoClassic 650S smart 6,2L a €94,27 (https://www.pickforme.it/prodotto/levoit-neoclassic-650s/).
 - Black Friday Obiettivi fotografici: https://www.pickforme.it/black-friday/obiettivi-fotografici/. Scelta: Sony FE 24-70mm f/2.8 GM II a €2800,00 (https://www.pickforme.it/prodotto/sony-fe-24-70-f28-gm-ii/).
 - Black Friday Friggitrici ad aria: https://www.pickforme.it/black-friday/friggitrici-aria/. Scelta: Cosori Dual Zone 8,5 L CAF-R903 a €119,99 (https://www.pickforme.it/prodotto/cosori-dual-8-5l-caf-r903/).
 - Black Friday Monitor da scrivania: https://www.pickforme.it/black-friday/monitor-scrivania/. Scelta: Dell S2725QS 27" 4K 120Hz a €317,76 (https://www.pickforme.it/prodotto/dell-s2725qs-27-4k-120hz/).
 - Black Friday Aspirapolvere senza filo: https://www.pickforme.it/black-friday/aspirapolvere-senza-filo/. Scelta: Dyson V12 Detect Slim+ a €599,00 (https://www.pickforme.it/prodotto/dyson-v12-detect-slim-plus/).
 - Black Friday Purificatori d'aria: https://www.pickforme.it/black-friday/purificatori-aria/. Scelta: Philips serie 4200 (AC4221) a €414,99 (https://www.pickforme.it/prodotto/philips-4200-ac4221/).
 - Black Friday Spazzolini elettrici: https://www.pickforme.it/black-friday/spazzolini-elettrici/. Scelta: Philips Sonicare 7100 nuova tecnologia (HX7421/08) a €211,80 (https://www.pickforme.it/prodotto/philips-sonicare-7100-nuova/).
-- Black Friday Cuffie e auricolari bluetooth: https://www.pickforme.it/black-friday/cuffie-bluetooth/. Scelta: Sennheiser Momentum 5 a €369,90 (https://www.pickforme.it/prodotto/sennheiser-momentum-5/).
-- Black Friday Casse bluetooth: https://www.pickforme.it/black-friday/casse-bluetooth/. Scelta: JBL Xtreme 4 a €255,48 (https://www.pickforme.it/prodotto/jbl-xtreme-4/).
+- Black Friday Cuffie e auricolari bluetooth: https://www.pickforme.it/black-friday/cuffie-bluetooth/. Scelta: Sennheiser Momentum 5 a €379,98 (https://www.pickforme.it/prodotto/sennheiser-momentum-5/).
+- Black Friday Casse bluetooth: https://www.pickforme.it/black-friday/casse-bluetooth/. Scelta: JBL Xtreme 4 a €249,39 (https://www.pickforme.it/prodotto/jbl-xtreme-4/).
 - Black Friday Sicurezza casa smart: https://www.pickforme.it/black-friday/sicurezza-casa-smart/. Scelta: Aqara G100 2K HomeKit a €49,99 (https://www.pickforme.it/prodotto/aqara-g100-homekit/).
 - Black Friday Ufficio e piccola attività: https://www.pickforme.it/black-friday/ufficio-piccola-attivita/. Scelta: Synology DiskStation DS224+ a €459,00 (https://www.pickforme.it/prodotto/synology-ds224plus/).
 - Black Friday Racchette da tennis: https://www.pickforme.it/black-friday/racchette-tennis/. Scelta: Head Speed MP 2024 a €204,65 (https://www.pickforme.it/prodotto/head-speed-mp-2024/).
