@@ -48,8 +48,8 @@ window.VERTICALS = [
   dept: 'Casa',
   season: { peak: [11, 12], warm: [1, 10], label: 'Picco su Black Friday e Natale', curve: 'regali' },
   commission: 0.03,
-  claim: 'Metratura, animali, tappeti, lavaggio, stazione: sei variabili decidono quale è giusto. Te le chiediamo in un minuto.',
-  why: 'È la categoria con la decisione più complessa del catalogo. Comprare quello sbagliato costa 300 euro e un anno di fastidio.',
+  claim: 'Metratura, animali, tappeti, lavaggio, stazione: cinque variabili decidono quale è giusto. Te le chiediamo in un minuto.',
+  why: 'È la decisione più complessa fra quelle che copriamo: comprare quello sbagliato costa 300 euro e un anno di fastidio.',
   facets: [
     { id: 'budget', question: 'Qual è il tuo budget massimo?', seoIntent: 'miglior robot aspirapolvere [fascia di prezzo]',
       options: [
@@ -144,7 +144,7 @@ window.VERTICALS = [
   season: { peak: [9, 1], warm: [10, 11], label: 'Picco a settembre col rientro e a gennaio', curve: 'rientro' },
   commission: 0.05,
   claim: 'La sedia giusta dipende dal tuo corpo e da quante ore ci passi, non dalle recensioni degli altri.',
-  why: 'La decisione dipende da altezza, peso, ore seduto e uso. Perfetta per un motore di raccomandazione.',
+  why: 'La sedia giusta dipende da quanto sei alto, quanto pesi, quante ore ci stai seduto e cosa ci fai. Le stesse caratteristiche che per una persona sono un pregio, per un\'altra sono soldi buttati.',
   facets: [
     { id: 'budget', question: 'Qual è il tuo budget massimo?', seoIntent: 'migliore sedia ergonomica [fascia di prezzo]',
       options: [
@@ -204,7 +204,7 @@ window.VERTICALS = [
   season: { peak: [1, 11], warm: [7], label: 'Picco a gennaio coi saldi e a novembre', curve: 'saldi' },
   commission: 0.05,
   claim: 'Peso, posizione in cui dormi e temperatura. Il resto è marketing.',
-  why: 'Ticket alto e la scelta peggiore da fare leggendo una classifica generica: dipende da chi ci dorme.',
+  why: 'Si spende parecchio e si tiene dieci anni, ed è la scelta che meno di tutte si può fare leggendo una classifica: dipende da quanto pesi, da come dormi e da chi c\'è dall\'altra parte del letto.',
   /* Fuori dal motore i materassini da culla (05/12/26). In catalogo ci sono
      una miniculla 50x90 e un lettino 60x120: prodotti veri e vendibili, ma non
      sostituti di un materasso da letto. Senza questo filtro la miniculla da
@@ -292,7 +292,7 @@ window.VERTICALS = [
   season: { peak: [3, 4, 5], warm: [11, 12, 9], label: 'Picco in primavera, secondo picco a Natale', curve: 'primavera' },
   commission: 0.05,
   claim: 'Il trapano giusto dipende da cosa devi forare e da quali batterie hai già, non da quanti Nm ha.',
-  why: 'La parola "trapano" copre tre attrezzi diversi (avvitatore, battente, tassellatore) e chi non fa il muratore non sa distinguerli. Prezzi da 30 a 400 euro per oggetti che sembrano uguali, sigle come Nm, Ah, SDS che il compratore non sa pesare, e la trappola del "solo corpo" senza batteria.',
+  why: 'La parola «trapano» copre tre attrezzi diversi, avvitatore, battente e tassellatore, che si somigliano ma fanno lavori diversi. I prezzi vanno da 30 a 400 euro per oggetti all\'apparenza uguali, le sigle come Nm, Ah e SDS non si confrontano a colpo d\'occhio, e c\'è la trappola del «solo corpo», che arriva senza batteria.',
   facets: [
     { id: 'budget', question: 'Qual è il tuo budget massimo?', seoIntent: 'miglior trapano avvitatore [fascia di prezzo]',
       options: [
@@ -339,7 +339,7 @@ window.VERTICALS = [
   season: { peak: [11, 12], warm: [1, 10], label: 'Fortemente regalo: novembre e dicembre', curve: 'regali' },
   commission: 0.03,
   claim: 'Quanto caffè bevete e quanto tempo volete dedicargli. Da lì scende tutto il resto.',
-  why: 'Domanda enorme, decisione confusa (capsule, grani, manuale) e un costo per tazza che nessuno calcola prima.',
+  why: 'Capsule, grani o manuale sono tre modi diversi di fare il caffè, con tre modi diversi di spendere. Il prezzo della macchina si vede subito, il costo per tazza quasi mai, e dopo due anni è quello che pesa.',
   facets: [
     { id: 'budget', question: 'Qual è il tuo budget massimo?', seoIntent: 'migliore macchina caffè [fascia di prezzo]',
       options: [
@@ -384,7 +384,7 @@ window.VERTICALS = [
   season: { peak: [9, 1], warm: [10, 11], label: 'Picco a settembre e gennaio, come le sedie', curve: 'rientro' },
   commission: 0.05,
   claim: 'Spazio, cosa ci metti sopra e quanto sei alto decidono la scrivania. Il motore viene dopo.',
-  why: 'SERP debole, complemento naturale delle sedie, decisione a più variabili (piano, portata, escursione).',
+  why: 'Una scrivania regolabile si decide su tre numeri che non stanno mai in evidenza: quanto è grande il piano, quanto peso regge il motore e fin dove sale e scende. Sbagliare l\'escursione vuol dire ritrovarsi, in piedi, a lavorare all\'altezza sbagliata.',
   facets: [
     { id: 'budget', question: 'Qual è il tuo budget massimo?', seoIntent: 'migliore scrivania regolabile [fascia di prezzo]',
       options: [
@@ -436,7 +436,7 @@ window.VERTICALS = [
   season: { peak: [10, 11, 12, 1, 2], warm: [3, 9], label: 'Picco da ottobre a febbraio', curve: 'inverno' },
   commission: 0.03,
   claim: 'Metri quadri, problema da risolvere e dove lo tieni acceso: tre cose decidono il deumidificatore giusto.',
-  why: 'Stagionale con picchi fortissimi, decisione tecnica (litri, rumore, scarico) che il compratore non sa valutare.',
+  why: 'Litri al giorno, rumore e tipo di scarico decidono se il deumidificatore risolve il problema o diventa un oggetto che sposti di stanza in stanza. Sono tre numeri che le schede dichiarano in modi diversi.',
   facets: [
     { id: 'budget', question: 'Qual è il tuo budget massimo?', seoIntent: 'miglior deumidificatore [fascia di prezzo]',
       options: [
@@ -478,7 +478,7 @@ window.VERTICALS = [
   season: { peak: [11, 12, 1, 2], warm: [10, 3], label: 'Picco da novembre a febbraio', curve: 'inverno' },
   commission: 0.03,
   claim: 'Non conta quanti watt ha: conta che stanza devi scaldare e se ti serve caldo subito o caldo costante. Sono queste due cose a decidere.',
-  why: 'Categoria stagionale con picchi fortissimi d\'inverno, scelta confusa (termoventilatore, alogena, convettore o olio fanno un caldo diverso) e un nodo di sicurezza vero quando si usa in bagno. Perfetta per un motore che filtra prima e ordina dopo.',
+  why: 'Termoventilatore, alogena, convettore e stufa a olio fanno un caldo diverso: una scalda subito e smette subito, un\'altra ci mette venti minuti e poi tiene. E in bagno la sicurezza non è un dettaglio, è il primo filtro.',
   facets: [
     { id: 'budget', question: 'Qual è il tuo budget massimo?', seoIntent: 'migliore stufa elettrica [fascia di prezzo]',
       options: [
@@ -521,7 +521,7 @@ window.VERTICALS = [
   season: { peak: [11, 12, 1, 2], warm: [10, 3], label: 'Picco da novembre a febbraio', curve: 'inverno' },
   commission: 0.03,
   claim: 'Metri quadri della stanza, dove lo tieni e perché ti serve: queste tre cose decidono l\'umidificatore giusto, non la marca.',
-  why: 'Stagionale con picchi d\'inverno, scelta tecnica confusa (ultrasuoni, vapore caldo o evaporativo fanno cose diverse) e un nodo sicurezza/igiene quando lo si usa in camera dei bambini. Perfetta per un motore che filtra prima e ordina dopo.',
+  why: 'Ultrasuoni, vapore caldo ed evaporativo fanno cose diverse, e la differenza si sente soprattutto d\'inverno con i termosifoni accesi. In camera dei bambini contano anche igiene e sicurezza, non solo i litri del serbatoio.',
   facets: [
     { id: 'budget', question: 'Qual è il tuo budget massimo?', seoIntent: 'miglior umidificatore [fascia di prezzo]',
       options: [
@@ -566,7 +566,7 @@ window.VERTICALS = [
   season: { peak: [11, 12], warm: [5, 6], label: 'Picco a novembre e prima dell\'estate', curve: 'regali' },
   commission: 0.03,
   claim: 'La prima cosa non è la marca dell\'obiettivo: è l\'attacco della tua fotocamera. Sbagliato quello, non si monta.',
-  why: 'Decisione tecnica e costosa: l\'attacco è un filtro assoluto, poi contano focale, luminosità e stabilizzazione. Perfetta per un motore che filtra prima e ordina dopo.',
+  why: 'L\'attacco è il primo filtro e non si aggira: un obiettivo che non monta sulla tua macchina è fuori, qualunque cosa costi. Poi contano focale, luminosità e stabilizzazione, ed è lì che si decide che foto riesci a portare a casa.',
   facets: [
     { id: 'attacco', question: 'Che attacco ha la tua fotocamera?', seoIntent: 'obiettivi per [attacco]',
       options: [
@@ -615,7 +615,7 @@ window.VERTICALS = [
   season: { peak: [11, 12], warm: [1, 10], label: 'Picco su Black Friday e Natale', curve: 'regali' },
   commission: 0.03,
   claim: 'Quanti siete a tavola e quanto spazio hai sul piano: sono queste due cose a decidere, non i watt.',
-  why: 'Modelli quasi identici a prezzi molto diversi, e la capacità dichiarata in litri non dice quante porzioni escono davvero. Decisione confusa, volumi altissimi.',
+  why: 'Modelli quasi identici a prezzi molto diversi, e i litri dichiarati non dicono quante porzioni escono davvero: lo stesso cestello da 5 litri fa le patate per due o per quattro a seconda di com\'è fatto dentro.',
   facets: [
     { id: 'budget', question: 'Qual è il tuo budget massimo?', seoIntent: 'miglior friggitrice ad aria [fascia di prezzo]',
       options: [
@@ -660,7 +660,7 @@ window.VERTICALS = [
   season: { peak: [11, 12], warm: [9, 1], label: 'Picco a novembre, secondo picco a settembre', curve: 'regali' },
   commission: 0.02,
   claim: 'Un monitor per lavorare e uno per giocare sono due prodotti diversi. Dicci cosa ci fai e quanto grande lo vuoi.',
-  why: 'Schede tecniche piene di sigle (Hz, ms, IPS, HDR, USB-C) che il compratore non sa pesare, e differenze di prezzo enormi a parità di pollici.',
+  why: 'Le schede sono piene di sigle, Hz, ms, IPS, HDR, USB-C, che contano moltissimo o niente a seconda di cosa ci fai. A parità di pollici il prezzo può triplicare, e il monitor giusto per giocare è spesso quello sbagliato per lavorare sulle foto.',
   facets: [
     { id: 'budget', question: 'Qual è il tuo budget massimo?', seoIntent: 'miglior monitor [fascia di prezzo]',
       options: [
@@ -723,7 +723,7 @@ p => p.attrs.resolution === '2560x1440' || p.attrs.resolution === '3440x1440' },
   season: { peak: [11], warm: [3, 4], label: 'Picco su Black Friday e pulizie di primavera', curve: 'regali' },
   commission: 0.03,
   claim: 'Quanta casa devi fare con una carica e quanto pesa in mano: sono queste due cose a decidere, non i numeri di potenza sulla scatola.',
-  why: 'Potenza dichiarata in unità diverse (Pa, AW, W) che non si possono confrontare, autonomie misurate alla potenza minima e prezzi che vanno da 80 a 700 euro per oggetti che sembrano uguali. Decisione confusa, domanda altissima.',
+  why: 'La potenza è dichiarata in unità diverse, Pa, AW e W, che non si possono mettere a confronto fra loro. Le autonomie sono misurate alla potenza minima, e si va da 80 a 700 euro per oggetti che da fuori sembrano uguali.',
   facets: [
     { id: 'budget', question: 'Qual è il tuo budget massimo?', seoIntent: 'miglior aspirapolvere senza filo [fascia di prezzo]',
       options: [
@@ -768,7 +768,7 @@ p => p.attrs.resolution === '2560x1440' || p.attrs.resolution === '3440x1440' },
   season: { peak: [10, 11, 12, 1, 2], warm: [3, 4, 9], label: 'Picco in autunno-inverno, ritorno coi pollini di primavera', curve: 'inverno' },
   commission: 0.03,
   claim: 'Un purificatore funziona solo se è dimensionato per la stanza. Dicci quanto è grande e cosa ti dà fastidio nell\'aria.',
-  why: 'Numeri che il compratore non sa leggere (CADR, classi H11-H14, metri quadri calcolati in modi diversi), filtri di ricambio che costano quanto l\'apparecchio in due anni e differenze di prezzo da 50 a 600 euro. Scelta difficile, errore frequente: comprarlo troppo piccolo.',
+  why: 'I numeri che contano, CADR, classe del filtro e metri quadri coperti, sono dichiarati con metodi diversi e spesso non sono confrontabili. I filtri di ricambio in due anni possono costare quanto l\'apparecchio, e l\'errore più comune resta prenderlo troppo piccolo per la stanza.',
   facets: [
     { id: 'budget', question: 'Qual è il tuo budget massimo?', seoIntent: 'miglior purificatore d\'aria [fascia di prezzo]',
       options: [
@@ -813,7 +813,7 @@ p => p.attrs.resolution === '2560x1440' || p.attrs.resolution === '3440x1440' },
   season: { peak: [11, 12], warm: [1, 10], label: 'Picco su Black Friday e Natale', curve: 'regali' },
   commission: 0.05,
   claim: 'Oscillante o sonico, sensore di pressione, autonomia per i viaggi: dicci come ti lavi i denti e ti diciamo quale prendere.',
-  why: 'Decine di modelli quasi identici della stessa marca che cambiano per modalità, sensori e testine incluse, prezzi da 25 a 300 euro e testine di ricambio che pesano sul costo negli anni. Chi compra non sa quali funzioni servono davvero.',
+  why: 'Decine di modelli quasi identici della stessa marca, che cambiano per modalità, sensori e testine incluse, da 25 a 300 euro. E negli anni le testine di ricambio pesano più della differenza di prezzo iniziale.',
   facets: [
     { id: 'budget', question: 'Qual è il tuo budget massimo?', seoIntent: 'miglior spazzolino elettrico [fascia di prezzo]',
       options: [
@@ -854,7 +854,7 @@ p => p.attrs.resolution === '2560x1440' || p.attrs.resolution === '3440x1440' },
   season: { peak: [11, 12], warm: [9, 1], label: 'Picco su Black Friday e Natale, secondo picco al rientro di settembre', curve: 'regali' },
   commission: 0.03,
   claim: 'Sopra le orecchie o dentro, cancellazione del rumore, autonomia, sport o ufficio: dicci come le userai e ti diciamo quali prendere.',
-  why: 'Centinaia di modelli da 20 a 450 euro, sigle come ANC, multipoint, IPX4 e LDAC che il cliente non sa pesare, e autonomie dichiarate in modi diversi da marca a marca. Scegliere senza sapere cosa conta porta a pagare funzioni inutili o a restare senza quella che serviva.',
+  why: 'Centinaia di modelli da 20 a 450 euro, e sigle come ANC, multipoint, IPX4 e LDAC che valgono molto o niente a seconda di come le usi. Le autonomie sono dichiarate in modi diversi da marca a marca, quindi non si confrontano come stanno scritte.',
   facets: [
     { id: 'budget', question: 'Qual è il tuo budget massimo?', seoIntent: 'migliori cuffie bluetooth [fascia di prezzo]',
       options: [
@@ -897,7 +897,7 @@ p => p.attrs.resolution === '2560x1440' || p.attrs.resolution === '3440x1440' },
   season: { peak: [11, 12], warm: [5, 8], label: 'Picco su Black Friday e Natale, secondo picco a inizio estate', curve: 'regali' },
   commission: 0.03,
   claim: 'Da tasca o da festa, in casa o in spiaggia, una o due in stereo: dicci dove la userai e ti diciamo quale prendere.',
-  why: 'Centinaia di casse da 20 a 400 euro, potenze dichiarate in modi diversi, sigle come IP67 che il cliente non sa pesare, e autonomie che cambiano molto col volume. Si finisce a pagare watt che non servono o a prendere una cassa che non regge l\'acqua.',
+  why: 'Centinaia di casse da 20 a 400 euro, potenze dichiarate con metodi diversi e sigle di resistenza all\'acqua, IP67 e simili, che cambiano tutto se la porti in spiaggia. L\'autonomia che leggi è quasi sempre misurata a volume basso.',
   facets: [
     { id: 'budget', question: 'Qual è il tuo budget massimo?', seoIntent: 'migliore cassa bluetooth [fascia di prezzo]',
       options: [
@@ -1046,7 +1046,7 @@ score: p => (p.attrs.quattroG === true ? -2 : 0)
   season: { peak: [1, 9], warm: [10, 11], label: 'Picco a gennaio col rinnovo beni strumentali e a settembre col rientro', curve: 'rientro' },
   commission: 0.06,
   claim: 'Attrezzatura per piccoli uffici e partite IVA: dura anni, è fiscalmente detraibile, non la cambi fra sei mesi. Qui ti diciamo cosa vale ogni euro.',
-  why: 'Un buyer di un ufficio piccolo compra una volta sola e deve farsi durare. Serve una guida che pensi in anni di garanzia e deducibilità, non in listini aggiornati.',
+  why: 'In un ufficio piccolo si compra una volta sola e si tiene per anni: contano quanto dura e che garanzia ha, non l\'offerta di oggi.',
   facets: [
     { id: 'cosa', question: 'Cosa stai cercando?', seoIntent: 'attrezzatura ufficio piccola attività [tipo]',
       options: [
@@ -1099,7 +1099,7 @@ score: p => (p.attrs.quattroG === true ? -2 : 0)
   season: { peak: [1, 5, 6], warm: [2, 3, 4, 7, 8], label: 'Picco a gennaio (Australian Open) e primavera (Roland Garros, stagione)', curve: 'stagione' },
   commission: 0.04,
   claim: 'Peso, bilanciamento, pattern corde, piano di gioco: 4 variabili decidono quale e\' giusta per te. Non quella che usa il tuo giocatore preferito.',
-  why: 'La scelta della racchetta e\' tra le decisioni più personali nello sport amatoriale: dipende dal tuo stile (piatto vs top spin), dalla forza del braccio, dal livello (principiante, intermedio, agonista). Perfetta per un motore di raccomandazione.',
+  why: 'La racchetta è la scelta più personale dello sport amatoriale: dipende dal tuo stile, piatto o top spin, dalla forza del braccio e dal livello a cui giochi. La stessa racchetta che fa volare un agonista fa male al gomito di un principiante.',
   /* Fuori dal motore le racchette junior (05/12/26). Il questionario e' tutto
      tarato su adulti (peso, swingweight, gomito del tennista, livello di gioco):
      una racchetta da bambino non e' un sostituto. Senza questo filtro la Wilson
@@ -1281,7 +1281,7 @@ score: p => (p.attrs.quattroG === true ? -2 : 0)
   season: { peak: [11, 12, 1, 2], warm: [10, 3], label: 'Picco da novembre a febbraio', curve: 'inverno' },
   commission: 0.03,
   claim: 'Prima scegli dove la vuoi: sotto le lenzuola per scaldare il letto, o addosso sul divano. Poi la misura. Watt e livelli vengono dopo.',
-  why: 'Categoria stagionale col picco a dicembre, scelta confusa (scaldaletto sotto le lenzuola o plaid da divano? singolo o matrimoniale? una o due zone?) e un nodo di sicurezza concreto quando la si lascia accesa di notte. Perfetta per un motore che filtra prima e ordina dopo.',
+  why: 'Scaldaletto sotto le lenzuola o plaid da divano? Singolo o matrimoniale? Una zona o due? Sono domande diverse, con prodotti diversi. E se la lasci accesa di notte, lo spegnimento automatico e le certificazioni contano più dei watt.',
   facets: [
     { id: 'budget', question: 'Qual è il tuo budget massimo?', seoIntent: 'migliore termocoperta [fascia di prezzo]',
       options: [
@@ -1327,7 +1327,7 @@ window.VERTICALS.push({
   season: { peak: [6, 7, 8, 12], warm: [1, 11], label: "Richiesta tutto l'anno, picchi d'estate e sotto Natale", curve: 'stabile' },
   commission: 0.03,
   claim: 'Prima due numeri: quanti Wh (quanto dura) e quanti Watt (cosa puoi accendere). Il resto — solare, UPS, peso — viene dopo.',
-  why: 'Categoria tecnica con scelta confusa (Wh contro Watt, LiFePO4 contro litio, quanto regge davvero un frigo o un phon), pubblico che ricerca a fondo prima di spendere e competizione di autorità debole in Italia. Perfetta per un motore che spiega la variabile che decide e filtra sui dati reali.',
+  why: 'Wh e Watt sono due cose diverse e si confondono di continuo: i primi dicono per quanto dura, i secondi cosa riesci ad attaccarci. Poi c\'è la chimica della batteria, LiFePO4 o litio, che decide quanti anni te la godi. La domanda vera però è sempre la stessa: regge il frigo? regge il phon?',
   facets: [
     { id: 'budget', question: 'Qual è il tuo budget massimo?', seoIntent: 'migliore power station [fascia di prezzo]',
       options: [

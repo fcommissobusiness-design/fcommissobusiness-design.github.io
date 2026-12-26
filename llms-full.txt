@@ -65,7 +65,7 @@ R: Categoria → Ufficio e piccola attività (https://www.pickforme.it/categoria
 # Scelte per categoria
 
 ## Robot aspirapolvere
-Metratura, animali, tappeti, lavaggio, stazione: sei variabili decidono quale è giusto. Te le chiediamo in un minuto.
+Metratura, animali, tappeti, lavaggio, stazione: cinque variabili decidono quale è giusto. Te le chiediamo in un minuto.
 Categoria: https://www.pickforme.it/categoria/robot-aspirapolvere/
 Scelta principale: Roborock Qrevo Edge 2 Flow — €899,99, 4.3/5 su 1554 recensioni (ASIN B0H1RVDSGP). 35.000 Pa e rullo autopulente, quasi il top di gamma senza arrivarci
 Scheda: https://www.pickforme.it/prodotto/roborock-qrevo-edge-2-flow/
