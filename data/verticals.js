@@ -1045,7 +1045,7 @@ score: p => (p.attrs.quattroG === true ? -2 : 0)
   dept: 'Ufficio',
   season: { peak: [1, 9], warm: [10, 11], label: 'Picco a gennaio col rinnovo beni strumentali e a settembre col rientro', curve: 'rientro' },
   commission: 0.06,
-  claim: 'Attrezzatura per piccoli uffici e partite IVA: dura anni, è fiscalmente detraibile, non la cambi fra sei mesi. Qui ti diciamo cosa vale ogni euro.',
+  claim: 'Attrezzatura per piccoli uffici e partite IVA: dura anni, è un costo dell\'attività, non la cambi fra sei mesi. Qui ti diciamo cosa vale ogni euro.',
   why: 'In un ufficio piccolo si compra una volta sola e si tiene per anni: contano quanto dura e che garanzia ha, non l\'offerta di oggi.',
   facets: [
     { id: 'cosa', question: 'Cosa stai cercando?', seoIntent: 'attrezzatura ufficio piccola attività [tipo]',
