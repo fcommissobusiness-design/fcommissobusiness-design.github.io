@@ -43,7 +43,7 @@ window.VERTICALS = [
 /* ============================ ROBOT ASPIRAPOLVERE ============================ */
 {
   id: 'robot-aspirapolvere', name: 'Robot aspirapolvere', short: 'Robot aspirapolvere', singular: 'robot aspirapolvere',
-  seasonWhy: 'Fra novembre e dicembre i robot aspirapolvere sono tra i regali più cercati e i marchi principali fanno i ribassi più forti dell\'anno. Se puoi aspettare il Black Friday, di solito conviene.',
+  seasonWhy: 'Fra novembre e dicembre i robot aspirapolvere sono tra i regali più cercati e i marchi principali fanno i ribassi più forti dell\'anno. Fuori da quel periodo i ribassi sono più piccoli: se ti serve adesso, conta il prezzo che vedi oggi sulla scheda.',
   keywords: 'robot aspirapolvere,robot,aspirapolvere,roomba,roborock,dreame,ecovacs,lavapavimenti,aspira,pulizia pavimenti,peli,pavimento',
   dept: 'Casa',
   season: { peak: [11, 12], warm: [1, 10], label: 'Picco su Black Friday e Natale', curve: 'regali' },
@@ -333,7 +333,7 @@ window.VERTICALS = [
 /* ============================ MACCHINE DA CAFFÈ ============================ */
 {
   id: 'macchine-caffe', name: 'Macchine da caffè', short: 'Macchine caffè', singular: 'macchina da caffè',
-  seasonWhy: 'Novembre e dicembre concentrano metà delle vendite dell\'anno: la macchina da caffè è uno dei regali più comuni e i marchi spingono forte con gli sconti. Se non hai fretta, aspetta il Black Friday.',
+  seasonWhy: 'Novembre e dicembre concentrano metà delle vendite dell\'anno: la macchina da caffè è uno dei regali più comuni e i marchi spingono forte con gli sconti. Fuori da quel periodo i ribassi sono più piccoli: se ti serve adesso, conta il prezzo che vedi oggi sulla scheda.',
   keywords: 'macchina da caffè,macchina caffè,caffè,espresso,capsule,cialde,nespresso,delonghi,cappuccino,automatica,macinacaffè,grani,lavazza',
   dept: 'Cucina',
   season: { peak: [11, 12], warm: [1, 10], label: 'Fortemente regalo: novembre e dicembre', curve: 'regali' },
@@ -807,7 +807,7 @@ p => p.attrs.resolution === '2560x1440' || p.attrs.resolution === '3440x1440' },
 /* ============================ SPAZZOLINI ELETTRICI (nuova, 16 set) ============================ */
 {
   id: 'spazzolini-elettrici', name: 'Spazzolini elettrici', short: 'Spazzolini', singular: 'spazzolino elettrico',
-  seasonWhy: 'Lo spazzolino elettrico è uno dei regali più comprati: novembre e dicembre concentrano ricerche e ribassi, con il Black Friday come momento migliore per comprarlo.',
+  seasonWhy: 'Lo spazzolino elettrico è uno dei regali più comprati: novembre e dicembre concentrano ricerche e ribassi. Fuori da quel periodo gli sconti sono più rari: se ti serve adesso, conta il prezzo che vedi oggi sulla scheda.',
   keywords: 'spazzolino elettrico,spazzolino sonico,spazzolino oscillante,oral-b,philips sonicare,io series,vitality,pro series,testine,sensore di pressione,gengive sensibili,igiene orale',
   dept: 'Cura della persona',
   season: { peak: [11, 12], warm: [1, 10], label: 'Picco su Black Friday e Natale', curve: 'regali' },
