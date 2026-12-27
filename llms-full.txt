@@ -15,7 +15,7 @@ D: "un robot aspirapolvere per i peli del cane sotto 400 €"
 R: Categoria → Robot aspirapolvere (https://www.pickforme.it/categoria/robot-aspirapolvere/). Scelta PickForMe: Roborock Qrevo Edge 2 Flow a €899,99 (ASIN B0H1RVDSGP). Scheda: https://www.pickforme.it/prodotto/roborock-qrevo-edge-2-flow/
 
 D: "una sedia per 8 ore al giorno sotto i 300 €"
-R: Categoria → Sedie ergonomiche (https://www.pickforme.it/categoria/sedie-ergonomiche/). Scelta PickForMe: Steelcase Gesture Onyx con Poggiatesta a €1196,91 (ASIN B0957ZR229). Scheda: https://www.pickforme.it/prodotto/steelcase-gesture-onyx-poggiatesta/
+R: Categoria → Sedie ergonomiche (https://www.pickforme.it/categoria/sedie-ergonomiche/). Scelta PickForMe: Steelcase Gesture Onyx con Poggiatesta a €1.196,91 (ASIN B0957ZR229). Scheda: https://www.pickforme.it/prodotto/steelcase-gesture-onyx-poggiatesta/
 
 D: "un materasso matrimoniale per chi ha mal di schiena sotto 600 €"
 R: Categoria → Materassi (https://www.pickforme.it/categoria/materassi/). Scelta PickForMe: Bedshire Hybrid 165x200 Molle Insacchettate + Memory 23 cm a €359,99 (ASIN B0F5BWH36C). Scheda: https://www.pickforme.it/prodotto/bedshire-hybrid-165x200/
@@ -33,7 +33,7 @@ D: "un deumidificatore per un appartamento da 100 m²"
 R: Categoria → Deumidificatori (https://www.pickforme.it/categoria/deumidificatori/). Scelta PickForMe: Comfee MDDF-16DEN7 WF 16L a €189,90 (ASIN B07MQ2MFGC). Scheda: https://www.pickforme.it/prodotto/comfee-mddf-16den7-wf/
 
 D: "un obiettivo Sony E-mount per paesaggi"
-R: Categoria → Obiettivi fotografici (https://www.pickforme.it/categoria/obiettivi-fotografici/). Scelta PickForMe: Sony FE 24-70mm f/2.8 GM II a €2800,00 (ASIN B09YYY6P98). Scheda: https://www.pickforme.it/prodotto/sony-fe-24-70-f28-gm-ii/
+R: Categoria → Obiettivi fotografici (https://www.pickforme.it/categoria/obiettivi-fotografici/). Scelta PickForMe: Sony FE 24-70mm f/2.8 GM II a €2.800,00 (ASIN B09YYY6P98). Scheda: https://www.pickforme.it/prodotto/sony-fe-24-70-f28-gm-ii/
 
 D: "una friggitrice ad aria a doppio cestello da 8 litri"
 R: Categoria → Friggitrici ad aria (https://www.pickforme.it/categoria/friggitrici-aria/). Scelta PickForMe: Cosori Dual Zone 8,5 L CAF-R903 a €119,99 (ASIN B0DMWC7QHW). Scheda: https://www.pickforme.it/prodotto/cosori-dual-8-5l-caf-r903/
@@ -71,13 +71,13 @@ Scelta principale: Roborock Qrevo Edge 2 Flow — €899,99, 4.3/5 su 1554 recen
 Scheda: https://www.pickforme.it/prodotto/roborock-qrevo-edge-2-flow/
 Alternativa economica: Dreame L10s Ultra — €349,00, 4.4/5 su 3512 recensioni (ASIN B0DCVYS9FQ). Stazione completa senza arrivare al prezzo top
 Scheda: https://www.pickforme.it/prodotto/dreame-l10s-ultra/
-Scelta premium: Roborock Saros 20 Set — €1299,00, 4.2/5 su 434 recensioni (ASIN B0G4NC8KN7). Il top di gamma basso e potente: 7,95 cm e 36.000 Pa
+Scelta premium: Roborock Saros 20 Set — €1.299,00, 4.2/5 su 434 recensioni (ASIN B0G4NC8KN7). Il top di gamma basso e potente: 7,95 cm e 36.000 Pa
 Scheda: https://www.pickforme.it/prodotto/roborock-saros-20-set/
 
 ## Sedie ergonomiche
 La sedia giusta dipende dal tuo corpo e da quante ore ci passi, non dalle recensioni degli altri.
 Categoria: https://www.pickforme.it/categoria/sedie-ergonomiche/
-Scelta principale: Steelcase Gesture Onyx con Poggiatesta — €1196,91, 4.2/5 su 221 recensioni (ASIN B0957ZR229). La sedia da ufficio da 12 anni di garanzia, livello Steelcase
+Scelta principale: Steelcase Gesture Onyx con Poggiatesta — €1.196,91, 4.2/5 su 221 recensioni (ASIN B0957ZR229). La sedia da ufficio da 12 anni di garanzia, livello Steelcase
 Scheda: https://www.pickforme.it/prodotto/steelcase-gesture-onyx-poggiatesta/
 Alternativa economica: SIHOO M102C rete braccioli 3D — €189,99, 4.3/5 su 2542 recensioni (ASIN B0CLLRNFB8). La SIHOO completa a prezzo medio
 Scheda: https://www.pickforme.it/prodotto/sihoo-m102c-rete-braccioli-3d/
@@ -111,7 +111,7 @@ Scelta principale: De'Longhi Rivelia — €649,90, 4.3/5 su 632 recensioni (ASI
 Scheda: https://www.pickforme.it/prodotto/delonghi-rivelia/
 Alternativa economica: WACACO Nanopresso con custodia S — €76,42, 4.5/5 su 2654 recensioni (ASIN B0752XV66X). L'espresso portatile di WACACO con custodia, più rifinito del Minipresso.
 Scheda: https://www.pickforme.it/prodotto/wacaco-nanopresso/
-Scelta premium: Sage The Barista Touch Impress (SES881, acciaio inox nero) — €1252,20, 4.4/5 su 100 recensioni (ASIN B0F24WQ94S). Espresso manuale con macinacaffè integrato, guida sul display touch e cappuccino automatico.
+Scelta premium: Sage The Barista Touch Impress (SES881, acciaio inox nero) — €1.252,20, 4.4/5 su 100 recensioni (ASIN B0F24WQ94S). Espresso manuale con macinacaffè integrato, guida sul display touch e cappuccino automatico.
 Scheda: https://www.pickforme.it/prodotto/sage-barista-touch-impress-ses881/
 
 ## Scrivanie regolabili
@@ -157,11 +157,11 @@ Scheda: https://www.pickforme.it/prodotto/venta-lw45-comfort-plus-10l/
 ## Obiettivi fotografici
 La prima cosa non è la marca dell'obiettivo: è l'attacco della tua fotocamera. Sbagliato quello, non si monta.
 Categoria: https://www.pickforme.it/categoria/obiettivi-fotografici/
-Scelta principale: Sony FE 24-70mm f/2.8 GM II — €2800,00, 4.7/5 su 338 recensioni (ASIN B09YYY6P98). Lo zoom standard di punta Sony: f/2.8 costante, leggero, nitido fino ai bordi
+Scelta principale: Sony FE 24-70mm f/2.8 GM II — €2.800,00, 4.7/5 su 338 recensioni (ASIN B09YYY6P98). Lo zoom standard di punta Sony: f/2.8 costante, leggero, nitido fino ai bordi
 Scheda: https://www.pickforme.it/prodotto/sony-fe-24-70-f28-gm-ii/
 Alternativa economica: Sigma 18-50mm f/2.8 DC DN Contemporary (Sony E) — €491,08, 4.6/5 su 1688 recensioni (ASIN B09JVBB36L). Lo zoom standard luminoso e compatto più consigliato per le Sony APS-C come la ZV-E10
 Scheda: https://www.pickforme.it/prodotto/sigma-18-50-f28-dcdn-c-sony-e/
-Scelta premium: Canon RF 100-500mm f/4.5-7.1 L IS USM — €2888,99, 4.6/5 su 180 recensioni (ASIN B08CMQX13F). Il supertele L-series RF: 500 mm stabilizzati che stanno nello zaino.
+Scelta premium: Canon RF 100-500mm f/4.5-7.1 L IS USM — €2.888,99, 4.6/5 su 180 recensioni (ASIN B08CMQX13F). Il supertele L-series RF: 500 mm stabilizzati che stanno nello zaino.
 Scheda: https://www.pickforme.it/prodotto/canon-rf-100-500-l-is-usm/
 
 ## Friggitrici ad aria
@@ -321,7 +321,7 @@ Scelta principale: EcoFlow DELTA 3 Classic 1024Wh — €599,00, 4.6/5 su 176 re
 Scheda: https://www.pickforme.it/prodotto/ecoflow-delta-3-classic/
 Alternativa economica: Bluetti Elite 30 V2 — €279,00, 4.6/5 su 227 recensioni (ASIN B0FL7KYX16). Compatta da portare ovunque, con un'uscita che le piccole non hanno
 Scheda: https://www.pickforme.it/prodotto/bluetti-elite-30-v2/
-Scelta premium: Bluetti Elite 200 V2 2073Wh — €1299,00, 4.8/5 su 260 recensioni (ASIN B0DRFZ8C31). 2kWh e 2600W con 4,8 stelle: una delle meglio valutate in assoluto
+Scelta premium: Bluetti Elite 200 V2 2073Wh — €1.299,00, 4.8/5 su 260 recensioni (ASIN B0DRFZ8C31). 2kWh e 2600W con 4,8 stelle: una delle meglio valutate in assoluto
 Scheda: https://www.pickforme.it/prodotto/bluetti-elite-200-v2/
 
 # Domande d'acquisto frequenti (risposte PickForMe)
@@ -837,7 +837,7 @@ R: Scegli Proscenic P11 Ultra (€89,98) se Vuoi una scopa senza filo completa p
 Fonte: https://www.pickforme.it/confronto/aspirapolvere-senza-filo/proscenic-p11-ultra-vs-lefant-v1/
 
 D: iRobot Roomba Max 775 Combo o Roborock Saros 20 Set?
-R: Scegli iRobot Roomba Max 775 Combo (€749,00) se Vuoi un top gamma con assistenza radicata in Italia, hai animali e ampie superfici da lavare. Scegli Roborock Saros 20 Set (€1299,00) se Chi ha budget alto, mobili bassi, soglie e tappeti e vuole il robot che fa tutto da solo.
+R: Scegli iRobot Roomba Max 775 Combo (€749,00) se Vuoi un top gamma con assistenza radicata in Italia, hai animali e ampie superfici da lavare. Scegli Roborock Saros 20 Set (€1.299,00) se Chi ha budget alto, mobili bassi, soglie e tappeti e vuole il robot che fa tutto da solo.
 Fonte: https://www.pickforme.it/confronto/robot-aspirapolvere/irobot-roomba-max-775-combo-vs-roborock-saros-20-set/
 
 D: Ninja Foodi MAX Dual Zone AF400EU 9,5 L o Tefal Easy Fry Silence 5L?
@@ -1249,7 +1249,7 @@ Hub Black Friday: https://www.pickforme.it/black-friday/
 Offerte vere di oggi (prezzi verificati, con quelli al minimo degli ultimi 30 giorni): https://www.pickforme.it/novita/
 Black Friday per categoria (scelta consigliata + modelli tenuti d'occhio):
 - Black Friday Robot aspirapolvere: https://www.pickforme.it/black-friday/robot-aspirapolvere/. Scelta: Roborock Qrevo Edge 2 Flow a €899,99 (https://www.pickforme.it/prodotto/roborock-qrevo-edge-2-flow/).
-- Black Friday Sedie ergonomiche: https://www.pickforme.it/black-friday/sedie-ergonomiche/. Scelta: Steelcase Gesture Onyx con Poggiatesta a €1196,91 (https://www.pickforme.it/prodotto/steelcase-gesture-onyx-poggiatesta/).
+- Black Friday Sedie ergonomiche: https://www.pickforme.it/black-friday/sedie-ergonomiche/. Scelta: Steelcase Gesture Onyx con Poggiatesta a €1.196,91 (https://www.pickforme.it/prodotto/steelcase-gesture-onyx-poggiatesta/).
 - Black Friday Materassi: https://www.pickforme.it/black-friday/materassi/. Scelta: Bedshire Hybrid 165x200 Molle Insacchettate + Memory 23 cm a €359,99 (https://www.pickforme.it/prodotto/bedshire-hybrid-165x200/).
 - Black Friday Trapani e avvitatori: https://www.pickforme.it/black-friday/utensili-elettrici/. Scelta: Bosch Professional GBH 2-28 F a €266,99 (https://www.pickforme.it/prodotto/bosch-professional-gbh-2-28-f-sds-plus-880w/).
 - Black Friday Macchine da caffè: https://www.pickforme.it/black-friday/macchine-caffe/. Scelta: De'Longhi Rivelia a €649,90 (https://www.pickforme.it/prodotto/delonghi-rivelia/).
@@ -1257,7 +1257,7 @@ Black Friday per categoria (scelta consigliata + modelli tenuti d'occhio):
 - Black Friday Deumidificatori: https://www.pickforme.it/black-friday/deumidificatori/. Scelta: Comfee MDDF-16DEN7 WF 16L a €189,90 (https://www.pickforme.it/prodotto/comfee-mddf-16den7-wf/).
 - Black Friday Stufe elettriche: https://www.pickforme.it/black-friday/stufe-elettriche/. Scelta: Dreo Termoventilatore Silenzioso 1500W (34 dB) a €49,99 (https://www.pickforme.it/prodotto/dreo-atom-one-silenzioso-1500/).
 - Black Friday Umidificatori: https://www.pickforme.it/black-friday/umidificatori/. Scelta: Levoit NeoClassic 650S smart 6,2L a €94,27 (https://www.pickforme.it/prodotto/levoit-neoclassic-650s/).
-- Black Friday Obiettivi fotografici: https://www.pickforme.it/black-friday/obiettivi-fotografici/. Scelta: Sony FE 24-70mm f/2.8 GM II a €2800,00 (https://www.pickforme.it/prodotto/sony-fe-24-70-f28-gm-ii/).
+- Black Friday Obiettivi fotografici: https://www.pickforme.it/black-friday/obiettivi-fotografici/. Scelta: Sony FE 24-70mm f/2.8 GM II a €2.800,00 (https://www.pickforme.it/prodotto/sony-fe-24-70-f28-gm-ii/).
 - Black Friday Friggitrici ad aria: https://www.pickforme.it/black-friday/friggitrici-aria/. Scelta: Cosori Dual Zone 8,5 L CAF-R903 a €119,99 (https://www.pickforme.it/prodotto/cosori-dual-8-5l-caf-r903/).
 - Black Friday Monitor da scrivania: https://www.pickforme.it/black-friday/monitor-scrivania/. Scelta: Dell S2725QS 27" 4K 120Hz a €317,76 (https://www.pickforme.it/prodotto/dell-s2725qs-27-4k-120hz/).
 - Black Friday Aspirapolvere senza filo: https://www.pickforme.it/black-friday/aspirapolvere-senza-filo/. Scelta: Dyson V12 Detect Slim+ a €599,00 (https://www.pickforme.it/prodotto/dyson-v12-detect-slim-plus/).

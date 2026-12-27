@@ -501,8 +501,19 @@ const Engine = (function () {
     quantita: 'quantità', difficolta: 'difficoltà', semplicita: 'semplicità',
     versatilita: 'versatilità', parita: 'parità', citta: 'città', meta: 'metà',
     perc: 'per cento', piu2: 'più' };
+  /* 27/12/26: le sigle. Lo slug le scrive minuscole e la coda finiva cosi'
+     nell'h1 e nel <title> di 45 guide: "hi res ldac", "con usb c", "full hd",
+     "app wifi". Si correggono per frase intera, dalla piu' lunga. */
+  var SIGLE_SLUG = [
+    [/\bhi res ldac\b/g, 'Hi-Res con LDAC'], [/\bapp wifi\b/g, 'app e Wi-Fi'],
+    [/\busb c\b/g, 'USB-C'], [/\bfull hd\b/g, 'Full HD'], [/\bqhd 2k\b/g, 'QHD 2K'],
+    [/\bwifi\b/g, 'Wi-Fi'], [/\b4k\b/g, '4K'], [/\bqhd\b/g, 'QHD'], [/\bldac\b/g, 'LDAC'],
+    [/\bmatassa 200m\b/g, 'matassa da 200 m'], [/\bset 12m\b/g, 'set da 12 m']
+  ];
   function deslug(s) {
-    return String(s || '').replace(/-/g, ' ').replace(/[a-z]+/g, function (w) { return ACC_SLUG[w] || w; });
+    var t = String(s || '').replace(/-/g, ' ').replace(/[a-z]+/g, function (w) { return ACC_SLUG[w] || w; });
+    for (var i = 0; i < SIGLE_SLUG.length; i++) t = t.replace(SIGLE_SLUG[i][0], SIGLE_SLUG[i][1]);
+    return t;
   }
 
   function depts() {
