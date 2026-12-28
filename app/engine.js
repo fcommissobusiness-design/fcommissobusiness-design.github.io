@@ -91,6 +91,7 @@ const Engine = (function () {
   /* ============ VALUTAZIONE ============ */
   function evaluate(v, answers) {
     const chosen = answeredOptions(v, answers);
+    const pagina = !!(answers && answers.__pagina);
     const pool = products(v.id);
 
     const kept = [];
@@ -100,7 +101,11 @@ const Engine = (function () {
       let killedBy = null;
       for (let i = 0; i < chosen.length; i++) {
         const o = chosen[i].opt;
-        if (o.must && !o.must(p)) { killedBy = o; break; }
+        /* mustPagina (28/12/26): il vincolo che vale solo per la PAGINA guida,
+           il cui titolo promette di piu' della risposta del questionario
+           ("con batteria inclusa" contro "parto da zero"). */
+        const m = (pagina && o.mustPagina) || o.must;
+        if (m && !m(p)) { killedBy = o; break; }
       }
       if (killedBy) { dropped.push({ p: p, by: killedBy }); return; }
 
@@ -350,8 +355,13 @@ const Engine = (function () {
     const pages = [];
     const seen = {};
 
+    /* Le risposte di una pagina guida portano un segno NON enumerabile:
+       evaluate() applica i mustPagina, e chi itera le chiavi (vincoli, link
+       fra fasce) non lo vede. */
+    function pag(a) { Object.defineProperty(a, '__pagina', { value: true, enumerable: false }); return a; }
     function push(slug, title, answers, facet, level) {
       if (seen[slug]) return;
+      pag(answers);
       if (!evaluate(v, answers).ranked.length) return;   // niente pagina senza prodotti
       seen[slug] = true;
       pages.push({ slug: slug, title: title, answers: answers, intent: facet.seoIntent, level: level });
@@ -391,6 +401,7 @@ const Engine = (function () {
             others[j].options.forEach(o2 => {
               if (!o2.slug || !o2.seoTitle) return;
               const a = {}; a[budget.id] = bo.id; a[others[i].id] = o1.id; a[others[j].id] = o2.id;
+              pag(a);
               const r = evaluate(v, a).ranked;
               if (r.length < 2) return;                    // sotto 2 modelli la pagina è inutile
               /* La coda viene dallo slug, non dal seoTitle: il seoTitle ripete

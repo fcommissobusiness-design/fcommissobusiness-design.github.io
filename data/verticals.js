@@ -314,11 +314,11 @@ window.VERTICALS = [
     { id: 'alimentazione', question: 'A batteria o a filo?', seoIntent: 'trapano a batteria o a filo',
       options: [
         { id: 'batteria', label: 'A batteria, voglio libertà di movimento', slug: null, reason: 'a batteria', must: p => p.attrs.volts > 0 },
-        { id: 'filo', label: 'A filo va bene, lo uso vicino a una presa', slug: 'a-filo', seoTitle: 'Migliori trapani a filo', reason: 'a filo accettato', score: p => (p.attrs.volts === 0 ? 2 : 0) },
+        { id: 'filo', label: 'A filo va bene, lo uso vicino a una presa', slug: 'a-filo', seoTitle: 'Migliori trapani a filo', reason: 'a filo accettato', /* 28/12/26: era un punteggio (+2 ai trapani a filo), e la pagina "Migliori trapani a filo" sotto 100 euro consigliava un trapano A BATTERIA venduto senza batteria. Il titolo promette il filo: filtro duro SULLA PAGINA (mustPagina). Nel questionario resta un punteggio: 'a filo va bene' insieme a 'parto da zero' deve dare risultati (Astra, 28/12). */ score: p => (p.attrs.volts === 0 ? 2 : 0), mustPagina: p => p.attrs.volts === 0 },
         { id: 'indiff', label: 'Indifferente', slug: null, reason: 'alimentazione indifferente' } ] },
     { id: 'batteria', question: 'Hai già batterie di qualche marca?', seoIntent: 'trapano solo corpo compatibile',
       options: [
-        { id: 'zero', label: 'No, parto da zero', slug: 'con-batteria-inclusa', seoTitle: 'Migliori trapani con batteria inclusa', reason: 'parti da zero', must: p => p.attrs.batteryIncl === true || p.attrs.volts === 0 },
+        { id: 'zero', label: 'No, parto da zero', slug: 'con-batteria-inclusa', seoTitle: 'Migliori trapani con batteria inclusa', reason: 'parti da zero', /* 28/12/26: ammetteva anche i trapani a filo (volts 0), e la pagina "Trapani con batteria inclusa" consigliava un Bosch GBH 2-28 F a filo; ne nascevano anche due guide "a filo con batteria inclusa". Sulla pagina ora la batteria deve esserci davvero (mustPagina); nel questionario 'parto da zero' ammette ancora il filo. */ must: p => p.attrs.batteryIncl === true || p.attrs.volts === 0, mustPagina: p => p.attrs.batteryIncl === true },
         { id: 'makita', label: 'Sì, Makita', slug: null, reason: 'hai già batterie Makita', score: p => (String(p.attrs.eco).indexOf('Makita') === 0 ? 5 : 0) },
         { id: 'bosch', label: 'Sì, Bosch', slug: null, reason: 'hai già batterie Bosch', score: p => (String(p.attrs.eco).indexOf('Bosch') === 0 ? 5 : 0) },
         { id: 'dewalt', label: 'Sì, DeWalt', slug: null, reason: 'hai già batterie DeWalt', score: p => (String(p.attrs.eco).indexOf('DeWalt') === 0 ? 5 : 0) },
