@@ -256,10 +256,10 @@ Object.assign(window.ASINS, {
    - imou-cruiser-dual-kit: nessun pack "Kit" 2pz esistente su amazon.it, solo Cruiser Dual singole
    Agganciati con 4 immagini verificate HTTP 200, match 1:1 con il nome del prodotto. */
 Object.assign(window.ASINS, {
-  'imou-aov-track-plus':   { asin: 'B0H2Z19Q41', price: 89.99,  img: 'https://m.media-amazon.com/images/I/51QlVqrFzOL._AC_SL1200_.jpg',  title: 'Imou AOV Track Plus Kit 6MP, telecamera outdoor 4G/Wi-Fi batteria, pannello solare incluso' },
-  'imou-cell-3c':          { asin: 'B0FPQZT7FJ', price: 59.90,  img: 'https://m.media-amazon.com/images/I/51YKn0PuwRL._AC_SL1500_.jpg',  title: 'Imou Cell 3C All in One 5MP, telecamera outdoor batteria+solare, SIM 4G integrata' },
-  'imou-cruiser-se-kit':   { asin: 'B0D7HKRDKH', price: 112.99, img: 'https://m.media-amazon.com/images/I/61iMwKZQu0L._AC_SL1500_.jpg',  title: 'Imou Cruiser SE+ 5MP, telecamera outdoor Pan Tilt Wi-Fi 2 pezzi' },
-  'imou-pet-pf1':          { asin: 'B0DZB9Z166', price: 90.99,  img: 'https://m.media-amazon.com/images/I/61MKmJmPFHL._AC_SL1500_.jpg',  title: 'Imou Pet PF1 Video Pet Feeder 4L, telecamera dispenser automatico cibo per cani e gatti' },
+  'imou-aov-track-plus':   { asin: 'B0H2Z19Q41', price: 89.99,  img: 'https://m.media-amazon.com/images/I/4136wLIAUqL._AC_SL1500_.jpg',  title: 'Imou AOV Track Plus Kit 6MP, telecamera outdoor 4G/Wi-Fi batteria, pannello solare incluso' },
+  'imou-cell-3c':          { asin: 'B0FPQZT7FJ', price: 59.90,  img: 'https://m.media-amazon.com/images/I/41VZLIj9T5L._AC_SL1500_.jpg',  title: 'Imou Cell 3C All in One 5MP, telecamera outdoor batteria+solare, SIM 4G integrata' },
+  'imou-cruiser-se-kit':   { asin: 'B0D7HKRDKH', price: 112.99, img: 'https://m.media-amazon.com/images/I/31FovS421uL._AC_SL1500_.jpg',  title: 'Imou Cruiser SE+ 5MP, telecamera outdoor Pan Tilt Wi-Fi 2 pezzi' },
+  'imou-pet-pf1':          { asin: 'B0DZB9Z166', price: 90.99,  img: 'https://m.media-amazon.com/images/I/41sc8NquGtL._AC_SL1500_.jpg',  title: 'Imou Pet PF1 Video Pet Feeder 4L, telecamera dispenser automatico cibo per cani e gatti' },
 });
 
 /* --- STUFE ELETTRICHE --- ASIN/img/prezzo verificati via Creators API il 2026-11-23 */
