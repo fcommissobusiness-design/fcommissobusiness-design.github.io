@@ -134,7 +134,7 @@ window.SUMMARIES = {
     "La telecamera senza compromessi sulla portabilità: niente cavi, niente presa, niente nulla. Ricarichi la batteria tipo smartphone ogni due-quattro mesi (dipende da quante volte si attiva) e la metti dove ti serve. Risoluzione 5MP in fascia entry: basta per usi casalinghi come dissuasore o per guardare chi suona il campanello. Il limite è ovvio: niente registrazione continua 24/7 o la batteria dura una settimana. Due o tre di queste in giro per casa costano come una sola top di gamma e coprono molto di più.",
 
   'imou-cruiser-se-kit':
-    "Due telecamere in una confezione: 50 euro l'una, il modo più economico in casa Imou per coprire due punti diversi della casa. La Cruiser SE+ è una telecamera fissa esterna cablata, con visione notturna a colori grazie al faretto incorporato. Richiede corrente a filo per ciascuna delle due postazioni, quindi assicurati di avere una presa a portata. Rispetto alla Cruiser Dual (doppia lente) qui c'è una lente sola per telecamera, quindi angolo di visione minore: funziona meglio per sorvegliare un punto specifico piuttosto che un'area ampia.",
+    "Due telecamere in una confezione: il modo più economico in casa Imou per coprire due punti diversi della casa. La Cruiser SE+ è una telecamera fissa esterna cablata, con visione notturna a colori grazie al faretto incorporato. Richiede corrente a filo per ciascuna delle due postazioni, quindi assicurati di avere una presa a portata. Rispetto alla Cruiser Dual (doppia lente) qui c'è una lente sola per telecamera, quindi angolo di visione minore: funziona meglio per sorvegliare un punto specifico piuttosto che un'area ampia.",
 
   'imou-bullet-3':
     "Il modello storico di Imou su Amazon Italia: migliaia di recensioni accumulate in due anni, feedback mediamente buono. È una bullet esterna classica, impermeabile IP67 (regge pioggia e polvere), con visione notturna a colori grazie al faretto incorporato. Serve corrente a filo, quindi niente batteria. Se cerchi la soluzione più solida e provata per una zona esterna cablata, questa è l'opzione più sicura: tanta gente l'ha già usata, i problemi noti sono tracciati nelle recensioni Amazon.",
@@ -362,7 +362,7 @@ Object.assign(window.SUMMARIES, {
   'beurer-termocoperta-waffle':
     'Termocoperta Beurer Waffle leggera, design a nido d\'ape, made in Europe: più coperta estetica da appoggiare che plaid pesante. Marchio tedesco specializzato nel calore, sistema di sicurezza, lavabile a 30° (4,4 stelle). Solo 3 livelli, recensioni ancora poche.',
   'coperta-riscaldante-matrimoniale-130x160':
-    'Coperta riscaldante matrimoniale 130x160 a 33 €: il plaid grande più economico, buono per divano o sopra il letto, anche in due. Spegnimento automatico e 4 impostazioni (4,4 stelle, oltre 800 recensioni). Marchio generico, materiali basici.',
+    'Coperta riscaldante matrimoniale 130x160: il plaid grande più economico, buono per divano o sopra il letto, anche in due. Spegnimento automatico e 4 impostazioni (4,4 stelle, oltre 800 recensioni). Marchio generico, materiali basici.',
 });
 
 Object.assign(window.SUMMARIES, {

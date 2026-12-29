@@ -1391,9 +1391,9 @@ window.PRODUCTS.push(
   {
     id: 'coperta-riscaldante-matrimoniale-130x160', v: 'termocoperte', brand: 'Generico', name: 'Coperta riscaldante matrimoniale 130x160',
     price: 32.99, quality: 7.6, checked: '2026-11-26',
-    tagline: 'Il plaid riscaldante economico: matrimoniale 130x160 a 33 €',
+    tagline: 'Il plaid riscaldante economico: matrimoniale 130x160',
     attrs: { tipo: 'plaid', formato: 'plaid-matrimoniale', dim: '130x160', zones: 1, levels: 4, autoStop: true, overheat: null, washable: null, power: null, material: 'flanella' },
-    pros: ['4,4 stelle su oltre 800 recensioni a soli 33 €: il modo più economico per una coperta riscaldante grande', 'Misura 130x160: buona per il divano o appoggiata sul letto, anche in due', 'Spegnimento automatico e 4 impostazioni di tempo e temperatura'],
+    pros: ['4,4 stelle su oltre 800 recensioni: il modo più economico per una coperta riscaldante grande', 'Misura 130x160: buona per il divano o appoggiata sul letto, anche in due', 'Spegnimento automatico e 4 impostazioni di tempo e temperatura'],
     cons: ['Marchio generico senza nome noto', 'Finitura e materiali basici, da prodotto entry level'],
     buyIf: 'Vuoi provare una coperta riscaldante grande spendendo il minimo, per il divano o sopra il letto.',
     avoidIf: 'Vuoi un marchio riconosciuto o materiali e rifiniture di fascia alta.'
