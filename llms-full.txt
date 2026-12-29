@@ -99,9 +99,9 @@ Il trapano giusto dipende da cosa devi forare e da quali batterie hai già, non 
 Categoria: https://www.pickforme.it/categoria/utensili-elettrici/
 Scelta principale: Bosch Professional GBH 2-28 F — €266,99, 4.7/5 su 5.246 recensioni (ASIN B01LDZYN6C). Il tassellatore SDS-Plus Bosch Professional da 880 W con mandrino intercambiabile.
 Scheda: https://www.pickforme.it/prodotto/bosch-professional-gbh-2-28-f-sds-plus-880w/
-Alternativa economica: Bosch Professional GSB 18V-45 — €91,60, 4.8/5 su 96 recensioni (ASIN B0BC97Q3C8). Brushless Pro 55 Nm, solo corpo, il più comprato del gruppo
+Alternativa economica: Bosch Professional GSB 18V-45 — €91,62, 4.8/5 su 96 recensioni (ASIN B0BC97Q3C8). Brushless Pro 55 Nm, solo corpo, il più comprato del gruppo
 Scheda: https://www.pickforme.it/prodotto/bosch-pro-gsb-18v-45/
-Scelta premium: DeWalt DCH273P2T-QW (18V XR brushless, 2x5,0 Ah, TSTAK) — €434,48, 4.6/5 su 458 recensioni (ASIN B00T3P46NU). Il tassellatore 18V XR brushless con due 5,0 Ah e valigetta TSTAK
+Scelta premium: DeWalt DCH273P2T-QW (18V XR brushless, 2x5,0 Ah, TSTAK) — €434,50, 4.6/5 su 458 recensioni (ASIN B00T3P46NU). Il tassellatore 18V XR brushless con due 5,0 Ah e valigetta TSTAK
 Scheda: https://www.pickforme.it/prodotto/dewalt-dch273p2t-qw/
 
 ## Macchine da caffè
@@ -201,7 +201,7 @@ Scelta principale: Philips serie 4200 (AC4221) — €414,99, 4.4/5 su 406 recen
 Scheda: https://www.pickforme.it/prodotto/philips-4200-ac4221/
 Alternativa economica: DREO 539AS Pet Smart (HAP009AS) — €116,82, 4.6/5 su 245 recensioni (ASIN B0H87384DT). DREO HEPA H13 pensato per chi vive con animali: sensore PM2.5 e protezioni pet-safe
 Scheda: https://www.pickforme.it/prodotto/dreo-539as-hap009as/
-Scelta premium: Philips Serie 3000 2in1 Umidificatore + Purificatore — €461,62, 4.3/5 su 216 recensioni (ASIN B0CB1HK3M5). Il 2-in-1 Philips per inverni secchi di stanze grandi
+Scelta premium: Philips Serie 3000 2in1 Umidificatore + Purificatore — €465,98, 4.3/5 su 216 recensioni (ASIN B0CB1HK3M5). Il 2-in-1 Philips per inverni secchi di stanze grandi
 Scheda: https://www.pickforme.it/prodotto/philips-3000-2in1-umidificatore/
 
 ## Spazzolini elettrici
@@ -221,7 +221,7 @@ Scelta principale: Sennheiser Momentum 5 — €359,99, 4.4/5 su 454 recensioni 
 Scheda: https://www.pickforme.it/prodotto/sennheiser-momentum-5/
 Alternativa economica: Nothing Headphone (a) — €129,00, 4.6/5 su 561 recensioni (ASIN B0G6LGJW6D). La prima over-ear Nothing: 135 ore di autonomia, LDAC Hi-Res e design giallo iconico
 Scheda: https://www.pickforme.it/prodotto/nothing-headphone-a-yellow/
-Scelta premium: Bowers Wilkins Px8 — €396,60, 4.4/5 su 2.322 recensioni (ASIN B0B349KKSV). Il top Bowers & Wilkins: pelle Nappa, driver in carbonio, suono audiofilo.
+Scelta premium: Bowers Wilkins Px8 — €396,41, 4.4/5 su 2.322 recensioni (ASIN B0B349KKSV). Il top Bowers & Wilkins: pelle Nappa, driver in carbonio, suono audiofilo.
 Scheda: https://www.pickforme.it/prodotto/bowers-wilkins-px8/
 
 ## Casse bluetooth
@@ -813,15 +813,15 @@ R: Scegli Bosch GSR 12V-15 (2x2,0 Ah + 39 accessori) (€145,44) se Ti serve un 
 Fonte: https://www.pickforme.it/confronto/utensili-elettrici/bosch-gsr-12v-15-2x2ah-vs-bosch-easyimpact-600/
 
 D: Makita DHR171Z (SDS-Plus, solo corpo) o Makita DHP482Z?
-R: Scegli Makita DHR171Z (SDS-Plus, solo corpo) (€143,49) se Hai già batterie Makita LXT e vuoi un SDS leggero per tasselli e piccoli fori in cemento. Scegli Makita DHP482Z (€98,64) se Hai già batterie Makita LXT in casa.
+R: Scegli Makita DHR171Z (SDS-Plus, solo corpo) (€143,49) se Hai già batterie Makita LXT e vuoi un SDS leggero per tasselli e piccoli fori in cemento. Scegli Makita DHP482Z (€98,66) se Hai già batterie Makita LXT in casa.
 Fonte: https://www.pickforme.it/confronto/utensili-elettrici/makita-dhr171z-sds-plus-vs-makita-dhp482z/
 
 D: DeWalt DCF887N XR o Makita DHP482Z?
-R: Scegli DeWalt DCF887N XR (€97,00) se Hai già batterie DeWalt 18V XR e vuoi il riferimento della categoria a un prezzo onesto. Scegli Makita DHP482Z (€98,64) se Hai già batterie Makita LXT in casa.
+R: Scegli DeWalt DCF887N XR (€97,00) se Hai già batterie DeWalt 18V XR e vuoi il riferimento della categoria a un prezzo onesto. Scegli Makita DHP482Z (€98,66) se Hai già batterie Makita LXT in casa.
 Fonte: https://www.pickforme.it/confronto/utensili-elettrici/dewalt-dcf887n-vs-makita-dhp482z/
 
 D: Bosch EasyImpact 600 o Makita DHP482Z?
-R: Scegli Bosch EasyImpact 600 (€39,90) se Ti serve forare muri normali poche volte all'anno spendendo il minimo indispensabile. Scegli Makita DHP482Z (€98,64) se Hai già batterie Makita LXT in casa.
+R: Scegli Bosch EasyImpact 600 (€39,90) se Ti serve forare muri normali poche volte all'anno spendendo il minimo indispensabile. Scegli Makita DHP482Z (€98,66) se Hai già batterie Makita LXT in casa.
 Fonte: https://www.pickforme.it/confronto/utensili-elettrici/bosch-easyimpact-600-vs-makita-dhp482z/
 
 D: Olimpia Splendid Aquaria S1 24 P o De'Longhi Tasciugo AriaDry Light DNS65?
@@ -909,7 +909,7 @@ R: Scegli Tineco Floor ONE Stretch S6 (€219,00) se Vuoi lavare i pavimenti dur
 Fonte: https://www.pickforme.it/confronto/aspirapolvere-senza-filo/tineco-floor-one-stretch-s6-vs-tineco-floor-one-s7-stretch-ultra/
 
 D: Tineco iFLOOR 5 Breeze Complete o Tineco Floor ONE S5?
-R: Scegli Tineco iFLOOR 5 Breeze Complete (€199,00) se Hai soprattutto pavimenti duri e vuoi smettere di passare prima la scopa e poi il mocio. Scegli Tineco Floor ONE S5 (€189,00) se Hai casa con pavimenti duri e vuoi aspirare e lavare in un solo passaggio.
+R: Scegli Tineco iFLOOR 5 Breeze Complete (€238,64) se Hai soprattutto pavimenti duri e vuoi smettere di passare prima la scopa e poi il mocio. Scegli Tineco Floor ONE S5 (€189,00) se Hai casa con pavimenti duri e vuoi aspirare e lavare in un solo passaggio.
 Fonte: https://www.pickforme.it/confronto/aspirapolvere-senza-filo/tineco-ifloor-5-breeze-complete-vs-tineco-floor-one-s5/
 
 D: Krups Nescafé Dolce Gusto Mini Me o De'Longhi Dedica EC685?

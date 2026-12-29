@@ -442,7 +442,7 @@ window.PRODUCTS = [
     price: 105.99, quality: 7.9, checked: '2026-10-11',
     tagline: 'Due telecamere in un colpo per coprire casa',
     attrs: { wifi: true, tipo: 'camera_esterno', posizione: 'esterno', quattroG: false, batteria: false, solare: false, lenti: 1, mp: '5', zoom: 'no', notte: 'colore', storage: 'cloud+local', width: 10, kitPz: 2 },
-    pros: ['Due telecamere nella stessa confezione a circa 50 euro l\'una', 'Visione notturna a colori con faretto incorporato', 'Resistenti a pioggia e sole prolungato'],
+    pros: ['Due telecamere nella stessa confezione', 'Visione notturna a colori con faretto incorporato', 'Resistenti a pioggia e sole prolungato'],
     cons: ['Alimentazione a filo: serve una presa vicino a ciascuna', 'Niente batteria né 4G: solo cablate su Wi-Fi casa'],
     buyIf: "Devi coprire due punti della casa (davanti + retro) con il minimo esborso.",
     avoidIf: "Non hai presa di corrente a portata: queste vanno collegate.",
