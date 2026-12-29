@@ -614,7 +614,7 @@
     <item>
       <g:id>B08MH4VLR3</g:id>
       <g:title>TP-Link Omada ER605</g:title>
-      <g:description>Router cablato aziendale sotto i settanta euro, con due porte WAN per gestire due connessioni Internet. Puoi tenere la fibra come primaria e un modem 4G come backup: se cade la fibra, il traffico passa in automatico sull&apos;altra senza che te ne accorgi (o almeno il cliente in call non se ne accorge). VPN OpenVPN, IPsec e PPTP integrate, bastano per uno smart worker lontano o un paio di sedi collegate. Non ha Wi-Fi: ti serve un access point separato, e la gestione Omada è meno pulita di UniFi.</g:description>
+      <g:description>Router cablato aziendale, con due porte WAN per gestire due connessioni Internet. Puoi tenere la fibra come primaria e un modem 4G come backup: se cade la fibra, il traffico passa in automatico sull&apos;altra senza che te ne accorgi (o almeno il cliente in call non se ne accorge). VPN OpenVPN, IPsec e PPTP integrate, bastano per uno smart worker lontano o un paio di sedi collegate. Non ha Wi-Fi: ti serve un access point separato, e la gestione Omada è meno pulita di UniFi.</g:description>
       <g:link>https://www.pickforme.it/prodotto/tplink-er605/</g:link>
       <g:image_link>https://m.media-amazon.com/images/I/41a47e4SRjL._AC_SL1000_.jpg</g:image_link>
 
@@ -18729,7 +18729,7 @@
     <item>
       <g:id>B0BRSCGFPN</g:id>
       <g:title>MikroTik hAP ax²</g:title>
-      <g:description>Il router dei sistemisti: RouterOS gira dentro provider internet, qui ce l&apos;hai in versione mini a cento euro con WiFi 6. VPN site-to-site, VLAN, QoS, firewall seri. Non è plug and play ma per uffici con una persona IT dentro è un affare.</g:description>
+      <g:description>Il router dei sistemisti: RouterOS gira dentro provider internet, qui ce l&apos;hai in versione mini con WiFi 6. VPN site-to-site, VLAN, QoS, firewall seri. Non è plug and play ma per uffici con una persona IT dentro è un affare.</g:description>
       <g:link>https://www.pickforme.it/prodotto/mikrotik-hap-ax2/</g:link>
       <g:image_link>https://m.media-amazon.com/images/I/61GVzFzmXeL._AC_SL1500_.jpg</g:image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/614pa9f74UL._AC_SL1500_.jpg</g:additional_image_link>
@@ -19985,7 +19985,7 @@
     <item>
       <g:id>B0DGQVLY99</g:id>
       <g:title>Tapo (TP-Link) RV30 Max Plus</g:title>
-      <g:description>Il salto di fascia che Tapo si è presa: lidar vero, 5300 Pa e soprattutto la base autosvuotante da 3 litri che di solito in più. Oltre settemila recensioni dicono che il pacchetto funziona.</g:description>
+      <g:description>Il salto di fascia che Tapo si è presa: lidar vero, 5300 Pa e soprattutto la base autosvuotante da 3 litri che di solito costa di più. Oltre settemila recensioni dicono che il pacchetto funziona.</g:description>
       <g:link>https://www.pickforme.it/prodotto/tapo-rv30-max-plus/</g:link>
       <g:image_link>https://m.media-amazon.com/images/I/71RZtXsJInL._AC_SL1500_.jpg</g:image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/71WednPf1NL._AC_SL1500_.jpg</g:additional_image_link>
@@ -23513,7 +23513,7 @@
     <item>
       <g:id>B0FPPNS1K6</g:id>
       <g:title>Ring Battery Video Doorbell 4K Pro</g:title>
-      <g:description>Il Battery Video Doorbell 4K Pro è il primo videocitofono Ring 4K a batteria: risoluzione Retinal UHD, zoom avanzato 10x per riconoscere facce e targhe, rilevamento movimento 3D a radar che distingue persona da foglie o cani. Visione a bassa luce a colori con un filo di lampione, audio bidirezionale Audio+, batteria Ultra a sgancio rapido per ricaricare in cucina senza smontare nulla. Prova gratuita trenta giorni Ring Protect, poi servono circa cinque euro al mese per rivedere clip registrate.</g:description>
+      <g:description>Il Battery Video Doorbell 4K Pro è il primo videocitofono Ring 4K a batteria: risoluzione Retinal UHD, zoom avanzato 10x per riconoscere facce e targhe, rilevamento movimento 3D a radar che distingue persona da foglie o cani. Visione a bassa luce a colori con un filo di lampione, audio bidirezionale Audio+, batteria Ultra a sgancio rapido per ricaricare in cucina senza smontare nulla. Prova gratuita trenta giorni Ring Protect, poi serve l&apos;abbonamento mensile per rivedere le clip registrate.</g:description>
       <g:link>https://www.pickforme.it/prodotto/ring-battery-doorbell-4k-pro/</g:link>
       <g:image_link>https://m.media-amazon.com/images/I/61brz3eii7L._SL1500_.jpg</g:image_link>
       <g:additional_image_link>https://m.media-amazon.com/images/I/51MUnCllKZL._SL1500_.jpg</g:additional_image_link>
