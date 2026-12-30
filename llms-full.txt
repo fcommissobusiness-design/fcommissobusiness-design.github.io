@@ -99,9 +99,9 @@ Il trapano giusto dipende da cosa devi forare e da quali batterie hai già, non 
 Categoria: https://www.pickforme.it/categoria/utensili-elettrici/
 Scelta principale: Bosch Professional GBH 2-28 F — €266,99, 4.7/5 su 5.246 recensioni (ASIN B01LDZYN6C). Il tassellatore SDS-Plus Bosch Professional da 880 W con mandrino intercambiabile.
 Scheda: https://www.pickforme.it/prodotto/bosch-professional-gbh-2-28-f-sds-plus-880w/
-Alternativa economica: Bosch Professional GSB 18V-45 — €92,06, 4.8/5 su 96 recensioni (ASIN B0BC97Q3C8). Brushless Pro 55 Nm, solo corpo, il più comprato del gruppo
+Alternativa economica: Bosch Professional GSB 18V-45 — €92,08, 4.8/5 su 96 recensioni (ASIN B0BC97Q3C8). Brushless Pro 55 Nm, solo corpo, il più comprato del gruppo
 Scheda: https://www.pickforme.it/prodotto/bosch-pro-gsb-18v-45/
-Scelta premium: DeWalt DCH273P2T-QW (18V XR brushless, 2x5,0 Ah, TSTAK) — €434,95, 4.6/5 su 458 recensioni (ASIN B00T3P46NU). Il tassellatore 18V XR brushless con due 5,0 Ah e valigetta TSTAK
+Scelta premium: DeWalt DCH273P2T-QW (18V XR brushless, 2x5,0 Ah, TSTAK) — €434,97, 4.6/5 su 458 recensioni (ASIN B00T3P46NU). Il tassellatore 18V XR brushless con due 5,0 Ah e valigetta TSTAK
 Scheda: https://www.pickforme.it/prodotto/dewalt-dch273p2t-qw/
 
 ## Macchine da caffè
@@ -111,7 +111,7 @@ Scelta principale: De'Longhi Rivelia — €649,90, 4.3/5 su 632 recensioni (ASI
 Scheda: https://www.pickforme.it/prodotto/delonghi-rivelia/
 Alternativa economica: Lavazza A Modo Mio Jolie Evo — €79,99, 4.6/5 su 4.171 recensioni (ASIN B07VRDYX44). A Modo Mio in 12 cm: silenziosa, semplice, dosi a piacere
 Scheda: https://www.pickforme.it/prodotto/lavazza-jolie-evo-nera/
-Scelta premium: Sage The Barista Touch Impress (SES881, acciaio inox nero) — €1.252,19, 4.4/5 su 100 recensioni (ASIN B0F24WQ94S). Espresso manuale con macinacaffè integrato, guida sul display touch e cappuccino automatico.
+Scelta premium: Sage The Barista Touch Impress (SES881, acciaio inox nero) — €1.252,21, 4.4/5 su 100 recensioni (ASIN B0F24WQ94S). Espresso manuale con macinacaffè integrato, guida sul display touch e cappuccino automatico.
 Scheda: https://www.pickforme.it/prodotto/sage-barista-touch-impress-ses881/
 
 ## Scrivanie regolabili
@@ -221,7 +221,7 @@ Scelta principale: Sennheiser Momentum 5 — €360,00, 4.4/5 su 454 recensioni 
 Scheda: https://www.pickforme.it/prodotto/sennheiser-momentum-5/
 Alternativa economica: Nothing Headphone (a) — €129,00, 4.6/5 su 561 recensioni (ASIN B0G6LGJW6D). La prima over-ear Nothing: 135 ore di autonomia, LDAC Hi-Res e design giallo iconico
 Scheda: https://www.pickforme.it/prodotto/nothing-headphone-a-yellow/
-Scelta premium: Bowers Wilkins Px8 — €393,04, 4.4/5 su 2.322 recensioni (ASIN B0B349KKSV). Il top Bowers & Wilkins: pelle Nappa, driver in carbonio, suono audiofilo.
+Scelta premium: Bowers Wilkins Px8 — €384,91, 4.4/5 su 2.322 recensioni (ASIN B0B349KKSV). Il top Bowers & Wilkins: pelle Nappa, driver in carbonio, suono audiofilo.
 Scheda: https://www.pickforme.it/prodotto/bowers-wilkins-px8/
 
 ## Casse bluetooth
@@ -901,7 +901,7 @@ R: Scegli Pro Breeze Smart 12L Eco WiFi (PB-D-37) (€139,99) se Vuoi un 12 L sm
 Fonte: https://www.pickforme.it/confronto/deumidificatori/probreeze-smart-12l-eco-wifi-vs-probreeze-25l-wifi/
 
 D: Soundcore Q30 o Soundcore Space One?
-R: Scegli Soundcore Q30 (€59,00) se Chi cerca cuffie ANC con autonomia lunga per pendolari, viaggi o lavoro in open space, senza spendere più di 80 euro. Scegli Soundcore Space One (€69,99) se Chi vuole cancellazione adattiva e suono ad alta risoluzione su Android senza arrivare alla fascia premium.
+R: Scegli Soundcore Q30 (€59,99) se Chi cerca cuffie ANC con autonomia lunga per pendolari, viaggi o lavoro in open space, senza spendere più di 80 euro. Scegli Soundcore Space One (€69,99) se Chi vuole cancellazione adattiva e suono ad alta risoluzione su Android senza arrivare alla fascia premium.
 Fonte: https://www.pickforme.it/confronto/cuffie-bluetooth/soundcore-q30-vs-soundcore-space-one/
 
 D: Tineco Floor ONE Stretch S6 o Tineco Floor ONE S7 Stretch Ultra?
@@ -909,7 +909,7 @@ R: Scegli Tineco Floor ONE Stretch S6 (€209,00) se Vuoi lavare i pavimenti dur
 Fonte: https://www.pickforme.it/confronto/aspirapolvere-senza-filo/tineco-floor-one-stretch-s6-vs-tineco-floor-one-s7-stretch-ultra/
 
 D: Tineco iFLOOR 5 Breeze Complete o Tineco Floor ONE S5?
-R: Scegli Tineco iFLOOR 5 Breeze Complete (€169,00) se Hai soprattutto pavimenti duri e vuoi smettere di passare prima la scopa e poi il mocio. Scegli Tineco Floor ONE S5 (€189,00) se Hai casa con pavimenti duri e vuoi aspirare e lavare in un solo passaggio.
+R: Scegli Tineco iFLOOR 5 Breeze Complete (€299,99) se Hai soprattutto pavimenti duri e vuoi smettere di passare prima la scopa e poi il mocio. Scegli Tineco Floor ONE S5 (€189,00) se Hai casa con pavimenti duri e vuoi aspirare e lavare in un solo passaggio.
 Fonte: https://www.pickforme.it/confronto/aspirapolvere-senza-filo/tineco-ifloor-5-breeze-complete-vs-tineco-floor-one-s5/
 
 D: Krups Nescafé Dolce Gusto Mini Me o De'Longhi Dedica EC685?

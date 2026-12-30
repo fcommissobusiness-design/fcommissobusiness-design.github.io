@@ -36,13 +36,6 @@
     <image:image><image:loc>https://m.media-amazon.com/images/I/71RXXPopGDL._AC_SL1500_.jpg</image:loc><image:title>Diablo V-Basic</image:title><image:caption>Impostazione gaming, seduta avvolgente</image:caption></image:image>
   </url>
   <url>
-    <loc>https://www.pickforme.it/prodotto/flexispot-bs11/</loc>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/81g0YajLOmL._AC_SL1500_.jpg</image:loc><image:title>Flexispot ErgoX Pro</image:title><image:caption>Costruita per le corporature importanti</image:caption></image:image>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/71DExtzRs3L._AC_SL1500_.jpg</image:loc><image:title>Flexispot ErgoX Pro</image:title><image:caption>Costruita per le corporature importanti</image:caption></image:image>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/71O7ybHgM8L._AC_SL1500_.jpg</image:loc><image:title>Flexispot ErgoX Pro</image:title><image:caption>Costruita per le corporature importanti</image:caption></image:image>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/71ZfwIuUtCL._AC_SL1500_.jpg</image:loc><image:title>Flexispot ErgoX Pro</image:title><image:caption>Costruita per le corporature importanti</image:caption></image:image>
-  </url>
-  <url>
     <loc>https://www.pickforme.it/prodotto/baldiflex-zaffiro/</loc>
     <image:image><image:loc>https://m.media-amazon.com/images/I/81N8Wpgks%2BL._AC_SL1500_.jpg</image:loc><image:title>Baldiflex Emporio Duck Memory</image:title><image:caption>Morbido ed economico, 25 cm di spessore</image:caption></image:image>
     <image:image><image:loc>https://m.media-amazon.com/images/I/81N8Wpgks+L._AC_SL1500_.jpg</image:loc><image:title>Baldiflex Emporio Duck Memory</image:title><image:caption>Morbido ed economico, 25 cm di spessore</image:caption></image:image>
@@ -87,10 +80,6 @@
     <image:image><image:loc>https://m.media-amazon.com/images/I/71LQi0JZqlL._AC_SL1500_.jpg</image:loc><image:title>De'Longhi Rivelia</image:title><image:caption>Rivelia: automatica a chicchi con due contenitori intercambiabili</image:caption></image:image>
     <image:image><image:loc>https://m.media-amazon.com/images/I/61ktV3O3SfL._AC_SL1500_.jpg</image:loc><image:title>De'Longhi Rivelia</image:title><image:caption>Rivelia: automatica a chicchi con due contenitori intercambiabili</image:caption></image:image>
     <image:image><image:loc>https://m.media-amazon.com/images/I/71vhEZXzF2L._AC_SL1500_.jpg</image:loc><image:title>De'Longhi Rivelia</image:title><image:caption>Rivelia: automatica a chicchi con due contenitori intercambiabili</image:caption></image:image>
-  </url>
-  <url>
-    <loc>https://www.pickforme.it/prodotto/jabra-evolve2-65/</loc>
-    <image:image><image:loc>https://m.media-amazon.com/images/I/61xWY7Q+-FL._AC_SL1400_.jpg</image:loc><image:title>Jabra Evolve2 65</image:title><image:caption>Cuffie wireless professionali: 37 ore di autonomia, microfono asta</image:caption></image:image>
   </url>
   <url>
     <loc>https://www.pickforme.it/prodotto/vtoman-jump-100/</loc>
@@ -1003,6 +992,13 @@
     <image:image><image:loc>https://m.media-amazon.com/images/I/81v9+YmGbXL._AC_SL1500_.jpg</image:loc><image:title>Ninja MAX Dual Zone 9,5 L DZ400</image:title><image:caption>Doppio cestello Ninja da 2 x 4,75 L affiancati, fino a 240 °C.</image:caption></image:image>
   </url>
   <url>
+    <loc>https://www.pickforme.it/prodotto/tineco-ifloor-5-breeze-complete/</loc>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/616jQ17pobL._AC_SL1500_.jpg</image:loc><image:title>Tineco iFLOOR 5 Breeze Complete</image:title><image:caption>Lavapavimenti senza filo Tineco a prezzo d'ingresso, con autopulizia.</image:caption></image:image>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/71b4DjXbFhL._AC_SL1500_.jpg</image:loc><image:title>Tineco iFLOOR 5 Breeze Complete</image:title><image:caption>Lavapavimenti senza filo Tineco a prezzo d'ingresso, con autopulizia.</image:caption></image:image>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/71Tx3mxLhJL._AC_SL1500_.jpg</image:loc><image:title>Tineco iFLOOR 5 Breeze Complete</image:title><image:caption>Lavapavimenti senza filo Tineco a prezzo d'ingresso, con autopulizia.</image:caption></image:image>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/81Mh9B2ln5L._AC_SL1500_.jpg</image:loc><image:title>Tineco iFLOOR 5 Breeze Complete</image:title><image:caption>Lavapavimenti senza filo Tineco a prezzo d'ingresso, con autopulizia.</image:caption></image:image>
+  </url>
+  <url>
     <loc>https://www.pickforme.it/prodotto/samsung-jet-60-turbo/</loc>
     <image:image><image:loc>https://m.media-amazon.com/images/I/61NrcZRL6+L._AC_SL1500_.jpg</image:loc><image:title>Samsung Jet 60 Turbo</image:title><image:caption>Scopa Samsung leggera da 2,2 kg con batteria sostituibile.</image:caption></image:image>
     <image:image><image:loc>https://m.media-amazon.com/images/I/61Rhxt-aF5L._AC_SL1500_.jpg</image:loc><image:title>Samsung Jet 60 Turbo</image:title><image:caption>Scopa Samsung leggera da 2,2 kg con batteria sostituibile.</image:caption></image:image>
@@ -1187,6 +1183,13 @@
     <image:image><image:loc>https://m.media-amazon.com/images/I/8178D3m9-uL._AC_SL1500_.jpg</image:loc><image:title>Tineco Floor ONE S7 Stretch Ultra</image:title><image:caption>Lavapavimenti senza filo di fascia alta che si piega a 180° e si asciuga da sola.</image:caption></image:image>
     <image:image><image:loc>https://m.media-amazon.com/images/I/81r750DppXL._AC_SL1500_.jpg</image:loc><image:title>Tineco Floor ONE S7 Stretch Ultra</image:title><image:caption>Lavapavimenti senza filo di fascia alta che si piega a 180° e si asciuga da sola.</image:caption></image:image>
     <image:image><image:loc>https://m.media-amazon.com/images/I/81QRmM6anJL._AC_SL1500_.jpg</image:loc><image:title>Tineco Floor ONE S7 Stretch Ultra</image:title><image:caption>Lavapavimenti senza filo di fascia alta che si piega a 180° e si asciuga da sola.</image:caption></image:image>
+  </url>
+  <url>
+    <loc>https://www.pickforme.it/prodotto/dreame-r20/</loc>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/61wHOi8tTxL._AC_SL1500_.jpg</image:loc><image:title>Dreame R20</image:title><image:caption>Scopa elettrica leggera con autonomia lunga e accessorio per i peli di animali.</image:caption></image:image>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/71Az0-Bf05L._AC_SL1500_.jpg</image:loc><image:title>Dreame R20</image:title><image:caption>Scopa elettrica leggera con autonomia lunga e accessorio per i peli di animali.</image:caption></image:image>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/716CaYwq9OL._AC_SL1500_.jpg</image:loc><image:title>Dreame R20</image:title><image:caption>Scopa elettrica leggera con autonomia lunga e accessorio per i peli di animali.</image:caption></image:image>
+    <image:image><image:loc>https://m.media-amazon.com/images/I/81SjuY4i4SL._AC_SL1500_.jpg</image:loc><image:title>Dreame R20</image:title><image:caption>Scopa elettrica leggera con autonomia lunga e accessorio per i peli di animali.</image:caption></image:image>
   </url>
   <url>
     <loc>https://www.pickforme.it/prodotto/hoover-hf1-plus/</loc>
